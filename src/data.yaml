@@ -1109,18 +1109,18 @@ jobs:
     review: https://www.kununu.com/de/tomorrow2
     rating: 4.6
   - name: Tanso
-    website: https://www.tanso.io
-    jobs: https://www.tanso.io/careers/
-    description: Sustainability Accounting for Industrial Manufacturing
-    remote: true
+    website: https://www.tanso.de
+    jobs: https://www.tanso.de/en/careers
+    description: Tanso is the ESG and carbon accounting software trusted by over 700 industrial companies across the DACH region to stay competitive and compliant.
+    remote: false
     speculative: false
-    field: Carbon Analysis, Capture and Offsetting
+    field: Carbon Analysis, Circular Economy
     geo:
       - country: Germany
         lat: 48.1575568
         long: 11.5516202
-    review:
-    rating:
+    review: https://www.kununu.com/de/tanso-technologies
+    rating: 4.8
   - name: WAVES
     website: https://waves.lu
     jobs: https://waves.lu/de/karriere/
