@@ -10,7 +10,7 @@
 ## How can I contribute?
 
 1. Change or add content.
-    - Make sure to not add companies that do greenwashing.
+    - Only add companies that genuinely work on sustainability, not ones that greenwash.
     - [data.yaml](https://github.com/pogopaule/awesome-sustainability-jobs/blob/main/src/data.yaml) is the place where you change **content**.
     - [template.md](https://github.com/pogopaule/awesome-sustainability-jobs/blob/main/src/template.md) is the place where you change **structure**.
 2. Open a pull request.
