@@ -1,22 +1,8 @@
 import re
-from itertools import groupby
 
 from jinja2 import Template
 
 from utils import ROOT_DIR, SRC_DIR, denormalize, load_data
-
-
-def nest(seq, keys):
-    if not keys:
-        return seq
-
-    first_key, *rest_keys = keys
-
-    def keyfunc(x):
-        return x[first_key]
-
-    grouped = groupby(sorted(seq, key=keyfunc), key=keyfunc)
-    return {key: nest(list(value), rest_keys) for key, value in grouped}
 
 
 def toc_link(link):
@@ -40,9 +26,7 @@ def main():
 
     template = Template((SRC_DIR / "template.md").read_text())
     readme = template.render(
-        jobs=nest(jobs, ["country", "field"]),
-        jobportals=nest(data["jobportals"], ["country"]),
-        toc_link=toc_link,
+        jobs=jobs, jobportals=data["jobportals"], toc_link=toc_link
     )
 
     (ROOT_DIR / "README.md").write_text(readme)

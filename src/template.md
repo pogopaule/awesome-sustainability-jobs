@@ -24,20 +24,20 @@ Not able to work on sustainability in a full time job? Check out this list of [o
 
 ## All companies in a list
 
-{% for country in jobs.keys() -%}
+{% for country, _ in jobs|groupby("country", case_sensitive=True) -%}
 - [{{country}}]({{toc_link(country)}})
 {% endfor -%}
 - [Jobportals](#jobportals)
 
-{% for country, jobsByCountry in jobs.items() -%}
+{% for country, jobsByCountry in jobs|groupby("country", case_sensitive=True) -%}
 ### {{country}}
 
-{% for field, jobs in jobsByCountry.items() -%}
+{% for field, jobsByField in jobsByCountry|groupby("field", case_sensitive=True) -%}
 #### {{field}}
 
 | company | jobs | rating[*](#Legend) | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - | - |
-{% for job in jobs -%}
+{% for job in jobsByField -%}
 | [{{job.name}}]({{job.website}}) | [jobs]({{job.jobs}}) | {% if job.review %}[{{job.rating}}/5]({{job.review}}){% endif %} | {{job.description}} | {% if job.speculative %}✅{% endif %} | {% if job.remote %}✅{% endif %} |
 {% endfor %}
 
@@ -53,10 +53,10 @@ Not able to work on sustainability in a full time job? Check out this list of [o
 
 ## Jobportals
 
-{% for country, jobportals in jobportals.items() -%}
+{% for country, jobportalsByCountry in jobportals|groupby("country", case_sensitive=True) -%}
 ### {{country}}
 
-{% for jobportal in jobportals -%}
+{% for jobportal in jobportalsByCountry -%}
 * [{{jobportal.name}}]({{jobportal.website}})
 {% endfor %}
 
