@@ -13,7 +13,7 @@ A curated list of sustainability companies. `src/data.yaml` is the source of tru
 ## Checking links
 
 - `just check-links` runs lychee. 403 and 429 count as OK, because many sites block bots with them.
-- lychee reports a dead domain that was taken over and now redirects to spam as OK. Also check for websites that redirect to a different domain.
+- lychee reports a dead domain that was taken over and now redirects to spam as OK. `just check-domains` catches those, and websites that moved to another domain.
 
 ## Changing the generator
 

@@ -21,3 +21,7 @@ generate:
 # Check README and contribution docs for broken links (needs lychee)
 check-links: generate
     lychee README.md CONTRIBUTING.md
+
+# Find websites that now redirect to another domain or show spam or parked pages
+check-domains:
+    uv run src/check_domains.py

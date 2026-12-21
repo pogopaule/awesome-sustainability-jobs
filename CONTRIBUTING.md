@@ -28,6 +28,7 @@ just validate     # check src/data.yaml
 just lint         # lint and format Python code
 just generate     # regenerate README.md and map/map-data.js from src/data.yaml
 just check-links  # report broken links in README.md
+just check-domains  # report websites that moved to another domain or show spam
 ```
 
 ## Maintainers
