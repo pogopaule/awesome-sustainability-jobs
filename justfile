@@ -16,4 +16,4 @@ generate:
 
 # Check README and contribution docs for broken links (needs lychee)
 check-links: generate
-    lychee --no-progress README.md CONTRIBUTING.md
+    lychee README.md CONTRIBUTING.md
