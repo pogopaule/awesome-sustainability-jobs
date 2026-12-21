@@ -1,10 +1,10 @@
-import requests
-import time
 import random
+import time
 
 import oyaml as yaml
-
+import requests
 from selenium import webdriver
+from selenium.common.exceptions import NoSuchElementException, TimeoutException
 from selenium.webdriver.chrome.options import Options
 from selenium.webdriver.common.by import By
 
@@ -71,7 +71,7 @@ with open("data.yaml", "r") as stream:
                         ).text
                         print(rating)
                         job["rating"] = rating
-                    except Exception as e:
+                    except (NoSuchElementException, TimeoutException) as e:
                         print("error getting rating", e)
 
                 time.sleep(random.randint(15, 20))

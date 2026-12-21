@@ -9,7 +9,7 @@ def map_reduce(map_function, lst):
     :return: map-reduced list
     """
     if not lst:
-        raise Exception("lst can not be empty")
+        raise ValueError("lst can not be empty")
     return reduce(lambda a, b: a + b, map(map_function, lst))
 
 

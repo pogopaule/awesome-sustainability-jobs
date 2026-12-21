@@ -1,6 +1,8 @@
-import yaml
 import json
-from utils import map_reduce, denormalize
+
+import yaml
+
+from utils import denormalize, map_reduce
 
 with open("data.yaml", "r") as stream:
     try:

@@ -1,10 +1,11 @@
 import re
 from itertools import groupby
+from pathlib import Path
 
 import yaml
 from jinja2 import Template
 
-from utils import map_reduce, denormalize
+from utils import denormalize, map_reduce
 
 
 def nest(seq, keys):
@@ -13,7 +14,9 @@ def nest(seq, keys):
 
     first_key, *rest_keys = keys
 
-    def keyfunc(x): return x[first_key]
+    def keyfunc(x):
+        return x[first_key]
+
     grouped = groupby(sorted(seq, key=keyfunc), key=keyfunc)
     result = {}
     for key, value in grouped:
@@ -31,11 +34,11 @@ def composed(f, g):
 
 
 def unique_by_country(l):
-    return {k['country']: k for k in l}.values()
+    return {k["country"]: k for k in l}.values()
 
 
 def remove_duplicate_country_entry(job):
-    job['geo'] = unique_by_country(job['geo'])
+    job["geo"] = unique_by_country(job["geo"])
     return job
 
 
@@ -44,13 +47,14 @@ with open("data.yaml", "r") as stream:
         DATA = yaml.safe_load(stream)
 
         DENORMALIZED_JOBS = map_reduce(
-            composed(denormalize, remove_duplicate_country_entry), DATA["jobs"])
+            composed(denormalize, remove_duplicate_country_entry), DATA["jobs"]
+        )
 
         NESTED_JOBS = nest(DENORMALIZED_JOBS, ["country", "field"])
         FIELDS = NESTED_JOBS.keys()
         NESTED_JOBPORTALS = nest(DATA["jobportals"], ["country"])
 
-        TEMPLATE = Template(open("template.md").read())
+        TEMPLATE = Template(Path("template.md").read_text())
 
         README = TEMPLATE.render(
             jobs=NESTED_JOBS, jobportals=NESTED_JOBPORTALS, toc_link=toc_link
