@@ -907,6 +907,7 @@ Not able to work on sustainability in a full time job? Check out this list of [o
 
 * [Tech Jobs for Good](https://techjobsforgood.com/)
 * [SR2 - Socially Responsible Recruitment - B Corp](https://sr2rec.com/us/)
+* [NextGen Energy Jobs - power-sector jobs in grid, nuclear, renewables, storage and data centers](https://www.nextgenenergyjobs.com/)
 
 
 ### Worldwide
