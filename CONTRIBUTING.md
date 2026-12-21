@@ -13,7 +13,8 @@
     - Only add companies that genuinely work on sustainability, not ones that greenwash.
     - [data.yaml](https://github.com/pogopaule/awesome-sustainability-jobs/blob/main/src/data.yaml) is the place where you change **content**.
     - [template.md](https://github.com/pogopaule/awesome-sustainability-jobs/blob/main/src/template.md) is the place where you change **structure**.
-2. Open a pull request.
+2. Run `just validate` to check your changes (see [Development](#development)).
+3. Open a pull request.
 
 ## Development
 
@@ -23,6 +24,7 @@ Checking links also needs [lychee](https://lychee.cli.rs/).
 ```sh
 just              # list available recipes
 just test         # run tests
+just validate     # check src/data.yaml
 just lint         # lint and format Python code
 just generate     # regenerate README.md and map/map-data.js from src/data.yaml
 just check-links  # report broken links in README.md

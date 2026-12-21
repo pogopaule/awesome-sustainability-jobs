@@ -4,7 +4,7 @@ A curated list of sustainability companies. `src/data.yaml` is the source of tru
 
 ## Editing data
 
-- Change `src/data.yaml` (content) or `src/template.md` (structure), then run `just generate` and commit the generated files with it. There is no CI; generation happens locally.
+- Change `src/data.yaml` (content) or `src/template.md` (structure), then run `just validate` and `just generate` and commit the generated files with it. There is no CI; generation happens locally.
 - Edit `data.yaml` as text, line by line. Loading and re-dumping it with a YAML library reformats the whole file.
 - An entry links to the company `website` and, optionally, a `review` page (kununu or Glassdoor). Job page links were dropped on purpose: they break too often.
 - A `description` is one short English phrase saying what the company does, without marketing language.

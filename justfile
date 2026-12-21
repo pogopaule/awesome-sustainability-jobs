@@ -5,6 +5,10 @@ default:
 test *args:
     uv run --locked pytest {{ args }}
 
+# Check src/data.yaml for missing fields, duplicates and misplaced coordinates
+validate:
+    uv run --locked pytest src/test_data.py -q
+
 # Lint and format Python code
 lint:
     uv run ruff check --fix
