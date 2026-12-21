@@ -3,7 +3,7 @@
 A curated list of companies in the sustainability sector with jobs for devs.
 
 > The best minds of our generation are thinking about ~~how to make people click on ads~~ climate change\
-> [Electricity Maps](https://www.electricitymaps.com/jobs)
+> [Electricity Maps](https://www.electricitymaps.com/)
 
 **This project needs your help** and [contributions](https://github.com/pogopaule/awesome-sustainability-jobs/blob/main/CONTRIBUTING.md):
 - Share this project with others
@@ -35,10 +35,10 @@ Not able to work on sustainability in a full time job? Check out this list of [o
 {% for field, jobsByField in jobsByCountry|groupby("field", case_sensitive=True) -%}
 #### {{field}}
 
-| company | jobs | reviews | description | sp[*](#Legend)| re[*](#Legend) |
-| - | - | - | - | - | - |
+| company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
+| - | - | - | - | - |
 {% for job in jobsByField -%}
-| [{{job.name}}]({{job.website}}) | [jobs]({{job.jobs}}) | {% if job.review %}[reviews]({{job.review}}){% endif %} | {{job.description}} | {% if job.speculative %}✅{% endif %} | {% if job.remote %}✅{% endif %} |
+| [{{job.name}}]({{job.website}}) | {% if job.review %}[reviews]({{job.review}}){% endif %} | {{job.description}} | {% if job.speculative %}✅{% endif %} | {% if job.remote %}✅{% endif %} |
 {% endfor %}
 
 {% endfor %}
