@@ -1,10 +1,9 @@
 import re
 from itertools import groupby
 
-import yaml
 from jinja2 import Template
 
-from utils import DATA_FILE, ROOT_DIR, SRC_DIR, denormalize, map_reduce
+from utils import ROOT_DIR, SRC_DIR, denormalize, load_data
 
 
 def nest(seq, keys):
@@ -17,50 +16,37 @@ def nest(seq, keys):
         return x[first_key]
 
     grouped = groupby(sorted(seq, key=keyfunc), key=keyfunc)
-    result = {}
-    for key, value in grouped:
-        result[key] = nest(list(value), rest_keys)
-
-    return result
+    return {key: nest(list(value), rest_keys) for key, value in grouped}
 
 
 def toc_link(link):
     return "#" + re.sub(r"[^a-zA-Z-]", "", link.lower().replace(" ", "-"))
 
 
-def composed(f, g):
-    return lambda x: f(g(x))
+def one_location_per_country(job):
+    # The README lists a company once per country, even if it has several offices there.
+    unique_geo = {location["country"]: location for location in job["geo"]}
+    return {**job, "geo": list(unique_geo.values())}
 
 
-def unique_by_country(l):
-    return {k["country"]: k for k in l}.values()
+def main():
+    data = load_data()
+
+    jobs = [
+        entry
+        for job in data["jobs"]
+        for entry in denormalize(one_location_per_country(job))
+    ]
+
+    template = Template((SRC_DIR / "template.md").read_text())
+    readme = template.render(
+        jobs=nest(jobs, ["country", "field"]),
+        jobportals=nest(data["jobportals"], ["country"]),
+        toc_link=toc_link,
+    )
+
+    (ROOT_DIR / "README.md").write_text(readme)
 
 
-def remove_duplicate_country_entry(job):
-    job["geo"] = unique_by_country(job["geo"])
-    return job
-
-
-with open(DATA_FILE) as stream:
-    try:
-        DATA = yaml.safe_load(stream)
-
-        DENORMALIZED_JOBS = map_reduce(
-            composed(denormalize, remove_duplicate_country_entry), DATA["jobs"]
-        )
-
-        NESTED_JOBS = nest(DENORMALIZED_JOBS, ["country", "field"])
-        FIELDS = NESTED_JOBS.keys()
-        NESTED_JOBPORTALS = nest(DATA["jobportals"], ["country"])
-
-        TEMPLATE = Template((SRC_DIR / "template.md").read_text())
-
-        README = TEMPLATE.render(
-            jobs=NESTED_JOBS, jobportals=NESTED_JOBPORTALS, toc_link=toc_link
-        )
-
-        with open(ROOT_DIR / "README.md", "w") as readme_file:
-            readme_file.write(README)
-
-    except yaml.YAMLError as error:
-        print(error)
+if __name__ == "__main__":
+    main()

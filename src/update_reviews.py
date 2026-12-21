@@ -5,14 +5,21 @@ import oyaml as yaml
 import requests
 from selenium import webdriver
 from selenium.common.exceptions import NoSuchElementException, TimeoutException
-from selenium.webdriver.chrome.options import Options
 from selenium.webdriver.common.by import By
 
-from utils import DATA_FILE
+from utils import DATA_FILE, load_data
+
+KUNUNU_HEADERS = {
+    "User-Agent": "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:85.0) Gecko/20100101 Firefox/85.0"
+}
+KUNUNU_RATING_MARKER = '<span class="index__value__'
+KUNUNU_RATING_OFFSET = 56
+GLASSDOOR_RATING_CLASS = (
+    "rating-headline-average__rating-headline-average-module__rating"
+)
+
 
 # https://github.com/yaml/pyyaml/issues/234#issuecomment-765894586
-
-
 class Dumper(yaml.Dumper):
     def increase_indent(self, flow=False, *args, **kwargs):
         return super().increase_indent(flow=flow, indentless=False)
@@ -23,61 +30,67 @@ def represent_none(self, _):
     return self.represent_scalar("tag:yaml.org,2002:null", "")
 
 
+Dumper.add_representer(type(None), represent_none)
+
+
 def dump_data(data):
     with open(DATA_FILE, "w") as file:
-        yaml.dump(data, file, allow_unicode=True, width=10000, Dumper=Dumper)
+        yaml.dump(
+            data,
+            file,
+            allow_unicode=True,
+            width=10000,
+            Dumper=Dumper,
+        )
 
 
-chrome_options = Options()
-# chrome_options.add_argument("--headless")
-driver = webdriver.Chrome(options=chrome_options)
-
-headers = {
-    "User-Agent": "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:85.0) Gecko/20100101 Firefox/85.0"
-}
-yaml.add_representer(type(None), represent_none)
-
-with open(DATA_FILE) as stream:
+def kununu_rating(url):
+    content = requests.get(url, headers=KUNUNU_HEADERS).text
+    start = content.find(KUNUNU_RATING_MARKER) + KUNUNU_RATING_OFFSET
     try:
-        data = yaml.safe_load(stream)
-
-        jobs = data["jobs"]
-
-        for index, job in enumerate(jobs):
-            url = job["review"]
-            if url:
-                print(url + ": ", end="", flush=True)
-
-                if url.startswith("https://www.kununu"):
-                    response = requests.get(url, headers=headers)
-                    content = response.text
-                    index = content.find('<span class="index__value__')
-                    try:
-                        offset = 56
-                        rating = float(
-                            content[index + offset : index + offset + 3].replace(
-                                ",", "."
-                            )
-                        )
-                        print(rating)
-                        job["rating"] = rating
-                    except ValueError as error:
-                        print(error)
-
-                if url.startswith("https://www.glassdoor"):
-                    try:
-                        driver.get(url)
-                        rating = driver.find_element(
-                            By.CLASS_NAME,
-                            "rating-headline-average__rating-headline-average-module__rating",
-                        ).text
-                        print(rating)
-                        job["rating"] = rating
-                    except (NoSuchElementException, TimeoutException) as e:
-                        print("error getting rating", e)
-
-                time.sleep(random.randint(15, 20))
-                dump_data(data)
-
-    except yaml.YAMLError as error:
+        return float(content[start : start + 3].replace(",", "."))
+    except ValueError as error:
         print(error)
+        return None
+
+
+def glassdoor_rating(driver, url):
+    try:
+        driver.get(url)
+        return float(driver.find_element(By.CLASS_NAME, GLASSDOOR_RATING_CLASS).text)
+    except (NoSuchElementException, TimeoutException, ValueError) as error:
+        print("error getting rating", error)
+        return None
+
+
+def main():
+    data = load_data()
+    driver = webdriver.Chrome()
+    try:
+        for job in data["jobs"]:
+            url = job["review"]
+            if not url:
+                continue
+
+            print(url + ": ", end="", flush=True)
+            if url.startswith("https://www.kununu"):
+                rating = kununu_rating(url)
+            elif url.startswith("https://www.glassdoor"):
+                rating = glassdoor_rating(driver, url)
+            else:
+                rating = None
+
+            if rating is not None:
+                print(rating)
+                job["rating"] = rating
+
+            # Save after every company so an aborted run keeps its progress.
+            dump_data(data)
+            # Throttle requests to avoid being blocked by the review sites.
+            time.sleep(random.randint(15, 20))
+    finally:
+        driver.quit()
+
+
+if __name__ == "__main__":
+    main()

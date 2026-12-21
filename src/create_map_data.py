@@ -1,24 +1,20 @@
 import json
 
-import yaml
+from utils import ROOT_DIR, denormalize, load_data
 
-from utils import DATA_FILE, ROOT_DIR, denormalize, map_reduce
 
-with open(DATA_FILE) as stream:
-    try:
-        data = yaml.safe_load(stream)
+def main():
+    data = load_data()
 
-        companies = map_reduce(denormalize, data["jobs"])
+    lines = ["locations = ["]
+    for job in data["jobs"]:
+        for company in denormalize(job):
+            if company["geo"]["lat"]:
+                lines.append(f"  {json.dumps(company)},")
+    lines.append("]")
 
-        with open(ROOT_DIR / "map" / "map-data.js", "w") as map_data:
-            map_data.write("locations = [\n")
+    (ROOT_DIR / "map" / "map-data.js").write_text("\n".join(lines) + "\n")
 
-            for company in companies:
-                if company["geo"]["lat"]:
-                    company_json = json.dumps(company)
-                    map_data.write(f"  {company_json},\n")
 
-            map_data.write("]\n")
-
-    except yaml.YAMLError as error:
-        print(error)
+if __name__ == "__main__":
+    main()

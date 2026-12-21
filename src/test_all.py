@@ -1,65 +1,49 @@
-import pytest
+from create_readme import nest, one_location_per_country, toc_link
+from utils import denormalize
 
-from utils import denormalize, map_reduce
+JOB = {
+    "name": "Elli",
+    "field": "Electric Mobility",
+    "geo": [
+        {"lat": 52.526286, "country": "Germany", "long": 13.4153968},
+        {"lat": 52.4210151, "country": "Germany", "long": 10.7433627},
+    ],
+}
 
 
-class TestUtils:
-    def test_flat_map(self):
-        assert map_reduce(lambda x: x + 1, list(range(1, 4))) == 9
-
-        with pytest.raises(ValueError):
-            map_reduce(lambda x: x + 1, [])
-
-    def test_denormalize(self):
-        job = {
-            "website": "https://www.elli.eco/de/startseite",
-            "rating": 3.3,
-            "remote": False,
+def test_denormalize():
+    assert denormalize(JOB) == [
+        {
             "name": "Elli",
-            "speculative": True,
             "field": "Electric Mobility",
-            "jobs": "https://elli.jobs.personio.de/",
-            "geo": [
-                {"lat": 52.526286, "country": "Germany", "long": 13.4153968},
-                {"lat": 52.4210151, "country": "Germany", "long": 10.7433627},
-            ],
-            "review": "https://www.kununu.com/de/elli",
-            "description": "Charging solutions by Volkswagen",
-        }
-
-        assert denormalize(job) == [
-            {
-                "country": "Germany",
-                "description": "Charging solutions by Volkswagen",
-                "field": "Electric Mobility",
-                "geo": {"lat": 52.526286, "long": 13.4153968},
-                "jobs": "https://elli.jobs.personio.de/",
-                "name": "Elli",
-                "rating": 3.3,
-                "remote": False,
-                "review": "https://www.kununu.com/de/elli",
-                "speculative": True,
-                "website": "https://www.elli.eco/de/startseite",
-            },
-            {
-                "country": "Germany",
-                "description": "Charging solutions by Volkswagen",
-                "field": "Electric Mobility",
-                "geo": {"lat": 52.4210151, "long": 10.7433627},
-                "jobs": "https://elli.jobs.personio.de/",
-                "name": "Elli",
-                "rating": 3.3,
-                "remote": False,
-                "review": "https://www.kununu.com/de/elli",
-                "speculative": True,
-                "website": "https://www.elli.eco/de/startseite",
-            },
-        ]
+            "country": "Germany",
+            "geo": {"lat": 52.526286, "long": 13.4153968},
+        },
+        {
+            "name": "Elli",
+            "field": "Electric Mobility",
+            "country": "Germany",
+            "geo": {"lat": 52.4210151, "long": 10.7433627},
+        },
+    ]
 
 
-class TestCreateReadme:
-    pass
+def test_one_location_per_country():
+    assert len(denormalize(one_location_per_country(JOB))) == 1
+    assert len(JOB["geo"]) == 2
 
 
-class TestCreateMapData:
-    pass
+def test_nest():
+    rows = [
+        {"country": "Germany", "field": "Energy"},
+        {"country": "Austria", "field": "Energy"},
+        {"country": "Germany", "field": "Mobility"},
+    ]
+    assert nest(rows, ["country", "field"]) == {
+        "Austria": {"Energy": [rows[1]]},
+        "Germany": {"Energy": [rows[0]], "Mobility": [rows[2]]},
+    }
+
+
+def test_toc_link():
+    assert toc_link("United Kingdom") == "#united-kingdom"
