@@ -70,7 +70,7 @@ Not able to work on sustainability in a full time job? Check out this list of [o
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
-| [ClimatePartner](https://www.climatepartner.com) | [reviews](https://www.kununu.com/de/climatepartner) | ClimatePartner enables companies and their customers to take climate action. | ✅ |  |
+| [ClimatePartner](https://www.climatepartner.com) | [reviews](https://www.kununu.com/de/climatepartner) | Climate action solutions for companies | ✅ |  |
 
 
 #### Electric Mobility
@@ -84,7 +84,7 @@ Not able to work on sustainability in a full time job? Check out this list of [o
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
-| [Grüne Erde](https://www.grueneerde.com) | [reviews](https://www.kununu.com/at/gruene-erde) | Online Shop von Grüne Erde | ✅ |  |
+| [Grüne Erde](https://www.grueneerde.com) | [reviews](https://www.kununu.com/at/gruene-erde) | Eco-friendly furniture, mattresses and home products | ✅ |  |
 
 
 
@@ -106,7 +106,7 @@ Not able to work on sustainability in a full time job? Check out this list of [o
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
-| [Sense](https://sense.com/) | [reviews](https://www.glassdoor.com/Reviews/Sense-Reviews-E1367372.htm) | Sense’s mission is to reduce global carbon emissions by making homes smart and efficient. | ✅ | ✅ |
+| [Sense](https://sense.com/) | [reviews](https://www.glassdoor.com/Reviews/Sense-Reviews-E1367372.htm) | Home energy monitoring | ✅ | ✅ |
 
 
 #### Renewable Energies
@@ -143,7 +143,7 @@ Not able to work on sustainability in a full time job? Check out this list of [o
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
-| [Orsted](https://orsted.com/) | [reviews](https://www.glassdoor.com/Reviews/%C3%98rsted-Reviews-E1858272.htm) | We are a renewable energy company that takes tangible action to create a world that runs entirely on green energy. |  |  |
+| [Ørsted](https://orsted.com/) | [reviews](https://www.glassdoor.com/Reviews/%C3%98rsted-Reviews-E1858272.htm) | Offshore wind and renewable energy |  |  |
 | [Vestas](https://www.vestas.com/) | [reviews](https://www.glassdoor.com/Reviews/Vestas-Wind-Systems-Reviews-E26454.htm) | Wind turbines |  |  |
 | [Antire](https://antire.com/industries/energy) |  | AI and software for wind energy operations | ✅ |  |
 
@@ -156,14 +156,14 @@ Not able to work on sustainability in a full time job? Check out this list of [o
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
-| [Zerofy](https://www.zerofy.net) |  | Carbon tracking and reduction for households / consumers. |  | ✅ |
+| [Zerofy](https://www.zerofy.net) |  | Carbon tracking and reduction for households |  | ✅ |
 
 
 #### Energy Efficiency
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
-| [Sympower](https://sympower.net/) | [reviews](https://www.glassdoor.com/Reviews/Sympower-Reviews-E1986968.htm) | Adding flexibility into to grid |  | ✅ |
+| [Sympower](https://sympower.net/) | [reviews](https://www.glassdoor.com/Reviews/Sympower-Reviews-E1986968.htm) | Adding flexibility to the grid |  | ✅ |
 
 
 
@@ -184,13 +184,6 @@ Not able to work on sustainability in a full time job? Check out this list of [o
 | [tiko](https://tiko.ch/) | [reviews](https://www.glassdoor.com/Reviews/tiko-Energy-Solutions-Reviews-E4844732.htm) | Energy analytics for homes |  |  |
 
 
-#### Sharing Economy
-
-| company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
-| - | - | - | - | - |
-| [Free2Move](https://www.free2move.com) |  | Carsharing Software |  |  |
-
-
 
 
 ### Germany
@@ -199,30 +192,30 @@ Not able to work on sustainability in a full time job? Check out this list of [o
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
-| [right. based on science](https://www.right-basedonscience.de/) |  | Climatemetrics for the economy | ✅ | ✅ |
+| [right. based on science](https://www.right-basedonscience.de/) |  | Climate metrics for the economy | ✅ | ✅ |
 | [Climcycle](https://climcycle.com/) |  | Climate risk, ESG and CO2 reporting software for banks and companies |  | ✅ |
-| [ClimatePartner](https://www.climatepartner.com) | [reviews](https://www.kununu.com/de/climatepartner) | ClimatePartner enables companies and their customers to take climate action. | ✅ |  |
+| [ClimatePartner](https://www.climatepartner.com) | [reviews](https://www.kununu.com/de/climatepartner) | Climate action solutions for companies | ✅ |  |
 | [Tomorrow](https://www.tomorrow.one/) | [reviews](https://www.kununu.com/de/tomorrow2) | Sustainable bank account with CO2 offsetting | ✅ | ✅ |
-| [Tanso](https://www.tanso.de/) |  | Sustainability Accounting for Industrial Manufacturing |  | ✅ |
-| [ecosia](https://www.ecosia.org/) | [reviews](https://www.kununu.com/de/ecosia) | Eine Suchmaschine, die Bäume pflanzt |  | ✅ |
-| [Klima](https://klima.com/) |  | Carbon Offset App |  |  |
-| [myclimate](https://www.myclimate.org) |  | Beratung, Bildung und Projekte rund um das Thema Klimaschutz |  |  |
-| [Spenoki](https://www.spenoki.de/) |  | SaaS-Lösung um Nachhaltigkeit zu analysieren, zu optimieren und zu kommunizieren | ✅ |  |
-| [climatiq](https://climatiq.io/) |  | Carbon Footprint Intelligence for Smart Sustainability |  | ✅ |
-| [GreenDelta](https://www.greendelta.com) | [reviews](https://www.kununu.com/de/greendelta) | Sustainability Consulting | ✅ |  |
+| [Tanso](https://www.tanso.de/) |  | Sustainability accounting for industrial manufacturing |  | ✅ |
+| [ecosia](https://www.ecosia.org/) | [reviews](https://www.kununu.com/de/ecosia) | A search engine that plants trees |  | ✅ |
+| [Klima](https://klima.com/) |  | Carbon offset app |  |  |
+| [myclimate](https://www.myclimate.org) |  | Consulting, education and projects for climate protection |  |  |
+| [Spenoki](https://www.spenoki.de/) |  | Software to analyze, improve and communicate sustainability | ✅ |  |
+| [climatiq](https://climatiq.io/) |  | API for emission factors and carbon calculations |  | ✅ |
+| [GreenDelta](https://www.greendelta.com) | [reviews](https://www.kununu.com/de/greendelta) | Sustainability consulting | ✅ |  |
 | [eevie](https://www.eevie.io/) |  | Employee climate engagement platform | ✅ |  |
 | [ZeroEx](https://zeroex.com/) |  | Carbon removal through enhanced rock weathering | ✅ |  |
 | [cozero](https://cozero.io) |  | Enable companies to effectively decarbonize and transform their business | ✅ | ✅ |
-| [The Climate Choice](https://theclimatechoice.com/de/) | [reviews](https://www.kununu.com/de/the-climate-choice-ug) | Wir helfen Unternehmen ihre Klimatransformation zu beschleunigen. |  | ✅ |
-| [Carbonfuture](https://www.carbonfuture.earth/) |  | Carbon Removal Platform | ✅ | ✅ |
+| [The Climate Choice](https://theclimatechoice.com/de/) | [reviews](https://www.kununu.com/de/the-climate-choice-ug) | Helping companies speed up their climate transition |  | ✅ |
+| [Carbonfuture](https://www.carbonfuture.earth/) |  | Carbon removal platform | ✅ | ✅ |
 
 
 #### Circular Economy
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
-| [Vytal](https://www.vytal.org/) |  | Digitales Mehrwegsystem für Take-Away, Delivery und Convenience Food | ✅ |  |
-| [Teqcycle](https://www.teqcycle.com) | [reviews](https://www.kununu.com/de/teqcycle-solutions) | Rücknahme gebrauchter, mobiler Endgeräte |  |  |
+| [Vytal](https://www.vytal.org/) |  | Reusable packaging system for takeaway and delivery food | ✅ |  |
+| [Teqcycle](https://www.teqcycle.com) | [reviews](https://www.kununu.com/de/teqcycle-solutions) | Take-back of used mobile devices |  |  |
 | [circular.fashion](https://circular.fashion/) |  | Digital platform for circular economy in fashion and textiles |  |  |
 
 
@@ -232,13 +225,13 @@ Not able to work on sustainability in a full time job? Check out this list of [o
 | - | - | - | - | - |
 | [Wiferion](https://wiferion.com/) | [reviews](https://www.kununu.com/de/wiferion) | Inductive chargers | ✅ |  |
 | [Elli](https://www.elli.eco/de/startseite) | [reviews](https://www.kununu.com/de/elli) | Charging and energy solutions by Volkswagen | ✅ |  |
-| [Mer](https://de.mer.eco/) | [reviews](https://www.kununu.com/de/eemobility) | Ladelösungen für elektrifizierte Dienstwagen | ✅ |  |
-| [The Mobility House](https://www.mobilityhouse.com) | [reviews](https://www.kununu.com/de/the-mobility-house1) | Produkte und Services rund um Ladestationen |  |  |
-| [ubitricity](https://www.ubitricity.com) | [reviews](https://www.kununu.com/de/ubitricity-gesellschaft-fuer-verteilte-energiesysteme-mbh) | Lade- und Abrechnungslösungen | ✅ |  |
-| [PlugSurfing](https://www.plugsurfing.com) |  | Ladestationen finden und nutzen | ✅ |  |
-| [fleetster](https://www.fleetster.de) | [reviews](https://www.kununu.com/de/fleetster-next-generation-mobility-munich) | Software für Flottenmanagement, CarSharing und Vermietung | ✅ |  |
-| [Kumpan electric](https://www.kumpan-electric.com/) |  | Hersteller von E-Rollern |  |  |
-| [ONOMOTION](https://onomotion.com) |  | Elektromobilität für den innerstädtischen Lieferverkehr | ✅ |  |
+| [Mer](https://de.mer.eco/) | [reviews](https://www.kununu.com/de/eemobility) | Charging solutions for electric company cars | ✅ |  |
+| [The Mobility House](https://www.mobilityhouse.com) | [reviews](https://www.kununu.com/de/the-mobility-house1) | Products and services for EV charging |  |  |
+| [ubitricity](https://www.ubitricity.com) | [reviews](https://www.kununu.com/de/ubitricity-gesellschaft-fuer-verteilte-energiesysteme-mbh) | EV charging and billing solutions | ✅ |  |
+| [PlugSurfing](https://www.plugsurfing.com) |  | App for finding and using charging stations | ✅ |  |
+| [fleetster](https://www.fleetster.de) | [reviews](https://www.kununu.com/de/fleetster-next-generation-mobility-munich) | Software for fleet management, car sharing and rentals | ✅ |  |
+| [Kumpan electric](https://www.kumpan-electric.com/) |  | E-scooter manufacturer |  |  |
+| [ONOMOTION](https://onomotion.com) |  | Electric vehicles for urban deliveries | ✅ |  |
 | [Munich Electrification](https://www.munichelectrification.com) | [reviews](https://www.kununu.com/de/munich-electrification) | Develops hard- and software for electrified automotive solutions and beyond | ✅ | ✅ |
 
 
@@ -246,13 +239,13 @@ Not able to work on sustainability in a full time job? Check out this list of [o
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
-| [tado°](https://www.tado.com/) | [reviews](https://www.kununu.com/de/tado5) | Lösungen und Services im Bereich Klimasteuerung zuhause | ✅ |  |
-| [Energieheld](https://www.energieheld.de/) |  | Portal zu energetischen Gebäudesanierungen | ✅ |  |
-| [Passivhaus Institut](https://passivehouse.com/en/home/) | [reviews](https://www.kununu.com/de/passivhaus-institut) | Energieeffizienz in Gebäuden |  |  |
-| [SOPTIM](https://www.soptim.de) | [reviews](https://www.kununu.com/de/soptim) | Software für energiewirtschaftliche Prozesse |  |  |
-| [vilisto](https://www.vilisto.de/) | [reviews](https://www.kununu.com/de/vilisto1) | Digitales Wärmemanagment | ✅ |  |
-| [Enit Energy IT Systems GmbH](https://enit.io) | [reviews](https://www.kununu.com/de/enit-energy-it-systems2) | Voll Energie. Null Emission. - Energiemanagment für mittelständische Unternehmen | ✅ | ✅ |
-| [ÖKOTEC](https://www.oekotec.de/de/uebersicht/home/) | [reviews](https://www.kununu.com/de/oekotec-energiemanagement) | Reduktion des Energie- und Ressourcenverbrauchs für Industrie und Gewerbe |  |  |
+| [tado°](https://www.tado.com/) | [reviews](https://www.kununu.com/de/tado5) | Smart heating and climate control for homes | ✅ |  |
+| [Energieheld](https://www.energieheld.de/) |  | Portal for energy-efficient building renovation | ✅ |  |
+| [Passivhaus Institut](https://passivehouse.com/en/home/) | [reviews](https://www.kununu.com/de/passivhaus-institut) | Energy efficiency in buildings |  |  |
+| [SOPTIM](https://www.soptim.de) | [reviews](https://www.kununu.com/de/soptim) | Software for energy industry processes |  |  |
+| [vilisto](https://www.vilisto.de/) | [reviews](https://www.kununu.com/de/vilisto1) | Digital heating management | ✅ |  |
+| [Enit Energy IT Systems GmbH](https://enit.io) | [reviews](https://www.kununu.com/de/enit-energy-it-systems2) | Energy management for mid-sized companies | ✅ | ✅ |
+| [ÖKOTEC](https://www.oekotec.de/de/uebersicht/home/) | [reviews](https://www.kununu.com/de/oekotec-energiemanagement) | Reducing energy and resource use in industry |  |  |
 
 
 #### Misc.
@@ -260,19 +253,19 @@ Not able to work on sustainability in a full time job? Check out this list of [o
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
 | [Assent](https://www.assent.com/) |  | Supply chain sustainability and compliance software | ✅ |  |
-| [Wikimedia](https://www.wikimedia.de/) | [reviews](https://www.kununu.com/de/wikimedia-deutschland-gesellschaft-zur-foerderung-freien-wissens-e-v) | Freies Wissen |  |  |
-| [ShareTheMeal](https://sharethemeal.org/de) |  | ShareTheMeal ist eine Initiative des WFP der Vereinten Nationen - die größte gemeinnützige Organisation im Kampf gegen den Hunger |  |  |
-| [betterplace](https://www.betterplace.org/de) | [reviews](https://www.kununu.com/de/ipoint-systems1) | Spendenplattform |  |  |
-| [InFarm](https://www.infarm.com) | [reviews](https://www.kununu.com/de/infarm) | Indoor Farming |  |  |
+| [Wikimedia](https://www.wikimedia.de/) | [reviews](https://www.kununu.com/de/wikimedia-deutschland-gesellschaft-zur-foerderung-freien-wissens-e-v) | Free knowledge |  |  |
+| [ShareTheMeal](https://sharethemeal.org/de) |  | Donation app of the UN World Food Programme against hunger |  |  |
+| [betterplace](https://www.betterplace.org/de) | [reviews](https://www.kununu.com/de/ipoint-systems1) | Donation platform |  |  |
+| [Infarm](https://www.infarm.com) | [reviews](https://www.kununu.com/de/infarm) | Indoor farming |  |  |
 | [Startnext](https://www.startnext.com) | [reviews](https://www.kununu.com/de/startnext-crowdfunding) | Crowdfunding | ✅ |  |
-| [alcemy](https://www.alcemy.tech/) |  | CO2 Reduktion bei Beton Produktion |  |  |
-| [retraced](https://www.retraced.com/) |  | Sustainable Supply Chain Management |  | ✅ |
-| [ProjectTogether](https://projecttogether.org/) |  | Innovationsplattform |  | ✅ |
+| [alcemy](https://www.alcemy.tech/) |  | CO2 reduction in concrete production |  |  |
+| [retraced](https://www.retraced.com/) |  | Sustainable supply chain management |  | ✅ |
+| [ProjectTogether](https://projecttogether.org/) |  | Innovation platform |  | ✅ |
 | [LIFTE H2](https://lifteh2.de/) |  | Hydrogen supply chains |  |  |
-| [bettervest](https://www.bettervest.com/) | [reviews](https://www.kununu.com/de/bettervest) | Nachhaltige Geldanlagen |  |  |
-| [Acker e.V.](https://www.acker.co/) | [reviews](https://www.kununu.com/de/acker-e-v) | Innovative und praxisorientierte Konzepte für mehr Wertschätzung für Natur und Lebensmittel | ✅ | ✅ |
-| [Green Coding Berlin](https://www.green-coding.io/) |  | Research the energy consumption of software and its infrastructure, create open source measurement tools | ✅ |  |
-| [envite consulting](https://envite.de/) |  | Entwicklung von Software mit Fokus auf Energie- und Ressourceneffizienz | ✅ |  |
+| [bettervest](https://www.bettervest.com/) | [reviews](https://www.kununu.com/de/bettervest) | Sustainable investments |  |  |
+| [Acker e.V.](https://www.acker.co/) | [reviews](https://www.kununu.com/de/acker-e-v) | Education programs that build appreciation for nature and food | ✅ | ✅ |
+| [Green Coding Berlin](https://www.green-coding.io/) |  | Measuring the energy consumption of software, with open source tools | ✅ |  |
+| [envite consulting](https://envite.de/) |  | Software development focused on energy and resource efficiency | ✅ |  |
 
 
 #### Renewable Energies
@@ -280,43 +273,43 @@ Not able to work on sustainability in a full time job? Check out this list of [o
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
 | [BayWa r.e.](https://www.baywa-re.com/) | [reviews](https://www.kununu.com/de/baywareag) | Global provider for renewable energy solutions |  |  |
-| [Green Planet Energy](https://green-planet-energy.de/) | [reviews](https://www.kununu.com/de/greenpeace-energy-eg2) | Anbieter für Ökostom und Ökogas |  |  |
-| [BELECTRIC](https://belectric.com/de/) | [reviews](https://www.kununu.com/de/belectric1) | Entwicklung und im Bau von Freiflächen-Solarkraftwerken und Energiespeichersystemen |  |  |
-| [Next Kraftwerke](https://www.next-kraftwerke.de/) | [reviews](https://www.kununu.com/de/next-kraftwerke1) | Next Kraftwerke betreibt eines der größten Virtuellen Kraftwerke Europas | ✅ |  |
-| [energy & meteo systems](https://www.emsys-renewables.com/de/) | [reviews](https://www.kununu.com/de/energy-meteo-systems) | Leistungsprognosen und Virtuelle Kraftwerke | ✅ |  |
-| [meteocontrol](https://www.meteocontrol.com) | [reviews](https://www.kununu.com/de/meteocontrol1) | Überwachungssysteme für Solaranlagen |  |  |
-| [sma](https://www.sma.de/) | [reviews](https://www.kununu.com/de/sma-solar-technology) | Wechselrichter, Photovoltaik- & Solartechnik |  |  |
-| [sonnen](https://sonnen.de/) | [reviews](https://www.kununu.com/de/sonnen-gmbh) | Batteriespeicher | ✅ |  |
+| [Green Planet Energy](https://green-planet-energy.de/) | [reviews](https://www.kununu.com/de/greenpeace-energy-eg2) | Green electricity and gas supplier |  |  |
+| [BELECTRIC](https://belectric.com/de/) | [reviews](https://www.kununu.com/de/belectric1) | Develops and builds solar parks and battery storage systems |  |  |
+| [Next Kraftwerke](https://www.next-kraftwerke.de/) | [reviews](https://www.kununu.com/de/next-kraftwerke1) | Operates one of Europe's largest virtual power plants | ✅ |  |
+| [energy & meteo systems](https://www.emsys-renewables.com/de/) | [reviews](https://www.kununu.com/de/energy-meteo-systems) | Power forecasts and virtual power plants | ✅ |  |
+| [meteocontrol](https://www.meteocontrol.com) | [reviews](https://www.kununu.com/de/meteocontrol1) | Monitoring systems for solar plants |  |  |
+| [SMA](https://www.sma.de/) | [reviews](https://www.kununu.com/de/sma-solar-technology) | Solar inverters and PV technology |  |  |
+| [sonnen](https://sonnen.de/) | [reviews](https://www.kununu.com/de/sonnen-gmbh) | Home battery storage | ✅ |  |
 | [FENECON](https://fenecon.de) | [reviews](https://www.kununu.com/de/fenecon) | Battery storage systems |  |  |
 | [IngSoft](https://www.ingsoft.com/de-de/) | [reviews](https://www.kununu.com/de/ingsoft1) | Energy management software | ✅ |  |
-| [Solarschmiede](https://www.solarschmiede.de) | [reviews](https://www.kununu.com/de/solarschmiede) | Planungssoftware für PV-Anlagen |  |  |
-| [SOLARWATT](https://www.solarwatt.de/) | [reviews](https://www.kununu.com/de/solarwatt) | Hersteller von PV-Eigenheimlösungen | ✅ |  |
-| [Lumenaza](https://www.lumenaza.de/) | [reviews](https://www.kununu.com/de/lumenaza) | Software-as-a-Service-Plattform für grüne Energieunternehmen | ✅ |  |
+| [Solarschmiede](https://www.solarschmiede.de) | [reviews](https://www.kununu.com/de/solarschmiede) | Planning software for PV systems |  |  |
+| [SOLARWATT](https://www.solarwatt.de/) | [reviews](https://www.kununu.com/de/solarwatt) | Solar systems for homes | ✅ |  |
+| [Lumenaza](https://www.lumenaza.de/) | [reviews](https://www.kununu.com/de/lumenaza) | Software platform for green energy companies | ✅ |  |
 | [naturenergie](https://www.naturenergie.de/) | [reviews](https://www.kununu.com/de/energiedienst-gruppe) | Green electricity from hydropower |  |  |
-| [Power Plus Communications](https://www.ppc-ag.de) | [reviews](https://www.kununu.com/de/power-plus-communications3) | Smart Metering Lösungen | ✅ |  |
-| [Digsilent](https://www.digsilent.de/de/home.html) | [reviews](https://www.kununu.com/de/digsilent) | Simulation und Netzintegration von erneuerbaren Energien | ✅ |  |
-| [smartblue AG](http://www.smartblue.de) |  | Monitoring von PV-Anlagen |  |  |
-| [SENEC](https://www.senec.com) | [reviews](https://www.kununu.com/de/senec1) | Stromspeichersysteme und Energielösungen |  |  |
-| [KACO new energy](https://kaco-newenergy.com) | [reviews](https://www.kununu.com/de/kaco-new-energy4) | Wechselrichter für Photovoltaik und Batteriespeicher |  |  |
-| [E3/DC](https://www.e3dc.com/) | [reviews](https://www.kununu.com/de/e3dc2) | Hersteller von Wallboxen | ✅ |  |
-| [Optimax Energy](https://www.optimax-energy.de) | [reviews](https://www.kununu.com/de/optimax-energy1) | Dienste rund um den Handel erneuerbarer Energien | ✅ |  |
-| [LichtBlick](https://www.lichtblick.de) | [reviews](https://www.kununu.com/de/lichtblick) | Ökostromanbieter |  |  |
-| [ZOLAR](https://www.zolar.de/) | [reviews](https://www.kununu.com/de/zolar3) | Online Planung von PV-Anlagen |  |  |
-| [Ampeers Energy](https://www.ampeers.software/) | [reviews](https://www.kununu.com/de/ampeers-energy) | Dezentrale Energie |  | ✅ |
-| [enersis](https://www.enersis.ch/) | [reviews](https://www.kununu.com/de/enersis-europe) | Digitale Plattformen zur Planung und Simulation der Energiewende |  |  |
-| [Enpal](https://www.enpal.de/) | [reviews](https://www.kununu.com/de/enpal) | Solaranlagen mieten | ✅ |  |
-| [GFK Solar](https://gfk-solar.de/) |  | Regionaler Anbieter für Photovoltaik-Lösungen | ✅ |  |
-| [node.energy](https://www.node.energy/) |  | Automatisierung von Management und Planung von klimafreundlichen Energielösungen | ✅ |  |
-| [Octopus Energy](https://www.octopusenergy.de/) | [reviews](https://www.kununu.com/de/octopus-energy-germany) | Ökostromanbieter, der auf Digitalisierung setzt | ✅ |  |
+| [Power Plus Communications](https://www.ppc-ag.de) | [reviews](https://www.kununu.com/de/power-plus-communications3) | Smart metering solutions | ✅ |  |
+| [DIgSILENT](https://www.digsilent.de/de/home.html) | [reviews](https://www.kununu.com/de/digsilent) | Simulation and grid integration of renewable energy | ✅ |  |
+| [smartblue AG](http://www.smartblue.de) |  | Monitoring of PV systems |  |  |
+| [SENEC](https://www.senec.com) | [reviews](https://www.kununu.com/de/senec1) | Battery storage and energy solutions |  |  |
+| [KACO new energy](https://kaco-newenergy.com) | [reviews](https://www.kununu.com/de/kaco-new-energy4) | Inverters for PV and battery storage |  |  |
+| [E3/DC](https://www.e3dc.com/) | [reviews](https://www.kununu.com/de/e3dc2) | Home battery storage for solar systems | ✅ |  |
+| [Optimax Energy](https://www.optimax-energy.de) | [reviews](https://www.kununu.com/de/optimax-energy1) | Services for trading renewable energy | ✅ |  |
+| [LichtBlick](https://www.lichtblick.de) | [reviews](https://www.kununu.com/de/lichtblick) | Green electricity supplier |  |  |
+| [ZOLAR](https://www.zolar.de/) | [reviews](https://www.kununu.com/de/zolar3) | Online planning of PV systems |  |  |
+| [Ampeers Energy](https://www.ampeers.software/) | [reviews](https://www.kununu.com/de/ampeers-energy) | Decarbonization planning software for housing companies |  | ✅ |
+| [enersis](https://www.enersis.ch/) | [reviews](https://www.kununu.com/de/enersis-europe) | Digital platforms for planning and simulating the energy transition |  |  |
+| [Enpal](https://www.enpal.de/) | [reviews](https://www.kununu.com/de/enpal) | Solar systems for rent | ✅ |  |
+| [GFK Solar](https://gfk-solar.de/) |  | Regional provider of PV solutions | ✅ |  |
+| [node.energy](https://www.node.energy/) |  | Software for planning and managing climate-friendly energy systems | ✅ |  |
+| [Octopus Energy](https://www.octopusenergy.de/) | [reviews](https://www.kununu.com/de/octopus-energy-germany) | Green electricity supplier with a digital focus | ✅ |  |
 | [e2m](https://e2m.energy/) | [reviews](https://www.kununu.com/de/energy2market1) | Virtual power plant operator |  |  |
-| [envelio](https://envelio.com/de/) |  | Digitalisierungsplattform für Energienetze | ✅ |  |
-| [ENERTRAG](https://enertrag.com) | [reviews](https://www.kununu.com/de/enertrag1) | Erzeuger von Windenergie | ✅ |  |
-| [Memodo](https://www.memodo.de) | [reviews](https://www.kununu.com/de/memodo-kg) | Photovoltaik-Großhandel | ✅ |  |
+| [envelio](https://envelio.com/de/) |  | Digital platform for power grids | ✅ |  |
+| [ENERTRAG](https://enertrag.com) | [reviews](https://www.kununu.com/de/enertrag1) | Wind energy producer | ✅ |  |
+| [Memodo](https://www.memodo.de) | [reviews](https://www.kununu.com/de/memodo-kg) | PV wholesaler | ✅ |  |
 | [einhundert Energie](https://einhundert.de/) | [reviews](https://www.kununu.com/de/einhundert-energie) | Solar power for tenants in apartment buildings | ✅ |  |
-| [be4energy](https://www.be4energy.com/) |  | Hard- und Software rund um die Energiewende | ✅ |  |
-| [greenventory](https://greenventory.de/) |  | Inventarisierung und Analyse verteilter Energiesysteme | ✅ |  |
-| [Valentin Software](https://valentin-software.com/) | [reviews](https://www.kununu.com/de/valentin-software) | Planungs- und Simulationssoftware für Erneuerbare Energien |  |  |
-| [Opernikus](https://opernikus.de/) |  | IT-Projektpartner für die Digitalisierung der Energieversorgung |  |  |
+| [be4energy](https://www.be4energy.com/) |  | Hardware and software for the energy transition | ✅ |  |
+| [greenventory](https://greenventory.de/) |  | Mapping and analysis of distributed energy systems | ✅ |  |
+| [Valentin Software](https://valentin-software.com/) | [reviews](https://www.kununu.com/de/valentin-software) | Planning and simulation software for renewable energy |  |  |
+| [Opernikus](https://opernikus.de/) |  | IT partner for digitalizing the energy supply |  |  |
 | [Solytic](https://www.solytic.com/) | [reviews](https://www.kununu.com/de/solytic1) | Develops a hardware-independent monitoring solution for photovoltaic power plants |  |  |
 | [Antire](https://antire.com/industries/energy) |  | AI and software for wind energy operations | ✅ |  |
 
@@ -327,30 +320,30 @@ Not able to work on sustainability in a full time job? Check out this list of [o
 | - | - | - | - | - |
 | [Wunder Mobility](https://www.wundermobility.com/) | [reviews](https://www.kununu.com/de/wunder-mobility) | Technology to launch and scale shared mobility services | ✅ |  |
 | [nextbike](https://www.nextbike.de) | [reviews](https://www.kununu.com/de/nextbike1) | Bike sharing |  |  |
-| [INVERS](https://invers.com) | [reviews](https://www.kununu.com/de/inversgmbh) | Anbieter für Carsharing Software | ✅ |  |
+| [INVERS](https://invers.com) | [reviews](https://www.kununu.com/de/inversgmbh) | Car sharing software | ✅ |  |
 | [Cambio Carsharing](https://www.cambio-carsharing.de/) | [reviews](https://www.kununu.com/de/cambio-stadtteilauto-carsharing1) | Car sharing provider |  |  |
-| [emmy](https://emmy-sharing.de/) | [reviews](https://www.kununu.com/de/emmy-sharing1) | Elektro-Roller Sharing | ✅ |  |
-| [MOQO](https://moqo.de/) | [reviews](https://www.kununu.com/de/digital-mobility-solutions2) | Software für Shared Mobility Projekte | ✅ |  |
+| [emmy](https://emmy-sharing.de/) | [reviews](https://www.kununu.com/de/emmy-sharing1) | Electric scooter sharing | ✅ |  |
+| [MOQO](https://moqo.de/) | [reviews](https://www.kununu.com/de/digital-mobility-solutions2) | Software for shared mobility projects | ✅ |  |
 
 
 #### Sustainable Consumption
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
-| [Avocado Store](https://www.avocadostore.de/) | [reviews](https://www.kununu.com/de/avocado-store) | Online Marktplatz für nachhaltige Produkte |  |  |
-| [momox](https://www.momox.de/) | [reviews](https://www.kununu.com/de/momox) | Recommerce-Anbieter für gebrauchte Bücher, CDs, DVDs und Spiele | ✅ |  |
-| [fairmondo](https://www.fairmondo.de) |  | faire Alternative zu den Marktriesen im Online-Handel |  | ✅ |
-| [Waschbär](https://www.waschbaer.de) | [reviews](https://www.kununu.com/de/waschbaer-umweltversand-triaz) | Online Shop für umweltgerechte und sozialverträgliche Produkte | ✅ |  |
-| [etepetete](https://etepetete-bio.de/) | [reviews](https://www.kununu.com/de/etepetete) | krummes Gemüse | ✅ |  |
+| [Avocado Store](https://www.avocadostore.de/) | [reviews](https://www.kununu.com/de/avocado-store) | Online marketplace for sustainable products |  |  |
+| [momox](https://www.momox.de/) | [reviews](https://www.kununu.com/de/momox) | Resale of used books, CDs, DVDs and games | ✅ |  |
+| [fairmondo](https://www.fairmondo.de) |  | Fair alternative to the big online marketplaces |  | ✅ |
+| [Waschbär](https://www.waschbaer.de) | [reviews](https://www.kununu.com/de/waschbaer-umweltversand-triaz) | Online shop for eco-friendly and fair products | ✅ |  |
+| [etepetete](https://etepetete-bio.de/) | [reviews](https://www.kununu.com/de/etepetete) | Delivery of imperfect produce | ✅ |  |
 
 
 #### Sustainable Mobility
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
-| [raumobil](https://www.raumobil.com) | [reviews](https://www.kununu.com/de/raumobil) | smarte, digitale, grüne Mobilitätslösungen für Städte, Gemeinden, Quartiere, Veranstaltungsorte und Unternehmen |  |  |
-| [Jobrad](https://www.jobrad.org) | [reviews](https://www.kununu.com/de/jobrad) | Diensträder | ✅ |  |
-| [Company Bike Solutions](https://www.company-bike.com) | [reviews](https://www.kununu.com/de/company-bike-solutions2) | Diensträder | ✅ | ✅ |
+| [raumobil](https://www.raumobil.com) | [reviews](https://www.kununu.com/de/raumobil) | Smart, green mobility solutions for cities, municipalities and companies |  |  |
+| [JobRad](https://www.jobrad.org) | [reviews](https://www.kununu.com/de/jobrad) | Company bike leasing | ✅ |  |
+| [Company Bike Solutions](https://www.company-bike.com) | [reviews](https://www.kununu.com/de/company-bike-solutions2) | Company bike leasing | ✅ | ✅ |
 | [door2door](https://door2door.io/) | [reviews](https://www.kununu.com/de/door2doorde) | Closing gaps in public transport | ✅ |  |
 
 
@@ -362,14 +355,14 @@ Not able to work on sustainability in a full time job? Check out this list of [o
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
-| [Sympower](https://sympower.net/) | [reviews](https://www.glassdoor.com/Reviews/Sympower-Reviews-E1986968.htm) | Adding flexibility into to grid |  | ✅ |
+| [Sympower](https://sympower.net/) | [reviews](https://www.glassdoor.com/Reviews/Sympower-Reviews-E1986968.htm) | Adding flexibility to the grid |  | ✅ |
 
 
 #### Misc.
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
-| [Advanced Infrastructure](https://www.advanced-infrastructure.co.uk/) |  | Our mission is to "accelerate an informed, fair and affordable transition to a net zero energy system" | ✅ | ✅ |
+| [Advanced Infrastructure](https://www.advanced-infrastructure.co.uk/) |  | Data and tools for the transition to a net zero energy system | ✅ | ✅ |
 
 
 
@@ -387,7 +380,7 @@ Not able to work on sustainability in a full time job? Check out this list of [o
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
-| [Advanced Infrastructure](https://www.advanced-infrastructure.co.uk/) |  | Our mission is to "accelerate an informed, fair and affordable transition to a net zero energy system" | ✅ | ✅ |
+| [Advanced Infrastructure](https://www.advanced-infrastructure.co.uk/) |  | Data and tools for the transition to a net zero energy system | ✅ | ✅ |
 
 
 
@@ -398,7 +391,7 @@ Not able to work on sustainability in a full time job? Check out this list of [o
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
-| [VIOTAS](https://viotas.com/) |  | VIOTAS is a market-leading Smart Grid and Demand Response technology provider. |  | ✅ |
+| [VIOTAS](https://viotas.com/) |  | Smart grid and demand response technology |  | ✅ |
 
 
 
@@ -409,7 +402,7 @@ Not able to work on sustainability in a full time job? Check out this list of [o
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
-| [Sympower](https://sympower.net/) | [reviews](https://www.glassdoor.com/Reviews/Sympower-Reviews-E1986968.htm) | Adding flexibility into to grid |  | ✅ |
+| [Sympower](https://sympower.net/) | [reviews](https://www.glassdoor.com/Reviews/Sympower-Reviews-E1986968.htm) | Adding flexibility to the grid |  | ✅ |
 
 
 
@@ -420,7 +413,7 @@ Not able to work on sustainability in a full time job? Check out this list of [o
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
-| [ClimatePartner](https://www.climatepartner.com) | [reviews](https://www.kununu.com/de/climatepartner) | ClimatePartner enables companies and their customers to take climate action. | ✅ |  |
+| [ClimatePartner](https://www.climatepartner.com) | [reviews](https://www.kununu.com/de/climatepartner) | Climate action solutions for companies | ✅ |  |
 
 
 #### Energy Efficiency
@@ -449,14 +442,14 @@ Not able to work on sustainability in a full time job? Check out this list of [o
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
-| [Circularise](https://www.circularise.com/) |  | Supply Chain Transparency for a Circular Economy |  |  |
+| [Circularise](https://www.circularise.com/) |  | Supply chain transparency for a circular economy |  |  |
 
 
 #### Energy Efficiency
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
-| [Sympower](https://sympower.net/) | [reviews](https://www.glassdoor.com/Reviews/Sympower-Reviews-E1986968.htm) | Adding flexibility into to grid |  | ✅ |
+| [Sympower](https://sympower.net/) | [reviews](https://www.glassdoor.com/Reviews/Sympower-Reviews-E1986968.htm) | Adding flexibility to the grid |  | ✅ |
 
 
 #### Misc.
@@ -464,7 +457,7 @@ Not able to work on sustainability in a full time job? Check out this list of [o
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
 | [Metabolic](https://www.metabolic.nl) | [reviews](https://www.glassdoor.com/Reviews/Metabolic-Reviews-E1257662.htm) | Sustainability consulting |  | ✅ |
-| [Triodos Bank](https://www.triodos.com/) | [reviews](https://www.glassdoor.com/Reviews/Triodos-Bank-Reviews-E27126.htm) | Sustainable Banking | ✅ |  |
+| [Triodos Bank](https://www.triodos.com/) | [reviews](https://www.glassdoor.com/Reviews/Triodos-Bank-Reviews-E27126.htm) | Sustainable banking | ✅ |  |
 
 
 #### Renewable Energies
@@ -478,7 +471,7 @@ Not able to work on sustainability in a full time job? Check out this list of [o
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
-| [Vanmoof](https://www.vanmoof.com) | [reviews](https://www.glassdoor.com/Reviews/VANMOOF-Reviews-E1032387.htm) | E-Bike manufacturer |  |  |
+| [VanMoof](https://www.vanmoof.com) | [reviews](https://www.glassdoor.com/Reviews/VANMOOF-Reviews-E1032387.htm) | E-Bike manufacturer |  |  |
 
 
 
@@ -513,7 +506,7 @@ Not able to work on sustainability in a full time job? Check out this list of [o
 | - | - | - | - | - |
 | [Terraformation](https://www.terraformation.com/) |  | Solving climate change with forest restoration |  | ✅ |
 | [HappyCow](https://www.happycow.net/) |  | Find vegan and vegetarian restaurants |  | ✅ |
-| [Propagate](https://propagateag.com/) |  | Regenerative Agriculture |  | ✅ |
+| [Propagate](https://propagateag.com/) |  | Regenerative agriculture |  | ✅ |
 
 
 #### Renewable Energies
@@ -531,7 +524,7 @@ Not able to work on sustainability in a full time job? Check out this list of [o
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
-| [winnow](https://www.winnowsolutions.com) | [reviews](https://www.glassdoor.com/Reviews/Winnow-Solutions-Reviews-E1857734.htm) | Reduction of food waste in commercial kitchens |  |  |
+| [Winnow](https://www.winnowsolutions.com) | [reviews](https://www.glassdoor.com/Reviews/Winnow-Solutions-Reviews-E1857734.htm) | Reduction of food waste in commercial kitchens |  |  |
 
 
 
@@ -553,7 +546,7 @@ Not able to work on sustainability in a full time job? Check out this list of [o
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
-| [ClimatePartner](https://www.climatepartner.com) | [reviews](https://www.kununu.com/de/climatepartner) | ClimatePartner enables companies and their customers to take climate action. | ✅ |  |
+| [ClimatePartner](https://www.climatepartner.com) | [reviews](https://www.kununu.com/de/climatepartner) | Climate action solutions for companies | ✅ |  |
 
 
 
@@ -564,24 +557,24 @@ Not able to work on sustainability in a full time job? Check out this list of [o
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
-| [ClimatePartner](https://www.climatepartner.com) | [reviews](https://www.kununu.com/de/climatepartner) | ClimatePartner enables companies and their customers to take climate action. | ✅ |  |
+| [ClimatePartner](https://www.climatepartner.com) | [reviews](https://www.kununu.com/de/climatepartner) | Climate action solutions for companies | ✅ |  |
 | [CarbonCloud](https://carboncloud.com/) |  | Climate footprint for food brands | ✅ |  |
-| [ClimateView](https://www.climateview.global/) |  | Plan, simulate and execute your climate transition. |  | ✅ |
+| [ClimateView](https://www.climateview.global/) |  | Plan, simulate and execute your climate transition |  | ✅ |
 
 
 #### Energy Efficiency
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
-| [Sympower](https://sympower.net/) | [reviews](https://www.glassdoor.com/Reviews/Sympower-Reviews-E1986968.htm) | Adding flexibility into to grid |  | ✅ |
+| [Sympower](https://sympower.net/) | [reviews](https://www.glassdoor.com/Reviews/Sympower-Reviews-E1986968.htm) | Adding flexibility to the grid |  | ✅ |
 
 
 #### Misc.
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
-| [Orbital](https://orbital-systems.com/) |  | water and energy saving showers | ✅ |  |
-| [Karma](https://www.karma.life/) |  | Food Saving |  | ✅ |
+| [Orbital](https://orbital-systems.com/) |  | Water- and energy-saving showers | ✅ |  |
+| [Karma](https://www.karma.life/) |  | Food saving |  | ✅ |
 
 
 
@@ -592,23 +585,23 @@ Not able to work on sustainability in a full time job? Check out this list of [o
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
-| [Zerofy](https://www.zerofy.net) |  | Carbon tracking and reduction for households / consumers. |  | ✅ |
-| [ClimatePartner](https://www.climatepartner.com) | [reviews](https://www.kununu.com/de/climatepartner) | ClimatePartner enables companies and their customers to take climate action. | ✅ |  |
-| [myclimate](https://www.myclimate.org) |  | Beratung, Bildung und Projekte rund um das Thema Klimaschutz |  |  |
+| [Zerofy](https://www.zerofy.net) |  | Carbon tracking and reduction for households |  | ✅ |
+| [ClimatePartner](https://www.climatepartner.com) | [reviews](https://www.kununu.com/de/climatepartner) | Climate action solutions for companies | ✅ |  |
+| [myclimate](https://www.myclimate.org) |  | Consulting, education and projects for climate protection |  |  |
 
 
 #### Circular Economy
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
-| [LivingPackets](https://livingpackets.com) |  | Wiederverwendbare Versandboxen |  |  |
+| [LivingPackets](https://livingpackets.com) |  | Reusable shipping boxes |  |  |
 
 
 #### Electric Mobility
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
-| [Designwerk](https://www.designwerk.com/) |  | Entwicklung rund um die Elektromobilität |  |  |
+| [Designwerk](https://www.designwerk.com/) |  | Electric mobility development |  |  |
 
 
 #### Energy Efficiency
@@ -616,14 +609,14 @@ Not able to work on sustainability in a full time job? Check out this list of [o
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
 | [tiko](https://tiko.ch/) | [reviews](https://www.glassdoor.com/Reviews/tiko-Energy-Solutions-Reviews-E4844732.htm) | Energy analytics for homes |  |  |
-| [ECCO2](https://www.ecco2.ch) |  | Predictive heating controll |  |  |
+| [ECCO2](https://www.ecco2.ch) |  | Predictive heating control |  |  |
 
 
 #### Renewable Energies
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
-| [enersis](https://www.enersis.ch/) | [reviews](https://www.kununu.com/de/enersis-europe) | Digitale Plattformen zur Planung und Simulation der Energiewende |  |  |
+| [enersis](https://www.enersis.ch/) | [reviews](https://www.kununu.com/de/enersis-europe) | Digital platforms for planning and simulating the energy transition |  |  |
 | [3S Solar Plus](https://www.3s-solar.com/en/) |  | Solar roofs |  |  |
 
 
@@ -635,7 +628,7 @@ Not able to work on sustainability in a full time job? Check out this list of [o
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
-| [gogoro](https://www.gogoro.com/) | [reviews](https://www.glassdoor.com/Reviews/Gogoro-Reviews-E1384356.htm) | e-scooters with swapable batteries |  |  |
+| [Gogoro](https://www.gogoro.com/) | [reviews](https://www.glassdoor.com/Reviews/Gogoro-Reviews-E1384356.htm) | E-scooters with swappable batteries |  |  |
 
 
 
@@ -646,8 +639,8 @@ Not able to work on sustainability in a full time job? Check out this list of [o
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
-| [ClimatePartner](https://www.climatepartner.com) | [reviews](https://www.kununu.com/de/climatepartner) | ClimatePartner enables companies and their customers to take climate action. | ✅ |  |
-| [Sylvera](https://www.sylvera.com/) | [reviews](https://www.glassdoor.com/Reviews/Sylvera-Reviews-E4885878.htm) | quantitative and qualitative data on offset projects |  | ✅ |
+| [ClimatePartner](https://www.climatepartner.com) | [reviews](https://www.kununu.com/de/climatepartner) | Climate action solutions for companies | ✅ |  |
+| [Sylvera](https://www.sylvera.com/) | [reviews](https://www.glassdoor.com/Reviews/Sylvera-Reviews-E4885878.htm) | Quantitative and qualitative data on offset projects |  | ✅ |
 | [Lune](https://lune.co/) |  | CO2 emissions calculation for logistics and shipping |  | ✅ |
 | [CarbonChain](https://carbonchain.com/) |  | Measure carbon emissions |  |  |
 | [Green Project](https://www.greenprojecttech.com/) | [reviews](https://www.glassdoor.com/Reviews/Emitwise-Reviews-E3915102.htm) | Carbon accounting and climate management platform |  |  |
@@ -658,7 +651,7 @@ Not able to work on sustainability in a full time job? Check out this list of [o
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
-| [Sense](https://sense.com/) | [reviews](https://www.glassdoor.com/Reviews/Sense-Reviews-E1367372.htm) | Sense’s mission is to reduce global carbon emissions by making homes smart and efficient. | ✅ | ✅ |
+| [Sense](https://sense.com/) | [reviews](https://www.glassdoor.com/Reviews/Sense-Reviews-E1367372.htm) | Home energy monitoring | ✅ | ✅ |
 
 
 #### Misc.
@@ -666,8 +659,8 @@ Not able to work on sustainability in a full time job? Check out this list of [o
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
 | [allplants](https://allplants.com/) | [reviews](https://www.glassdoor.co.uk/Reviews/Allplants-Reviews-E2958180.htm) | Vegan meals delivered |  | ✅ |
-| [Karma](https://www.karma.life/) |  | Food Saving |  | ✅ |
-| [Advanced Infrastructure](https://www.advanced-infrastructure.co.uk/) |  | Our mission is to "accelerate an informed, fair and affordable transition to a net zero energy system" | ✅ | ✅ |
+| [Karma](https://www.karma.life/) |  | Food saving |  | ✅ |
+| [Advanced Infrastructure](https://www.advanced-infrastructure.co.uk/) |  | Data and tools for the transition to a net zero energy system | ✅ | ✅ |
 
 
 #### Renewable Energies
@@ -683,7 +676,7 @@ Not able to work on sustainability in a full time job? Check out this list of [o
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
-| [ITO World](https://www.itoworld.com/) | [reviews](https://www.glassdoor.com/Reviews/Ito-World-Reviews-E3350756.htm) | Enhance passenger experience and operational efficiency by analysing, adjusting and distributing highly accurate real-time public transit data. |  | ✅ |
+| [ITO World](https://www.itoworld.com/) | [reviews](https://www.glassdoor.com/Reviews/Ito-World-Reviews-E3350756.htm) | Real-time public transit data |  | ✅ |
 
 
 
@@ -694,11 +687,11 @@ Not able to work on sustainability in a full time job? Check out this list of [o
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
-| [Zerofy](https://www.zerofy.net) |  | Carbon tracking and reduction for households / consumers. |  | ✅ |
+| [Zerofy](https://www.zerofy.net) |  | Carbon tracking and reduction for households |  | ✅ |
 | [wren](https://www.wren.co/) |  | Personal carbon offsetting |  |  |
 | [Watershed](https://watershed.com/) | [reviews](https://www.glassdoor.com/Reviews/Watershed-Reviews-E4668328.htm) | Helping companies cut carbon |  | ✅ |
 | [Heirloom](https://www.heirloomcarbon.com/) |  | Removing 1 billion tons of carbon dioxide by 2035 |  |  |
-| [Commons](https://www.thecommons.earth/) |  | Commons harnesses the collective power of people to tackle the climate crisis, starting with the emissions from their own spending. | ✅ | ✅ |
+| [Commons](https://www.thecommons.earth/) |  | App to cut the emissions of your own spending | ✅ | ✅ |
 | [Patch](https://www.patch.io/) |  | API-first carbon removal |  | ✅ |
 | [Applied Carbon](https://www.appliedcarbon.com/) |  | Mobile machines that turn crop residues into biochar | ✅ |  |
 | [Relae](https://relae.co/) |  | Carbon management: science-based advice and AI forest monitoring |  | ✅ |
@@ -708,8 +701,8 @@ Not able to work on sustainability in a full time job? Check out this list of [o
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
-| [AMP Sortation](https://ampsortation.com/) | [reviews](https://www.glassdoor.com/Reviews/AMP-Reviews-E1754764.htm) | AMP is applying AI-powered sortation at scale to modernize the world's recycling infrastructure and maximize the value in waste. | ✅ | ✅ |
-| [Kaiyo](https://kaiyo.com) | [reviews](https://www.glassdoor.com/Reviews/Kaiyo-New-York-City-Reviews-EI_IE3279574.0,5_IL.6,19_IM615.htm) | Used-Furniture marketplace |  |  |
+| [AMP Sortation](https://ampsortation.com/) | [reviews](https://www.glassdoor.com/Reviews/AMP-Reviews-E1754764.htm) | AI-powered waste sorting for recycling | ✅ | ✅ |
+| [Kaiyo](https://kaiyo.com) | [reviews](https://www.glassdoor.com/Reviews/Kaiyo-New-York-City-Reviews-EI_IE3279574.0,5_IL.6,19_IM615.htm) | Used furniture marketplace |  |  |
 | [Glacier](https://endwaste.io/) |  | Robots for recycling |  |  |
 
 
@@ -727,7 +720,7 @@ Not able to work on sustainability in a full time job? Check out this list of [o
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
-| [Sense](https://sense.com/) | [reviews](https://www.glassdoor.com/Reviews/Sense-Reviews-E1367372.htm) | Sense’s mission is to reduce global carbon emissions by making homes smart and efficient. | ✅ | ✅ |
+| [Sense](https://sense.com/) | [reviews](https://www.glassdoor.com/Reviews/Sense-Reviews-E1367372.htm) | Home energy monitoring | ✅ | ✅ |
 | [OhmConnect](https://www.ohmconnect.com/) | [reviews](https://www.glassdoor.com/Reviews/OhmConnect-Reviews-E1899586.htm) | Save energy and get paid | ✅ | ✅ |
 
 
@@ -738,9 +731,9 @@ Not able to work on sustainability in a full time job? Check out this list of [o
 | [Apeel](https://www.apeel.com/) | [reviews](https://www.glassdoor.com/Reviews/Apeel-Sciences-Reviews-E1366431.htm) | Plant-based protection for food |  | ✅ |
 | [LIFTE H2](https://lifteh2.de/) |  | Hydrogen supply chains |  |  |
 | [Mast Reforestation](https://mastreforest.com/) | [reviews](https://www.glassdoor.com/Reviews/DroneSeed-Reviews-E2860929.htm) | Scalable reforestation via drones |  | ✅ |
-| [Full Harvest](https://fullharvest.ai/) | [reviews](https://www.glassdoor.com/Reviews/Full-Harvest-Reviews-E1556155.htm) | Source Surplus & Imperfect Produce Online |  |  |
+| [Full Harvest](https://fullharvest.ai/) | [reviews](https://www.glassdoor.com/Reviews/Full-Harvest-Reviews-E1556155.htm) | Source surplus and imperfect produce online |  |  |
 | [Afresh](https://www.afresh.com/) | [reviews](https://www.glassdoor.com/Reviews/Afresh-Technologies-Reviews-E2506321.htm) | AI-powered food waste reduction |  | ✅ |
-| [Culdesac](https://culdesac.com/) | [reviews](https://www.glassdoor.com/Reviews/Culdesac-Reviews-E4410206.htm) | Car-Free Neighborhoods |  | ✅ |
+| [Culdesac](https://culdesac.com/) | [reviews](https://www.glassdoor.com/Reviews/Culdesac-Reviews-E4410206.htm) | Car-free neighborhoods |  | ✅ |
 
 
 #### Renewable Energies
@@ -748,19 +741,19 @@ Not able to work on sustainability in a full time job? Check out this list of [o
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
 | [BlocPower](https://www.blocpower.io) | [reviews](https://www.glassdoor.com/Reviews/BlocPower-Reviews-E1453559.htm) | Heat pump systems |  | ✅ |
-| [Raptor Maps](https://raptormaps.com/) | [reviews](https://www.glassdoor.com/Reviews/Raptor-Maps-Reviews-E2276080.htm) | Analytics, Insights & Productivity Software for the Entire Solar Lifecycle | ✅ | ✅ |
-| [Aurora Solar](https://www.aurorasolar.com/) |  | Software for Solar Design and Sales |  | ✅ |
+| [Raptor Maps](https://raptormaps.com/) | [reviews](https://www.glassdoor.com/Reviews/Raptor-Maps-Reviews-E2276080.htm) | Analytics, insights and productivity software for the entire solar lifecycle | ✅ | ✅ |
+| [Aurora Solar](https://www.aurorasolar.com/) |  | Software for solar design and sales |  | ✅ |
 | [Arcadia](https://www.arcadia.com/) |  | Tech platform that makes clean energy accessible in the USA |  | ✅ |
-| [Clean Power Research](https://www.cleanpower.com/) | [reviews](https://www.glassdoor.com/Reviews/Clean-Power-Research-Reviews-E835005.htm) | Sofware for renewable energies |  |  |
+| [Clean Power Research](https://www.cleanpower.com/) | [reviews](https://www.glassdoor.com/Reviews/Clean-Power-Research-Reviews-E835005.htm) | Software for renewable energies |  |  |
 | [Omnidian](https://www.omnidian.com/) | [reviews](https://www.glassdoor.com/Reviews/Omnidian-Reviews-E2191560.htm) | Clean energy investments |  | ✅ |
 | [Palmetto](https://palmetto.com/) | [reviews](https://www.glassdoor.com/Reviews/Palmetto-Reviews-E1554901.htm) | Helping homeowners with solar |  | ✅ |
 | [Nexamp](https://www.nexamp.com/) | [reviews](https://www.glassdoor.com/Reviews/Nexamp-Reviews-E808217_P3.htm) | Solar for communities and homeowners |  |  |
 | [Everlight Solar](https://www.everlightsolar.com/) | [reviews](https://www.glassdoor.com/Reviews/Everlight-Solar-Reviews-E3183804.htm) | Everlight Solar enables households to own their power |  | ✅ |
-| [Voltaiq](https://www.voltaiq.com/) | [reviews](https://www.glassdoor.com/Reviews/Voltaiq-Reviews-E2476462.htm) | Battery Intelligence Platform |  | ✅ |
-| [QuantumScape](https://www.quantumscape.com/) | [reviews](https://www.glassdoor.com/Reviews/Quantumscape-Reviews-E1349613.htm) | solid-state lithium-metal batteries |  |  |
-| [EnergySage](https://www.energysage.com/) | [reviews](https://www.glassdoor.com/Reviews/EnergySage-Reviews-E1018842.htm) | solar quotes online |  |  |
+| [Voltaiq](https://www.voltaiq.com/) | [reviews](https://www.glassdoor.com/Reviews/Voltaiq-Reviews-E2476462.htm) | Battery intelligence platform |  | ✅ |
+| [QuantumScape](https://www.quantumscape.com/) | [reviews](https://www.glassdoor.com/Reviews/Quantumscape-Reviews-E1349613.htm) | Solid-state lithium-metal batteries |  |  |
+| [EnergySage](https://www.energysage.com/) | [reviews](https://www.glassdoor.com/Reviews/EnergySage-Reviews-E1018842.htm) | Solar quotes online |  |  |
 | [Myst AI](https://www.myst.ai/) |  | Forecasting for renewable energies |  | ✅ |
-| [Form Energy](https://formenergy.com/) | [reviews](https://www.glassdoor.com/Reviews/Form-Energy-Reviews-E3201025.htm) | multi-day energy storage systems | ✅ |  |
+| [Form Energy](https://formenergy.com/) | [reviews](https://www.glassdoor.com/Reviews/Form-Energy-Reviews-E3201025.htm) | Multi-day energy storage systems | ✅ |  |
 
 
 #### Sustainable Consumption
