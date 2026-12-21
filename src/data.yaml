@@ -319,8 +319,8 @@ jobs:
         long: 12.9368036
     review: https://www.kununu.com/de/fenecon
   - name: IngSoft
-    website: https://energiemanagement.ingsoft.de/
-    description: Software für Energiemanagment
+    website: https://www.ingsoft.com/de-de/
+    description: Energy management software
     remote: false
     speculative: true
     field: Renewable Energies
@@ -373,17 +373,6 @@ jobs:
         lat: 47.5648648
         long: 7.7819459
     review: https://www.kununu.com/de/energiedienst-gruppe
-  - name: mobisol
-    website: http://www.plugintheworld.com/
-    description: Smart Solar Home Systems
-    remote: false
-    speculative: false
-    field: Renewable Energies
-    geo:
-      - country: Germany
-        lat: 52.5003124
-        long: 13.435008
-    review: https://www.kununu.com/de/mobisol
   - name: Power Plus Communications
     website: https://www.ppc-ag.de
     description: Smart Metering Lösungen
@@ -438,17 +427,6 @@ jobs:
       - country: Germany
         lat: 49.1760533
         long: 9.2298474
-    review: https://www.kununu.com/de/kaco-new-energy4
-  - name: greenergetic
-    website: https://www.greenergetic.de
-    description: Abwicklung, Betreuung und Verkaufsförderung von Solaranlagen
-    remote: false
-    speculative: false
-    field: Renewable Energies
-    geo:
-      - country: Germany
-        lat: 52.0138821
-        long: 8.5689538
     review: https://www.kununu.com/de/kaco-new-energy4
   - name: E3/DC
     website: https://www.e3dc.com/
@@ -548,17 +526,6 @@ jobs:
       - country: Germany
         lat: 52.4845442
         long: 13.437781
-    review:
-  - name: has-to-be
-    website: https://has-to-be.com
-    description: Plattform für E-Mobilität
-    remote: false
-    speculative: true
-    field: Electric Mobility
-    geo:
-      - country: Austria
-        lat: 47.3860794
-        long: 13.4570338
     review:
   - name: fleetster
     website: https://www.fleetster.de
@@ -889,17 +856,6 @@ jobs:
         lat: 48.1575568
         long: 11.5516202
     review:
-  - name: WAVES
-    website: https://waves.lu
-    description: Ermittlung des Carbon Footprints für Transporte, Produkte und Unternehmen
-    remote: false
-    speculative: false
-    field: Carbon Analysis, Capture and Offsetting
-    geo:
-      - country: Luxembourg
-        lat: 49.6044039
-        long: 6.1357507
-    review:
   - name: ecosia
     website: https://www.ecosia.org/
     description: Eine Suchmaschine, die Bäume pflanzt
@@ -1173,17 +1129,6 @@ jobs:
         lat: 47.8776957
         long: 11.6998051
     review:
-  - name: Solarmax
-    website: https://solarmax.com/de/
-    description: Hersteller von Wechelrichtern und Batteriesystemen
-    remote: false
-    speculative: false
-    field: Renewable Energies
-    geo:
-      - country: Germany
-        lat: 48.3445307
-        long: 10.316126
-    review:
   - name: Clean Power Research
     website: https://www.cleanpower.com/
     description: Sofware for renewable energies
@@ -1208,7 +1153,7 @@ jobs:
     review: https://www.kununu.com/de/energy2market1
   - name: ChargePoint
     website: https://www.chargepoint.com/
-    description: Charging Solution
+    description: EV charging network and software
     remote: true
     speculative: false
     field: Electric Mobility
@@ -1216,12 +1161,15 @@ jobs:
       - country: India
         lat: 28.4436319
         long: 76.9799547
+      - country: India
+        lat: 12.9716
+        long: 77.5946
       - country: USA
         lat: 37.2824436
         long: -121.9830633
-      - country: USA
-        lat: 51.4523762
-        long: -0.9935331
+      - country: Austria
+        lat: 47.3860794
+        long: 13.4570338
     review: https://www.glassdoor.com/Reviews/ChargePoint-Reviews-E722356.htm
   - name: ECCO2
     website: https://www.ecco2.ch
@@ -1281,17 +1229,6 @@ jobs:
         lat: 51.2102466
         long: 6.8079118
     review:
-  - name: unown
-    website: https://unown-fashion.com
-    description: Kleidung leasen
-    remote: true
-    speculative: false
-    field: Misc.
-    geo:
-      - country: Germany
-        lat: 53.5689738
-        long: 9.8990873
-    review:
   - name: vilisto
     website: https://www.vilisto.de/
     description: Digitales Wärmemanagment
@@ -1350,17 +1287,6 @@ jobs:
         lat: -30.050392
         long: -51.2297199
     review: https://www.kununu.com/de/door2doorde
-  - name: The Mother Nature
-    website: https://themothernature.app/
-    description: Persönlichen CO2-Fußabdruck brechnen und kompensieren
-    remote: false
-    speculative: false
-    field: Carbon Analysis, Capture and Offsetting
-    geo:
-      - country: Germany
-        lat: 52.5374048
-        long: 13.4082116
-    review:
   - name: Kaiyo
     website: https://kaiyo.com
     description: Used-Furniture marketplace
@@ -1406,8 +1332,8 @@ jobs:
         long: 13.3853276
     review:
   - name: Lune
-    website: https://lune.co
-    description: API powered carbon offsetting
+    website: https://lune.co/
+    description: CO2 emissions calculation for logistics and shipping
     remote: true
     speculative: false
     field: Carbon Analysis, Capture and Offsetting
@@ -1493,17 +1419,6 @@ jobs:
         lat: 52.5182714
         long: 13.3862891
     review: https://www.kununu.com/de/enertrag1
-  - name: Q-Energy
-    website: https://qed.de
-    description: Akquisition und Entwicklung von EE Projekten
-    remote: false
-    speculative: false
-    field: Renewable Energies
-    geo:
-      - country: Germany
-        lat: 52.5244338
-        long: 13.4047736
-    review:
   - name: Memodo
     website: https://www.memodo.de
     description: Photovoltaik-Großhandel
@@ -1526,17 +1441,6 @@ jobs:
         lat: 30.3071
         long: -43.374
     review: https://www.glassdoor.com/Reviews/Voltus-Reviews-E2090197.htm
-  - name: Lune
-    website: https://lune.co/
-    description: Making products or services climate positive by default
-    remote: true
-    speculative: false
-    field: Carbon Analysis, Capture and Offsetting
-    geo:
-      - country: Remote
-        lat: 30.3081
-        long: -43.384
-    review:
   - name: Solar Monkey
     website: https://solarmonkey.io/
     description: Solar panel software
@@ -1592,9 +1496,9 @@ jobs:
         lat: 47.6054185
         long: -122.3373539
     review: https://www.glassdoor.com/Reviews/Omnidian-Reviews-E2191560.htm
-  - name: Climate Robotics
-    website: https://www.climaterobotics.com
-    description: They build robotics and artificial intelligence to fight climate change
+  - name: Applied Carbon
+    website: https://www.appliedcarbon.com/
+    description: Mobile machines that turn crop residues into biochar
     remote: false
     speculative: true
     field: Carbon Analysis, Capture and Offsetting
@@ -1615,7 +1519,7 @@ jobs:
         long: -74.006
     review:
   - name: LIFTE H2
-    website: https://www.lifteh2.com/
+    website: https://lifteh2.de/
     description: Hydrogen supply chains
     remote: false
     speculative: false
@@ -1784,17 +1688,6 @@ jobs:
         lat: 37.8711946
         long: -122.2758116
     review: https://www.glassdoor.com/Reviews/Voltaiq-Reviews-E2476462.htm
-  - name: Opus One Solutions
-    website: https://www.opusonesolutions.com/
-    description: Helping utilities optimize energy planning, operations and market management
-    remote: false
-    speculative: false
-    field: Renewable Energies
-    geo:
-      - country: Canada
-        lat: 43.6529484
-        long: -79.3743849
-    review: https://www.glassdoor.com/Reviews/Opus-One-Solutions-Reviews-E1516067.htm
   - name: be4energy
     website: https://www.be4energy.com/
     description: Hard- und Software rund um die Energiewende
@@ -1872,17 +1765,6 @@ jobs:
         lat: 48.0306024
         long: 7.8538307
     review:
-  - name: Nautilus Labs
-    website: https://nautiluslabs.com/
-    description: Efficiency of ocean commerce through artificial intelligence
-    remote: true
-    speculative: true
-    field: Misc.
-    geo:
-      - country: USA
-        lat: 40.739905
-        long: -73.9926739
-    review: https://www.glassdoor.com/Reviews/Nautilus-Labs-Reviews-E1937449.htm
   - name: Culdesac
     website: https://culdesac.com/
     description: Car-Free Neighborhoods
@@ -1941,17 +1823,6 @@ jobs:
         lat: 52.4827494
         long: 13.3553999
     review: https://www.kununu.com/de/oekotec-energiemanagement
-  - name: Leasing for Good
-    website: https://www.leasingforgood.com
-    description: Software for circular fashion practices
-    remote: true
-    speculative: false
-    field: Sustainable Consumption
-    geo:
-      - country: Germany
-        lat: 53.5695916
-        long: 9.8985829
-    review:
   - name: Imperfect Foods
     website: https://www.imperfectfoods.com/
     description: Imperfect food delivery
@@ -1985,17 +1856,6 @@ jobs:
         lat: 37.7957676
         long: -122.2747309
     review: https://www.glassdoor.com/Reviews/OhmConnect-Reviews-E1899586.htm
-  - name: Motiv
-    website: https://www.motivps.com/
-    description: Freeing fleets from fossil fuels
-    remote: false
-    speculative: false
-    field: Electric Mobility
-    geo:
-      - country: USA
-        lat: 37.5669774
-        long: -122.276191
-    review: https://www.glassdoor.com/Reviews/Motiv-Power-Systems-Reviews-E814313.htm
   - name: WeaveGrid
     website: https://www.weavegrid.com/
     description: Connecting electric vehicles to the grid
@@ -2175,23 +2035,6 @@ jobs:
         lat: 63.823627
         long: 20.2702224
     review:
-  - name: Crusoe
-    website: https://www.crusoeenergy.com
-    description: Reduce the routine flaring of natural gas
-    remote: false
-    speculative: false
-    field: Misc.
-    geo:
-      - country: USA
-        lat: 41.8341
-        long: -87.7321
-      - country: USA
-        lat: 39.7644
-        long: -104.8548
-      - country: USA
-        lat: 37.7493
-        long: -122.4767
-    review: https://www.glassdoor.com/Reviews/Crusoe-Energy-Systems-Reviews-E5310664.htm
   - name: Opernikus
     website: https://opernikus.de/
     description: IT-Projektpartner für die Digitalisierung der Energieversorgung
@@ -2203,28 +2046,6 @@ jobs:
         lat: 48.1290762
         long: 11.5671628
     review:
-  - name: Sunvigo
-    website: https://www.sunvigo.de/
-    description: Operates PV on your roof
-    remote: false
-    speculative: true
-    field: Renewable Energies
-    geo:
-      - country: Germany
-        lat: 50.872733
-        long: 6.9989388
-    review: https://www.kununu.com/de/sunvigo2
-  - name: Sono Motors
-    website: https://sonomotors.com/
-    description: Self-Charging Cars
-    remote: true
-    speculative: false
-    field: Electric Mobility
-    geo:
-      - country: Germany
-        lat: 48.2015339
-        long: 11.5457388
-    review: https://www.kununu.com/de/sono-motors1
   - name: Triodos Bank
     website: https://www.triodos.com/
     description: Sustainable Banking
@@ -2236,17 +2057,6 @@ jobs:
         lat: 52.0633204
         long: 5.2577462
     review: https://www.glassdoor.com/Reviews/Triodos-Bank-Reviews-E27126.htm
-  - name: Nel
-    website: https://nelhydrogen.com/
-    description: Hydrogen Electrolysers and Fueling Stations
-    remote: false
-    speculative: false
-    field: Renewable Energies
-    geo:
-      - country: USA
-        lat: 37.7152477
-        long: -122.1622186
-    review: https://www.glassdoor.com/Reviews/Nel-Hydrogen-Reviews-E3033082.htm
   - name: Propagate
     website: https://propagateag.com/
     description: Regenerative Agriculture
@@ -2393,12 +2203,6 @@ jobportals:
   - name: NachhaltigeJobs.de
     website: https://www.nachhaltigejobs.de/
     country: Germany
-  - name: Impactify
-    website: https://impactify.de/
-    country: Germany
-  - name: tbd.community
-    website: https://www.tbd.community/de/jobs
-    country: Germany
   - name: greenjobs
     website: https://www.greenjobs.de/index.html
     country: Germany
@@ -2409,7 +2213,7 @@ jobportals:
     website: https://www.greenrecruitmentcompany.com/
     country: Worldwide
   - name: Climatebase
-    website: https://climate.careers
+    website: https://climatebase.org/
     country: Worldwide
   - name: Greenjobs
     website: https://greenjobs.nl/
@@ -2418,14 +2222,11 @@ jobportals:
     website: https://techjobsforgood.com/
     country: USA
   - name: Climate Change Jobs
-    website: https://climatechangejobs.co.uk/
-    country: UK
+    website: https://climatechangejobs.com/
+    country: Worldwide
   - name: Jobverde.de
     website: https://www.jobverde.de/
     country: Germany
-  - name: naturetech.io
-    website: https://naturetech.io/
-    country: Worldwide
   - name: Stellenmarkt-Umweltschutz.de
     website: https://stellenmarkt-umweltschutz.de/
     country: Germany
@@ -2433,7 +2234,7 @@ jobportals:
     website: https://www.linkedin.com/jobs/collections/green-jobs/
     country: Worldwide
   - name: Hyperion Search
-    website: https://hyperionsearch.co.uk/latest-jobs/
+    website: https://hyperionsearch.com/jobs/
     country: Worldwide
   - name: SR2 - Socially Responsible Recruitment - B Corp
     website: https://sr2rec.com/jobs/
@@ -2441,9 +2242,6 @@ jobportals:
   - name: SR2 - Socially Responsible Recruitment - B Corp
     website: https://sr2rec.com/us/
     country: USA
-  - name: B-Work - jobs at B Corps
-    website: https://www.bwork.com/candidate/job_search/quick/results?
-    country: Worldwide
   - name: 80000 hours jobs board - Jobs with Impact
     website: https://jobs.80000hours.org/
     country: Worldwide
