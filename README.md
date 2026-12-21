@@ -288,19 +288,19 @@ Not able to work on sustainability in a full-time job? Check out this list of [o
 | [naturenergie](https://www.naturenergie.de/) | [reviews](https://www.kununu.com/de/energiedienst-gruppe) | Green electricity from hydropower |  |  |
 | [Power Plus Communications](https://www.ppc-ag.de) | [reviews](https://www.kununu.com/de/power-plus-communications3) | Smart metering solutions | ✅ |  |
 | [DIgSILENT](https://www.digsilent.de/de/home.html) | [reviews](https://www.kununu.com/de/digsilent) | Simulation and grid integration of renewable energy | ✅ |  |
-| [smartblue AG](http://www.smartblue.de) |  | Monitoring of PV systems |  |  |
+| [smartblue AG](https://smartblue.de/) |  | Monitoring of PV systems |  |  |
 | [SENEC](https://www.senec.com) | [reviews](https://www.kununu.com/de/senec1) | Battery storage and energy solutions |  |  |
 | [KACO new energy](https://kaco-newenergy.com) | [reviews](https://www.kununu.com/de/kaco-new-energy4) | Inverters for PV and battery storage |  |  |
 | [E3/DC](https://www.e3dc.com/) | [reviews](https://www.kununu.com/de/e3dc2) | Home battery storage for solar systems | ✅ |  |
 | [Optimax Energy](https://www.optimax-energy.de) | [reviews](https://www.kununu.com/de/optimax-energy1) | Services for trading renewable energy | ✅ |  |
 | [LichtBlick](https://www.lichtblick.de) | [reviews](https://www.kununu.com/de/lichtblick) | Green electricity supplier |  |  |
 | [ZOLAR](https://www.zolar.de/) | [reviews](https://www.kununu.com/de/zolar3) | Online planning of PV systems |  |  |
+| [Octopus Energy](https://octopus.energy) | [reviews](https://www.glassdoor.com/Reviews/Octopus-Energy-Reviews-E1482748.htm) | Green electricity and gas supplier |  |  |
 | [Ampeers Energy](https://www.ampeers.software/) | [reviews](https://www.kununu.com/de/ampeers-energy) | Decarbonization planning software for housing companies |  | ✅ |
 | [enersis](https://www.enersis.ch/) | [reviews](https://www.kununu.com/de/enersis-europe) | Digital platforms for planning and simulating the energy transition |  |  |
 | [Enpal](https://www.enpal.de/) | [reviews](https://www.kununu.com/de/enpal) | Solar systems for rent | ✅ |  |
 | [GFK Solar](https://gfk-solar.de/) |  | Regional provider of PV solutions | ✅ |  |
 | [node.energy](https://www.node.energy/) |  | Software for planning and managing climate-friendly energy systems | ✅ |  |
-| [Octopus Energy](https://www.octopusenergy.de/) | [reviews](https://www.kununu.com/de/octopus-energy-germany) | Green electricity supplier with a digital focus | ✅ |  |
 | [e2m](https://e2m.energy/) | [reviews](https://www.kununu.com/de/energy2market1) | Virtual power plant operator |  |  |
 | [envelio](https://envelio.com/de/) |  | Digital platform for power grids | ✅ |  |
 | [ENERTRAG](https://enertrag.com) | [reviews](https://www.kununu.com/de/enertrag1) | Wind energy producer | ✅ |  |
@@ -667,7 +667,7 @@ Not able to work on sustainability in a full-time job? Check out this list of [o
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
-| [Octopus Energy](https://octopus.energy) | [reviews](https://www.glassdoor.com/Reviews/Octopus-Energy-Reviews-E1482748.htm) | UK-based retail electricity and gas supplier specialising in sustainable energy |  |  |
+| [Octopus Energy](https://octopus.energy) | [reviews](https://www.glassdoor.com/Reviews/Octopus-Energy-Reviews-E1482748.htm) | Green electricity and gas supplier |  |  |
 | [OVO Energy](https://www.ovoenergy.com/) | [reviews](https://www.glassdoor.com/Reviews/OVO-Reviews-E767881.htm) | UK-based green electricity supplier |  |  |
 | [Arenko](https://arenko.group/) | [reviews](https://www.glassdoor.co.uk/Reviews/Arenko-Group-Reviews-E4554199.htm) | Automation & optimisation for the energy transition | ✅ |  |
 
@@ -805,7 +805,7 @@ Not able to work on sustainability in a full-time job? Check out this list of [o
 
 ### Worldwide
 
-* [ClimateTechList - live job tracker of 16,000+ jobs updated daily, in-depth profiles on software-heavy climate tech companies](http://climatetechlist.com/)
+* [ClimateTechList - live job tracker of 16,000+ jobs updated daily, in-depth profiles on software-heavy climate tech companies](https://www.climatetechlist.com/)
 * [Green Recruitment](https://www.greenrecruitmentcompany.com/)
 * [Climatebase](https://climatebase.org/)
 * [Climate Change Jobs](https://climatechangejobs.com/)

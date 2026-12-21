@@ -396,7 +396,7 @@ jobs:
         long: 9.0800657
     review: https://www.kununu.com/de/digsilent
   - name: smartblue AG
-    website: http://www.smartblue.de
+    website: https://smartblue.de/
     description: Monitoring of PV systems
     remote: false
     speculative: false
@@ -891,7 +891,7 @@ jobs:
     review: https://www.kununu.com/de/startnext-crowdfunding
   - name: Octopus Energy
     website: https://octopus.energy
-    description: UK-based retail electricity and gas supplier specialising in sustainable energy
+    description: Green electricity and gas supplier
     remote: false
     speculative: false
     field: Renewable Energies
@@ -899,6 +899,9 @@ jobs:
       - country: UK
         lat: 51.5157685
         long: -0.1397249
+      - country: Germany
+        lat: 48.138339
+        long: 11.5649452
     review: https://www.glassdoor.com/Reviews/Octopus-Energy-Reviews-E1482748.htm
   - name: OVO Energy
     website: https://www.ovoenergy.com/
@@ -1049,17 +1052,6 @@ jobs:
         lat:
         long:
     review:
-  - name: Octopus Energy
-    website: https://www.octopusenergy.de/
-    description: Green electricity supplier with a digital focus
-    remote: false
-    speculative: true
-    field: Renewable Energies
-    geo:
-      - country: Germany
-        lat: 48.138339
-        long: 11.5649452
-    review: https://www.kununu.com/de/octopus-energy-germany
   - name: myclimate
     website: https://www.myclimate.org
     description: Consulting, education and projects for climate protection
@@ -2196,7 +2188,7 @@ jobportals:
     website: https://www.greenjobs.de/index.html
     country: Germany
   - name: ClimateTechList - live job tracker of 16,000+ jobs updated daily, in-depth profiles on software-heavy climate tech companies
-    website: http://climatetechlist.com/
+    website: https://www.climatetechlist.com/
     country: Worldwide
   - name: Green Recruitment
     website: https://www.greenrecruitmentcompany.com/
