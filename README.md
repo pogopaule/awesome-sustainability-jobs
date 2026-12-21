@@ -12,7 +12,7 @@ A curated list of companies in the sustainability sector with jobs for devs.
 - Review links in the [backlog](https://pad.disroot.org/p/awesome-sustainability-jobs) and [add them](https://github.com/pogopaule/awesome-sustainability-jobs/blob/main/src/data.yaml) to this project
 - Suggest structural improvements by opening a pull request with changes to [template.md](https://github.com/pogopaule/awesome-sustainability-jobs/blob/main/src/template.md)
 
-Not able to work on sustainability in a full time job? Check out this list of [open source projects](https://github.com/protontypes/open-sustainable-technology).
+Not able to work on sustainability in a full-time job? Check out this list of [open source projects](https://github.com/protontypes/open-sustainable-technology).
 
 ---
 
@@ -51,7 +51,7 @@ Not able to work on sustainability in a full time job? Check out this list of [o
 - [Taiwan](#taiwan)
 - [UK](#uk)
 - [USA](#usa)
-- [Jobportals](#jobportals)
+- [Job portals](#job-portals)
 
 ### Australia
 
@@ -772,7 +772,7 @@ Not able to work on sustainability in a full time job? Check out this list of [o
 * sp: speculative applications accepted
 * re: has at least one remote job offering
 
-## Jobportals
+## Job portals
 
 ### Germany
 
