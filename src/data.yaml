@@ -12,7 +12,6 @@ jobs:
   #       lat: Latitude (see list below for format)
   #       long: Longitude
   #   review: either https://www.glassdoor.com/Reviews/company-E123456789.htm or https://www.kununu.com/de/company
-  #   rating: 5.0 (check the rating on glassdoor or kununu)
   - name: AMP Sortation
     website: https://ampsortation.com/
     jobs: https://ampsortation.com/careers
@@ -25,7 +24,6 @@ jobs:
         lat: 39.9724404
         long: -105.1150443
     review: https://www.glassdoor.com/Reviews/AMP-Reviews-E1754764.htm
-    rating: 3.7
   - name: Ducky
     website: https://www.ducky.eco/
     jobs: https://careers.ducky.eco/jobs
@@ -38,7 +36,6 @@ jobs:
         lat: 63.431965
         long: 10.402229
     review:
-    rating:
   - name: tiko
     website: https://tiko.energy/
     jobs: https://tiko.careers/
@@ -57,7 +54,6 @@ jobs:
         lat: 48.8586935
         long: 2.3030142
     review: https://www.glassdoor.com/Reviews/tiko-Energy-Solutions-Reviews-E4844732.htm
-    rating: '4.2'
   - name: Zerofy
     website: https://www.zerofy.net
     jobs: https://zerofy.recruitee.com
@@ -76,7 +72,6 @@ jobs:
         lat: 47.364082
         long: 8.531865
     review:
-    rating:
   - name: Metabolic
     website: https://www.metabolic.nl
     jobs: https://www.metabolic.nl
@@ -89,7 +84,6 @@ jobs:
         lat: 52.399131
         long: 4.909506
     review: https://www.glassdoor.com/Reviews/Metabolic-Reviews-E1257662.htm
-    rating: '4.2'
   - name: BlocPower
     website: https://www.blocpower.io
     jobs: https://jobs.lever.co/BlocPower
@@ -102,7 +96,6 @@ jobs:
         lat: 40.6311127
         long: -73.9464322
     review: https://www.glassdoor.com/Reviews/BlocPower-Reviews-E1453559.htm
-    rating: '3.6'
   - name: wren
     website: https://www.wren.co/
     jobs: https://www.wren.co/careers
@@ -115,7 +108,6 @@ jobs:
         lat: 37.3301531
         long: -122.0773876
     review:
-    rating:
   - name: ENGIE Energy Access
     website: https://engie-energyaccess.com/
     jobs: https://engie-energyaccess.com/careers#openings
@@ -131,7 +123,6 @@ jobs:
         lat: 0.3131151
         long: 32.5641061
     review:
-    rating:
   - name: Raptor Maps
     website: https://raptormaps.com/
     jobs: https://raptormaps.com/careers/
@@ -144,7 +135,6 @@ jobs:
         lat: 42.3815787
         long: -71.1040279
     review: https://www.glassdoor.com/Reviews/Raptor-Maps-Reviews-E2276080.htm
-    rating: '4.0'
   - name: Orbital
     website: https://orbital-systems.com/
     jobs: https://careers.orbital-systems.com/
@@ -157,7 +147,6 @@ jobs:
         lat: 55.6072982
         long: 13.0009769
     review:
-    rating:
   - name: Wiferion
     website: https://wiferion.com/
     jobs: https://jobs.wiferion.com/de
@@ -170,7 +159,6 @@ jobs:
         lat: 47.9886799
         long: 7.7931801
     review: https://www.kununu.com/de/wiferion
-    rating: 4.6
   - name: allplants
     website: https://allplants.com/
     jobs: https://jobs.lever.co/allplants
@@ -183,7 +171,6 @@ jobs:
         lat: 51.5922021
         long: -0.0432463
     review: https://www.glassdoor.co.uk/Reviews/Allplants-Reviews-E2958180.htm
-    rating: '4.1'
   - name: BayWa r.e.
     website: https://www.baywa-re.com/
     jobs: https://jobs.baywa-re.com/job-offers.html
@@ -196,7 +183,6 @@ jobs:
         lat: 48.1530343
         long: 11.616338
     review: https://www.kununu.com/de/baywareag
-    rating: 4.1
   - name: Elli
     website: https://www.elli.eco/de/startseite
     jobs: https://elli.jobs.personio.de/
@@ -215,7 +201,6 @@ jobs:
         lat: 48.1347179
         long: 11.5305658
     review: https://www.kununu.com/de/elli
-    rating: 3.4
   - name: right. based on science
     website: https://www.right-basedonscience.de/
     jobs: https://www.right-basedonscience.de/ueber-uns/#jobs
@@ -228,7 +213,6 @@ jobs:
         lat: 50.1120672
         long: 8.7299438
     review:
-    rating:
   - name: klima.metrix
     website: https://klimametrix.global/
     jobs: https://klimametrix.join.com/
@@ -241,7 +225,6 @@ jobs:
         lat: 52.5007424
         long: 13.4125865
     review:
-    rating:
   - name: Karma
     website: https://www.karma.life/
     jobs: https://careers.karma.life/
@@ -257,7 +240,6 @@ jobs:
         lat: 51.5071763
         long: -0.1284781
     review:
-    rating:
   - name: InductEV
     website: https://www.inductev.com/
     jobs: https://www.inductev.com/careers
@@ -270,7 +252,6 @@ jobs:
         lat: 40.10178353529586
         long: -75.39697440134566
     review: https://www.glassdoor.com/Reviews/InductEV-Reviews-E8199834.htm
-    rating: '2.1'
   - name: Orsted
     website: https://orsted.com/
     jobs: https://orsted.com/en/careers
@@ -283,7 +264,6 @@ jobs:
         lat: 55.75743
         long: 12.5166
     review: https://www.glassdoor.com/Reviews/%C3%98rsted-Reviews-E1858272.htm
-    rating: '4.3'
   - name: Greenpeace Energy eG
     jobs: https://www.greenpeace-energy.de/ueber-uns/karriere.html
     description: Anbieter für Ökostom und Ökogas
@@ -296,7 +276,6 @@ jobs:
         long: 9.9992905
     review: https://www.kununu.com/de/greenpeace-energy-eg2
     website: https://www.greenpeace-energy.de
-    rating: 4.0
   - name: BELECTRIC
     website: https://belectric.com/de/
     jobs: https://belectric.com/de/karriere/
@@ -309,7 +288,6 @@ jobs:
         lat: 49.91404
         long: 10.2377113
     review: https://www.kununu.com/de/belectric1
-    rating: 3.6
   - name: Next Kraftwerke
     website: https://www.next-kraftwerke.de/
     jobs: https://www.next-kraftwerke.de/jobs
@@ -322,7 +300,6 @@ jobs:
         lat: 49.7194276
         long: 6.8603394
     review: https://www.kununu.com/de/next-kraftwerke1
-    rating: 4.5
   - name: energy & meteo systems
     website: https://www.energymeteo.de
     jobs: https://www.energymeteo.de/ueber_uns/jobs.php
@@ -335,7 +312,6 @@ jobs:
         lat: 53.1302601
         long: 8.153105
     review: https://www.kununu.com/de/energy-meteo-systems
-    rating: 3.7
   - name: DrehPunkt
     website: https://drehpunkt.de
     jobs: https://drehpunkt.de/jobs/
@@ -348,7 +324,6 @@ jobs:
         lat: 54.1721746
         long: 12.0766473
     review: https://www.kununu.com/de/drehpunkt2
-    rating: 4.4
   - name: meteocontrol
     website: https://www.meteocontrol.com
     jobs: https://www.meteocontrol.com/karriere/stellenangebote/
@@ -361,7 +336,6 @@ jobs:
         lat: 48.3670875
         long: 10.8661464
     review: https://www.kununu.com/de/meteocontrol1
-    rating: 4.5
   - name: sma
     website: https://www.sma.de/
     jobs: https://www.sma.jobs/go/Stellenangebote/3798401/
@@ -374,7 +348,6 @@ jobs:
         lat: 51.3151566
         long: 9.536631
     review: https://www.kununu.com/de/sma-solar-technology
-    rating: 3.8
   - name: sonnen
     website: https://sonnen.de/
     jobs: https://jobs.sonnen.de/
@@ -387,7 +360,6 @@ jobs:
         lat: 47.7737772
         long: 10.4085214
     review: https://www.kununu.com/de/sonnen-gmbh
-    rating: 3.4
   - name: FENECON
     website: https://fenecon.de
     jobs: https://www1.fenecon.de/karriere/
@@ -400,7 +372,6 @@ jobs:
         lat: 48.8213802
         long: 12.9368036
     review: https://www.kununu.com/de/fenecon
-    rating: 4.0
   - name: IngSoft
     website: https://energiemanagement.ingsoft.de/
     jobs: https://energiemanagement.ingsoft.de/de/karriere.html
@@ -413,7 +384,6 @@ jobs:
         lat: 49.4556278
         long: 11.0713109
     review: https://www.kununu.com/de/ingsoft1
-    rating: 4.6
   - name: Solarschmiede
     website: https://www.solarschmiede.de
     jobs: https://www.solarschmiede.de/de/karriere/
@@ -426,7 +396,6 @@ jobs:
         lat: 48.1254256
         long: 11.5534164
     review: https://www.kununu.com/de/solarschmiede
-    rating: 4.5
   - name: SOLARWATT
     website: https://www.solarwatt.de/
     jobs: https://www.solarwatt.de/ueber-uns/karriere#engineering
@@ -439,7 +408,6 @@ jobs:
         lat: 51.1269062
         long: 13.7840532
     review: https://www.kununu.com/de/solarwatt
-    rating: 3.9
   - name: Lumenaza
     website: https://www.lumenaza.de/
     jobs: https://www.lumenaza.de/de/jobs/
@@ -452,7 +420,6 @@ jobs:
         lat: 52.4897802
         long: 13.3761333
     review: https://www.kununu.com/de/lumenaza
-    rating: 3.9
   - name: Energiedienst
     website: https://www.energiedienst.de/
     jobs: https://www.energiedienst.de/karriere/offene-stellen/
@@ -465,7 +432,6 @@ jobs:
         lat: 47.5648648
         long: 7.7819459
     review: https://www.kununu.com/de/energiedienst-gruppe
-    rating: 4.2
   - name: mobisol
     website: http://www.plugintheworld.com/
     jobs: https://plugintheworld.com/careers/
@@ -478,7 +444,6 @@ jobs:
         lat: 52.5003124
         long: 13.435008
     review: https://www.kununu.com/de/mobisol
-    rating: 3.6
   - name: Power Plus Communications
     website: https://www.ppc-ag.de
     jobs: https://www.ppc-ag.de/de/unternehmen/offene-stellen/
@@ -491,7 +456,6 @@ jobs:
         lat: 49.4968646
         long: 8.5035014
     review: https://www.kununu.com/de/power-plus-communications3
-    rating: 4.0
   - name: Digsilent
     website: https://www.digsilent.de/de/home.html
     jobs: https://www.digsilent.de/de/stellenangebote.html
@@ -504,7 +468,6 @@ jobs:
         lat: 48.4471088
         long: 9.0800657
     review: https://www.kununu.com/de/digsilent
-    rating: 4.2
   - name: smartblue AG
     website: http://www.smartblue.de
     jobs: https://www.smartblue.de/jobs/
@@ -517,7 +480,6 @@ jobs:
         lat: 48.0950382
         long: 11.524148
     review:
-    rating:
   - name: SENEC
     website: https://www.senec.com
     jobs: https://senec-jobs.personio.de/
@@ -530,7 +492,6 @@ jobs:
         lat: 51.3573118
         long: 12.3859104
     review: https://www.kununu.com/de/senec1
-    rating: 3.7
   - name: KACO new energy
     website: https://kaco-newenergy.com
     jobs: https://kaco-newenergy.com/de/karriere/stellenangebote/
@@ -543,7 +504,6 @@ jobs:
         lat: 49.1760533
         long: 9.2298474
     review: https://www.kununu.com/de/kaco-new-energy4
-    rating: 3.6
   - name: greenergetic
     website: https://www.greenergetic.de
     jobs: https://www.greenergetic.de/unternehmen/werde-ein-teil-von-greenergetic
@@ -556,7 +516,6 @@ jobs:
         lat: 52.0138821
         long: 8.5689538
     review: https://www.kununu.com/de/kaco-new-energy4
-    rating: 3.6
   - name: E3/DC
     website: https://www.e3dc.com/
     jobs: https://www.e3dc.com/unternehmen/karriere/
@@ -569,7 +528,6 @@ jobs:
         lat: 52.2771415
         long: 8.0503165
     review: https://www.kununu.com/de/e3dc2
-    rating: 3.2
   - name: Optimax Energy
     website: https://www.optimax-energy.de
     jobs: https://www.optimax-energy.de/index.php/karriere
@@ -582,7 +540,6 @@ jobs:
         lat: 51.3416493
         long: 12.3668768
     review: https://www.kununu.com/de/optimax-energy1
-    rating: 4.6
   - name: DZ-4
     website: https://www.dz-4.de/
     jobs: https://dz4.jobs.personio.de/
@@ -595,7 +552,6 @@ jobs:
         lat: 53.562875
         long: 9.9300721
     review: https://www.kununu.com/de/dz-41
-    rating: 3.9
   - name: LichtBlick
     website: https://www.lichtblick.de
     jobs: https://www.lichtblick.de/karriere/jobs/
@@ -608,7 +564,6 @@ jobs:
         lat: 53.5481784
         long: 9.9653605
     review: https://www.kununu.com/de/lichtblick
-    rating: 3.8
   - name: ZOLAR
     website: https://www.zolar.de/
     jobs: https://www.zolar.de/karriere/stellenangebote
@@ -621,7 +576,6 @@ jobs:
         lat: 52.5004741
         long: 13.4201193
     review: https://www.kununu.com/de/zolar3
-    rating: 4.0
   - name: enersol
     website: https://www.enersol.eu/
     jobs: https://www.enersol.eu/jobs/
@@ -634,7 +588,6 @@ jobs:
         lat: 48.9279742
         long: 8.9698766
     review:
-    rating:
   - name: Vytal
     website: https://www.vytal.org/
     jobs: https://www.vytal.org/jobs
@@ -647,7 +600,6 @@ jobs:
         lat: 50.9453595
         long: 6.9528591
     review:
-    rating:
   - name: eeMobility
     website: https://www.ee-mobility.com
     jobs: https://ee-mobility.com/karriere/
@@ -660,7 +612,6 @@ jobs:
         lat: 48.1364497
         long: 11.5536071
     review: https://www.kununu.com/de/eemobility
-    rating: 3.6
   - name: The Mobility House
     website: https://www.mobilityhouse.com
     jobs: https://www.mobilityhouse.com/de_de/karriere
@@ -673,7 +624,6 @@ jobs:
         lat: 48.1209608
         long: 11.601337
     review: https://www.kununu.com/de/the-mobility-house1
-    rating: 4.5
   - name: ubitricity
     website: https://www.ubitricity.com
     jobs: https://www.ubitricity.com/jobs/
@@ -686,7 +636,6 @@ jobs:
         lat: 52.4811768
         long: 13.355855
     review: https://www.kununu.com/de/ubitricity-gesellschaft-fuer-verteilte-energiesysteme-mbh
-    rating: 3.5
   - name: PlugSurfing
     website: https://www.plugsurfing.com
     jobs: https://www.plugsurfing.com/career
@@ -699,7 +648,6 @@ jobs:
         lat: 52.4845442
         long: 13.437781
     review:
-    rating:
   - name: has-to-be
     website: https://has-to-be.com
     jobs: https://has-to-be.com/de/karriere/
@@ -712,7 +660,6 @@ jobs:
         lat: 47.3860794
         long: 13.4570338
     review:
-    rating:
   - name: fleetster
     website: https://www.fleetster.de
     jobs: https://www.fleetster.de/fleetster-team
@@ -725,7 +672,6 @@ jobs:
         lat: 48.1018223
         long: 11.5320468
     review: https://www.kununu.com/de/fleetster-next-generation-mobility-munich
-    rating: 3.6
   - name: Kumpan electric
     website: https://www.kumpan-electric.com/
     jobs: https://www.kumpan-electric.com/karriere/
@@ -738,7 +684,6 @@ jobs:
         lat: 50.5666607
         long: 7.2444824
     review:
-    rating:
   - name: raumobil
     website: https://www.raumobil.com
     jobs: https://www.raumobil.com/jobs
@@ -751,7 +696,6 @@ jobs:
         lat: 48.9989599
         long: 8.4614533
     review: https://www.kununu.com/de/raumobil
-    rating: 4.5
   - name: Jobrad
     website: https://www.jobrad.org
     jobs: https://www.jobrad.org/ueber-uns/karriere.html
@@ -764,7 +708,6 @@ jobs:
         lat: 47.9886008
         long: 7.835171
     review: https://www.kununu.com/de/jobrad
-    rating: 4.2
   - name: Company Bike Solutions
     website: https://www.company-bike.com
     jobs: https://karriere.company-bike.com
@@ -777,7 +720,6 @@ jobs:
         lat: 48.09659408225327
         long: 11.523327041418641
     review: https://www.kununu.com/de/company-bike-solutions2
-    rating: 3.9
   - name: tado°
     website: https://www.tado.com/
     jobs: https://www.tado.com/de-de/arbeiten-bei-tado
@@ -790,7 +732,6 @@ jobs:
         lat: 48.168601
         long: 11.5356523
     review: https://www.kununu.com/de/tado5
-    rating: 4.1
   - name: Energieheld
     website: https://www.energieheld.de/
     jobs: https://www.energieheld.de/ueber-uns/karriere/jobs
@@ -803,7 +744,6 @@ jobs:
         lat: 53.5854962
         long: 10.0052755
     review:
-    rating:
   - name: Passivhaus Institut
     website: https://passiv.de/
     jobs: https://passiv.de/de/01_passivhausinstitut/05_stellenangebote/05_stellenangebote.htm
@@ -816,7 +756,6 @@ jobs:
         lat: 49.8714254
         long: 8.6419742
     review: https://www.kununu.com/de/passivhaus-institut
-    rating: 2.9
   - name: Wunder Mobility
     website: https://www.wundermobility.com/
     jobs: https://www.wundermobility.com/careers/#jobs
@@ -829,7 +768,6 @@ jobs:
         lat: 53.5429001
         long: 9.9997807
     review: https://www.kununu.com/de/wunder-mobility
-    rating: 4.4
   - name: nextbike
     website: https://www.nextbike.de
     jobs: https://www.nextbike.net/jobs/
@@ -842,7 +780,6 @@ jobs:
         lat: 51.3245077
         long: 12.3362985
     review: https://www.kununu.com/de/nextbike1
-    rating: 3.3
   - name: car2go
     website: https://www.share-now.com/de/de/
     jobs: https://boards.greenhouse.io/joinsharenow
@@ -855,7 +792,6 @@ jobs:
         lat: 52.5328716
         long: 13.398478
     review: https://www.kununu.com/de/car2go
-    rating: 3.2
   - name: Free2Move
     website: https://www.free2move.com
     jobs: https://www.free2move.com/en-GB/job-offers
@@ -868,7 +804,6 @@ jobs:
         lat: 48.891711
         long: 2.1731489
     review:
-    rating:
   - name: Sweep
     website: https://www.sweep.net
     jobs: https://jobs.sweep.net
@@ -881,7 +816,6 @@ jobs:
         lat: 43.6108
         long: 3.8767
     review:
-    rating:
   - name: INVERS
     website: https://invers.com
     jobs: https://invers.com/en/company/careers/#jobs
@@ -894,7 +828,6 @@ jobs:
         lat: 50.9098132
         long: 8.0661254
     review: https://www.kununu.com/de/inversgmbh
-    rating: 4.1
   - name: Cambio Carsharing
     website: https://www.cambio-carsharing.de/
     jobs: https://www.cambio-carsharing.de/cms/carsharing/de/1/cms?cms_knschluessel=JOBS
@@ -907,7 +840,6 @@ jobs:
         lat: 53.0741371
         long: 8.8309317
     review: https://www.kununu.com/de/cambio-stadtteilauto-carsharing1
-    rating: 4.0
   - name: emmy
     website: https://emmy-sharing.de/
     jobs: https://emmy-sharing.de/stellenangebote/
@@ -920,7 +852,6 @@ jobs:
         lat: 52.4678257
         long: 13.3690123
     review: https://www.kununu.com/de/emmy-sharing1
-    rating: 3.8
   - name: Avocado Store
     website: https://www.avocadostore.de/
     jobs: https://www.avocadostore.de/jobs
@@ -933,7 +864,6 @@ jobs:
         lat: 53.5455335
         long: 9.9858543
     review: https://www.kununu.com/de/avocado-store
-    rating: 3.6
   - name: momox
     website: https://www.momox.de/
     jobs: https://momox-jobs.dvinci.de/de/jobs
@@ -946,7 +876,6 @@ jobs:
         lat: 52.5317665
         long: 13.7148711
     review: https://www.kununu.com/de/momox
-    rating: 3.6
   - name: Grüne Erde
     website: https://www.grueneerde.com
     jobs: https://karriere.grueneerde.com/jobs/
@@ -959,7 +888,6 @@ jobs:
         lat: 47.9049192
         long: 13.9598334
     review: https://www.kununu.com/at/gruene-erde
-    rating: 3.8
   - name: fairmondo
     website: https://www.fairmondo.de
     jobs: https://www.fairmondo.de/jobs
@@ -972,7 +900,6 @@ jobs:
         lat: 52.4923561
         long: 13.435002
     review:
-    rating:
   - name: Waschbär
     website: https://www.waschbaer.de
     jobs: https://www.waschbaer.de/shop/ueber-uns/karriere/stellenangebote
@@ -985,7 +912,6 @@ jobs:
         lat: 48.0333532
         long: 7.8487266
     review: https://www.kununu.com/de/waschbaer-umweltversand-triaz
-    rating: 3.0
   - name: ifu
     website: https://www.ifu.com/
     jobs: https://www.ifu.com/karriere/
@@ -998,7 +924,6 @@ jobs:
         lat: 53.5511084
         long: 9.9349967
     review: https://www.kununu.com/de/ifu-hamburg1
-    rating: 4.5
   - name: Wikimedia
     website: https://www.wikimedia.de/
     jobs: https://wikimedia-deutschland.career.softgarden.de/
@@ -1011,7 +936,6 @@ jobs:
         lat: 52.498439
         long: 13.3796507
     review: https://www.kununu.com/de/wikimedia-deutschland-gesellschaft-zur-foerderung-freien-wissens-e-v
-    rating: 4.4
   - name: ShareTheMeal
     website: https://sharethemeal.org/de
     jobs: https://angel.co/company/sharethemeal-1/jobs
@@ -1024,7 +948,6 @@ jobs:
         lat:
         long:
     review:
-    rating:
   - name: ClimatePartner
     website: https://www.climatepartner.com
     jobs: https://www.climatepartner.com/en/careers
@@ -1055,7 +978,6 @@ jobs:
         lat: 45.4643338
         long: 9.099447
     review: https://www.kununu.com/de/climatepartner
-    rating: 4.0
   - name: ClearVUE.Business
     website: https://clearvue.business/
     jobs: https://clearvue.business/careers/
@@ -1068,7 +990,6 @@ jobs:
         lat: 35.90075
         long: 14.4929
     review:
-    rating:
   - name: iPoint
     website: https://www.ipoint-systems.com/de/
     jobs: https://www.ipoint-systems.com/de/careers/
@@ -1081,7 +1002,6 @@ jobs:
         lat: 48.5165564
         long: 9.1986624
     review: https://www.kununu.com/de/ipoint-systems1
-    rating: 3.4
   - name: betterplace
     website: https://www.betterplace.org/de
     jobs: https://www.betterplace.org/c/stellen
@@ -1094,7 +1014,6 @@ jobs:
         lat: 52.498999
         long: 13.4480681
     review: https://www.kununu.com/de/ipoint-systems1
-    rating: 3.4
   - name: Tomorrow
     website: https://www.tomorrow.one/
     jobs: https://www.tomorrow.one/en-EU/jobs/overview/
@@ -1107,7 +1026,6 @@ jobs:
         lat: 53.5579188
         long: 9.9738096
     review: https://www.kununu.com/de/tomorrow2
-    rating: 4.6
   - name: Tanso
     website: https://www.tanso.io
     jobs: https://www.tanso.io/careers/
@@ -1120,7 +1038,6 @@ jobs:
         lat: 48.1575568
         long: 11.5516202
     review:
-    rating:
   - name: WAVES
     website: https://waves.lu
     jobs: https://waves.lu/de/karriere/
@@ -1133,7 +1050,6 @@ jobs:
         lat: 49.6044039
         long: 6.1357507
     review:
-    rating:
   - name: ecosia
     website: https://www.ecosia.org/
     jobs: https://jobs.ashbyhq.com/ecosia.org
@@ -1146,7 +1062,6 @@ jobs:
         lat: 52.5445526
         long: 13.3707686
     review: https://www.kununu.com/de/ecosia
-    rating: 3.7
   - name: InFarm
     website: https://www.infarm.com
     jobs: https://www.infarm.com/en/join-us
@@ -1159,7 +1074,6 @@ jobs:
         lat: 52.4569444
         long: 13.3918352
     review: https://www.kununu.com/de/infarm
-    rating: 3.1
   - name: Sylvera
     website: https://www.sylvera.io
     jobs: https://apply.workable.com/sylvera/
@@ -1172,7 +1086,6 @@ jobs:
         lat: 51.5283914
         long: -0.2416799
     review: https://www.glassdoor.com/Reviews/Sylvera-Reviews-E4885878.htm
-    rating: '4.4'
   - name: Startnext
     website: https://www.startnext.com
     jobs: https://www.startnext.com/info/jobs.html
@@ -1185,7 +1098,6 @@ jobs:
         lat: 51.0543338
         long: 13.813914
     review: https://www.kununu.com/de/startnext-crowdfunding
-    rating: 3.9
   - name: Octopus Energy
     website: https://octopus.energy
     jobs: https://octopus.energy/careers/
@@ -1198,7 +1110,6 @@ jobs:
         lat: 51.5157685
         long: -0.1397249
     review: https://www.glassdoor.com/Reviews/Octopus-Energy-Reviews-E1482748.htm
-    rating: '4.1'
   - name: OVO Energy
     website: https://www.ovoenergy.com/
     jobs: https://careers.ovo.com/opportunities
@@ -1211,7 +1122,6 @@ jobs:
         lat: 51.4533332
         long: -2.5866618
     review: https://www.glassdoor.com/Reviews/OVO-Reviews-E767881.htm
-    rating: '3.6'
   - name: Ampeers Energy
     website: https://ampeersenergy.de/
     jobs: https://ampeersenergy.de/karriere/
@@ -1227,7 +1137,6 @@ jobs:
         lat: 50.973424
         long: 11.539467
     review: https://www.kununu.com/de/ampeers-energy
-    rating: 4.3
   - name: EINHUNDERT Energie
     website: https://einhundert-energie.de/
     jobs: https://einhundert.de/karriere/
@@ -1240,7 +1149,6 @@ jobs:
         lat: 50.9488451
         long: 6.9092277
     review: https://www.kununu.com/de/einhundert-energie
-    rating: 4.2
   - name: Teqcycle
     website: https://www.teqcycle.com
     jobs: https://www.teqcycle.com/de/jobs/
@@ -1253,7 +1161,6 @@ jobs:
         lat: 48.0965142
         long: 11.5310824
     review: https://www.kununu.com/de/teqcycle-solutions
-    rating: 3.5
   - name: Klima
     website: https://klima.com/
     jobs: https://klima.com/about/#jobs
@@ -1266,7 +1173,6 @@ jobs:
         lat: 52.5274486
         long: 13.4005255
     review:
-    rating:
   - name: enersis
     website: https://www.enersis.ch/
     jobs: https://www.enersis.ch/karriere/
@@ -1282,7 +1188,6 @@ jobs:
         lat: 46.9477212
         long: 7.4410768
     review: https://www.kununu.com/de/enersis-europe
-    rating: 4.5
   - name: Electricity Maps
     website: https://www.electricitymaps.com
     jobs: https://www.electricitymaps.com/jobs
@@ -1295,7 +1200,6 @@ jobs:
         lat: 55.6614065
         long: 12.58974
     review:
-    rating:
   - name: LivingPackets
     website: https://livingpackets.com
     jobs: https://livingpackets.com/jobs
@@ -1308,7 +1212,6 @@ jobs:
         lat: 46.5097286
         long: 6.6426944
     review:
-    rating:
   - name: Enpal
     website: https://www.enpal.de/
     jobs: https://www.enpal.de/jobs
@@ -1321,7 +1224,6 @@ jobs:
         lat: 52.5078933
         long: 13.4656977
     review: https://www.kununu.com/de/enpal
-    rating: 3.8
   - name: GFK Solar
     website: https://gfk-solar.de/
     jobs: https://gfk-solar.de/jobangebote/
@@ -1334,7 +1236,6 @@ jobs:
         lat: 52.547822
         long: 13.635797
     review:
-    rating:
   - name: node.energy
     website: https://www.node.energy/
     jobs: https://www.node.energy/karriere
@@ -1347,7 +1248,6 @@ jobs:
         lat: 50.0972867
         long: 8.6625138
     review:
-    rating:
   - name: enyway
     website: https://www.enyway.com/de
     jobs: https://enyway.softgarden.io/de/vacancies
@@ -1360,7 +1260,6 @@ jobs:
         lat: 53.6030082
         long: 10.0258334
     review: https://www.kununu.com/de/enyway1
-    rating: 4.5
   - name: Circularise
     website: https://www.circularise.com/
     jobs: https://www.circularise.com/careers-circularise
@@ -1373,7 +1272,6 @@ jobs:
         lat: 52.0792229
         long: 4.3400817
     review:
-    rating:
   - name: Aurora Solar
     website: https://www.aurorasolar.com/
     jobs: https://www.aurorasolar.com/careers/
@@ -1386,7 +1284,6 @@ jobs:
         lat: 37.7795923
         long: -122.3964395
     review:
-    rating:
   - name: Arcadia
     website: https://www.arcadia.com/
     jobs: https://www.arcadia.com/careers
@@ -1399,7 +1296,6 @@ jobs:
         lat:
         long:
     review:
-    rating:
   - name: Octopus Energy
     website: https://www.octopusenergy.de/
     jobs: https://www.octopusenergy.de/karriere
@@ -1412,7 +1308,6 @@ jobs:
         lat: 48.138339
         long: 11.5649452
     review: https://www.kununu.com/de/octopus-energy-germany
-    rating: 4.1
   - name: myclimate
     website: https://www.myclimate.org
     jobs: https://www.myclimate.org/information/about-myclimate/jobs/
@@ -1428,7 +1323,6 @@ jobs:
         lat: 52.4932059
         long: 13.4877535
     review:
-    rating:
   - name: winnow
     website: https://www.winnowsolutions.com
     jobs: https://www.winnowsolutions.com/en/careers
@@ -1441,7 +1335,6 @@ jobs:
         lat: 46.7776259
         long: 23.5579976
     review: https://www.glassdoor.com/Reviews/Winnow-Solutions-Reviews-E1857734.htm
-    rating: '4.1'
   - name: MOQO
     website: https://moqo.de/
     jobs: https://moqo.de/jobs
@@ -1454,7 +1347,6 @@ jobs:
         lat: 50.7704743
         long: 6.0714455
     review: https://www.kununu.com/de/digital-mobility-solutions2
-    rating: 4.4
   - name: Too Good To Go
     website: https://toogoodtogo.org/en
     jobs: https://toogoodtogo.org/en/careers
@@ -1467,7 +1359,6 @@ jobs:
         lat: 55.7129716
         long: 12.5675979
     review: https://www.glassdoor.com/Reviews/Too-Good-To-Go-Reviews-E2402025.htm
-    rating: '3.7'
   - name: Spenoki
     website: https://www.spenoki.de/
     jobs: https://spenoki-career.kenjo.io/
@@ -1480,7 +1371,6 @@ jobs:
         lat: 47.8776957
         long: 11.6998051
     review:
-    rating:
   - name: Cooler Future
     website: https://coolerfuture.com/de
     jobs: https://www.coolerfuture.com/en/page/careers
@@ -1496,7 +1386,6 @@ jobs:
         lat: 60.1686939
         long: 24.9312832
     review:
-    rating:
   - name: Solarmax
     website: https://solarmax.com/de/
     jobs: https://www.solarmax.com/karriere
@@ -1509,7 +1398,6 @@ jobs:
         lat: 48.3445307
         long: 10.316126
     review:
-    rating:
   - name: Clean Power Research
     website: https://www.cleanpower.com/
     jobs: https://www.cleanpower.com/about/careers/
@@ -1522,7 +1410,6 @@ jobs:
         lat: 38.2949488
         long: -122.2897451
     review: https://www.glassdoor.com/Reviews/Clean-Power-Research-Reviews-E835005.htm
-    rating: '4.7'
   - name: Carrypicker
     website: https://www.carrypicker.com/
     jobs: https://www.carrypicker.com/jobs
@@ -1535,7 +1422,6 @@ jobs:
         lat: 53.5831641
         long: 9.9813508
     review:
-    rating:
   - name: Energy2market
     website: https://www.e2m.energy/
     jobs: https://www.energy2market.io/
@@ -1548,7 +1434,6 @@ jobs:
         lat: 51.3286985
         long: 12.325212
     review: https://www.kununu.com/de/energy2market1
-    rating: 4.2
   - name: ChargePoint
     website: https://www.chargepoint.com/
     jobs: https://www.chargepoint.com/about/opportunities/
@@ -1567,7 +1452,6 @@ jobs:
         lat: 51.4523762
         long: -0.9935331
     review: https://www.glassdoor.com/Reviews/ChargePoint-Reviews-E722356.htm
-    rating: '3.3'
   - name: ECCO2
     website: https://www.ecco2.ch
     jobs: https://ecco2.ch/career/
@@ -1580,7 +1464,6 @@ jobs:
         lat: 46.812475
         long: 7.1205639
     review:
-    rating:
   - name: SOPTIM
     website: https://www.soptim.de
     jobs: https://www.soptim.de/de/karriere/aktuelle-jobs/
@@ -1596,7 +1479,6 @@ jobs:
         lat: 51.4548033
         long: 7.0195405
     review: https://www.kununu.com/de/soptim
-    rating: 4.1
   - name: envelio
     website: https://envelio.de/
     jobs: https://envelio.jobs.personio.de/
@@ -1609,7 +1491,6 @@ jobs:
         lat: 50.9408953
         long: 6.8873024
     review:
-    rating:
   - name: alcemy
     website: https://www.alcemy.tech/
     jobs: https://www.notion.so/Working-at-alcemy-7640f0e4aae1456fa70013b8141ba2b2
@@ -1622,7 +1503,6 @@ jobs:
         lat: 52.5311885
         long: 13.4051082
     review:
-    rating:
   - name: retraced
     website: https://retraced.co/
     jobs: https://retraced.notion.site/Ready-to-shoot-for-the-stars-Careers-retraced-f9c61236d40449ccbf3e0f818c3ff9e6
@@ -1635,7 +1515,6 @@ jobs:
         lat: 51.2102466
         long: 6.8079118
     review:
-    rating:
   - name: unown
     website: https://unown-fashion.com
     jobs: https://unown-fashion.com/pages/jobs
@@ -1648,7 +1527,6 @@ jobs:
         lat: 53.5689738
         long: 9.8990873
     review:
-    rating:
   - name: vilisto
     website: https://www.vilisto.de/
     jobs: https://www.vilisto.de/jobs/#jobs
@@ -1661,7 +1539,6 @@ jobs:
         lat: 53.4642119
         long: 9.9845409
     review: https://www.kununu.com/de/vilisto1
-    rating: 4.6
   - name: etepetete
     website: https://etepetete-bio.de/
     jobs: https://etepetete-bio.de/jobs
@@ -1674,7 +1551,6 @@ jobs:
         lat: 48.1505083
         long: 11.5458047
     review: https://www.kununu.com/de/etepetete
-    rating: 3.8
   - name: Eigensonne
     website: https://www.eigensonne.de/
     jobs: https://www.eigensonne.de/jobs-buero/
@@ -1687,7 +1563,6 @@ jobs:
         lat: 52.5102294
         long: 13.4045804
     review: https://www.kununu.com/de/eigensonne
-    rating: 3.8
   - name: circular.fashion
     website: https://circular.fashion/
     jobs: https://circular.fashion/en/about/jobs.html
@@ -1700,7 +1575,6 @@ jobs:
         lat: 52.4997181
         long: 13.4289538
     review:
-    rating:
   - name: Car Next Door
     website: https://www.carnextdoor.com.au
     jobs: https://www.carnextdoor.com.au/careers
@@ -1719,7 +1593,6 @@ jobs:
         lat: 14.5989665
         long: 120.9743294
     review:
-    rating:
   - name: climatiq
     website: https://climatiq.io/
     jobs: https://climatiq.io/jobs/carbon-emission-analyst-remote
@@ -1732,7 +1605,6 @@ jobs:
         lat: 52.5467616
         long: 13.4175602
     review:
-    rating:
   - name: door2door
     website: https://door2door.io/
     jobs: https://door2door.io/de/ueber-uns/jobs/
@@ -1748,7 +1620,6 @@ jobs:
         lat: -30.050392
         long: -51.2297199
     review: https://www.kununu.com/de/door2doorde
-    rating: 4.0
   - name: The Mother Nature
     website: https://themothernature.app/
     jobs: https://mona.jobs.personio.de/
@@ -1761,7 +1632,6 @@ jobs:
         lat: 52.5374048
         long: 13.4082116
     review:
-    rating:
   - name: Kaiyo
     website: https://kaiyo.com
     jobs: https://kaiyo.applytojob.com/apply
@@ -1774,7 +1644,6 @@ jobs:
         lat: 40.7831
         long: -73.9712
     review: https://www.glassdoor.com/Reviews/Kaiyo-New-York-City-Reviews-EI_IE3279574.0,5_IL.6,19_IM615.htm
-    rating: '3.9'
   - name: GreenDelta
     website: https://www.greendelta.com
     jobs: https://www.greendelta.com/about-us/open-positions/
@@ -1787,7 +1656,6 @@ jobs:
         lat: 52.510709
         long: 13.2867676
     review: https://www.kununu.com/de/greendelta
-    rating: 3.2
   - name: eevie
     website: https://www.eevie.io/
     jobs: https://www.eevie.io/jobs
@@ -1800,7 +1668,6 @@ jobs:
         lat: 51.2522232
         long: 6.7867137
     review:
-    rating:
   - name: Planetly
     website: https://www.planetly.com/
     jobs: https://planetly.jobs.personio.de/
@@ -1813,7 +1680,6 @@ jobs:
         lat: 52.5282445
         long: 13.4037763
     review: https://www.kununu.com/de/planetly1
-    rating: 4.1
   - name: ProjectTogether
     website: https://projecttogether.org/
     jobs: https://projecttogether.join.com/
@@ -1826,7 +1692,6 @@ jobs:
         lat: 52.5266065
         long: 13.3853276
     review:
-    rating:
   - name: Lune
     website: https://lune.co
     jobs: https://lune.crew.work/jobs
@@ -1839,7 +1704,6 @@ jobs:
         lat: 51.5074
         long: -0.1278
     review:
-    rating:
   - name: Enit Energy IT Systems GmbH
     website: https://enit.io
     jobs: https://enit.io/ueber-uns/enit/jobs
@@ -1852,7 +1716,6 @@ jobs:
         lat: 47.9798
         long: 7.83948
     review: https://www.kununu.com/de/enit-energy-it-systems2
-    rating: 4.7
   - name: ONOMOTION
     website: https://onomotion.com
     jobs: https://onomotion.com/karriere/
@@ -1865,7 +1728,6 @@ jobs:
         lat: 52.49232
         long: 13.45139
     review:
-    rating:
   - name: Watershed
     website: https://watershed.com/
     jobs: https://watershed.com/jobs
@@ -1878,7 +1740,6 @@ jobs:
         lat: 37.7677274
         long: -122.4593556
     review: https://www.glassdoor.com/Reviews/Watershed-Reviews-E4668328.htm
-    rating: '3.7'
   - name: Heirloom
     website: https://www.heirloomcarbon.com/
     jobs: https://jobs.lever.co/HeirloomTechnologies
@@ -1891,7 +1752,6 @@ jobs:
         lat: 37.7677574
         long: -122.4593546
     review:
-    rating:
   - name: Commons
     website: https://www.thecommons.earth/
     jobs: https://www.thecommons.earth/careers
@@ -1904,7 +1764,6 @@ jobs:
         lat: 37.80481547701627
         long: -122.26746649653144
     review:
-    rating:
   - name: Arenko
     website: https://arenko.group/
     jobs: https://arenko.group/join-us/
@@ -1917,7 +1776,6 @@ jobs:
         lat: 51.521088
         long: -0.114766
     review: https://www.glassdoor.co.uk/Reviews/Arenko-Group-Reviews-E4554199.htm
-    rating: '4.2'
   - name: ENERTRAG
     website: https://enertrag.com
     jobs: https://karriere.enertrag.com/stellenangebote.html
@@ -1930,7 +1788,6 @@ jobs:
         lat: 52.5182714
         long: 13.3862891
     review: https://www.kununu.com/de/enertrag1
-    rating: 3.4
   - name: Q-Energy
     website: https://qed.de
     jobs: https://qed.de/career/
@@ -1943,7 +1800,6 @@ jobs:
         lat: 52.5244338
         long: 13.4047736
     review:
-    rating:
   - name: Memodo
     website: https://www.memodo.de
     jobs: https://www.memodo.de/jobs
@@ -1956,7 +1812,6 @@ jobs:
         lat: 48.1496281
         long: 11.5540043
     review: https://www.kununu.com/de/memodo-kg
-    rating: 3.6
   - name: Voltus
     website: https://www.voltus.co/
     jobs: https://www.voltus.co/join-us/engineering
@@ -1969,7 +1824,6 @@ jobs:
         lat: 30.3071
         long: -43.374
     review: https://www.glassdoor.com/Reviews/Voltus-Reviews-E2090197.htm
-    rating: '3.4'
   - name: Lune
     website: https://lune.co/
     jobs: https://lune.crew.work/jobs
@@ -1982,7 +1836,6 @@ jobs:
         lat: 30.3081
         long: -43.384
     review:
-    rating:
   - name: Solar Monkey
     website: https://solarmonkey.io/
     jobs: https://jobs.solarmonkey.nl/
@@ -1995,7 +1848,6 @@ jobs:
         lat: 52.0792155
         long: 4.3406646
     review:
-    rating:
   - name: Patch
     website: https://www.patch.io/
     jobs: https://www.patch.io/careers
@@ -2008,7 +1860,6 @@ jobs:
         lat: 37.7773906
         long: -122.4235039
     review:
-    rating:
   - name: CarbonChain
     website: https://carbonchain.com/
     jobs: https://boards.greenhouse.io/carbonchain
@@ -2021,7 +1872,6 @@ jobs:
         lat: 51.5275255
         long: -0.0904966
     review:
-    rating:
   - name: Apeel
     website: https://www.apeel.com/
     jobs: https://www.apeel.com/careers
@@ -2034,7 +1884,6 @@ jobs:
         lat: 34.4341951
         long: -119.858519
     review: https://www.glassdoor.com/Reviews/Apeel-Sciences-Reviews-E1366431.htm
-    rating: '4.1'
   - name: Omnidian
     website: https://www.omnidian.com/
     jobs: https://jobs.lever.co/omnidian
@@ -2047,7 +1896,6 @@ jobs:
         lat: 47.6054185
         long: -122.3373539
     review: https://www.glassdoor.com/Reviews/Omnidian-Reviews-E2191560.htm
-    rating: '4.5'
   - name: Climate Robotics
     website: https://www.climaterobotics.com
     jobs: https://apply.workable.com/climaterobotics/
@@ -2060,7 +1908,6 @@ jobs:
         lat: 29.7530414
         long: -95.3633271
     review:
-    rating:
   - name: AMP Robotics
     website: https://www.amprobotics.com/
     jobs: https://www.amprobotics.com/careers
@@ -2073,7 +1920,6 @@ jobs:
         lat: 39.9659997
         long: -105.1222476
     review: https://www.glassdoor.com/Reviews/AMP-Robotics-Reviews-E1754764.htm
-    rating: '4.2'
   - name: Pachama
     website: https://pachama.com/
     jobs: https://jobs.lever.co/pachama
@@ -2086,7 +1932,6 @@ jobs:
         lat: 37.7578223
         long: -122.4553382
     review: https://www.glassdoor.com/Reviews/Pachama-Reviews-E3228050.htm
-    rating: '5.0'
   - name: LIFTE H2
     website: https://www.lifteh2.com/
     jobs: https://www.lifteh2.com/careers
@@ -2102,7 +1947,6 @@ jobs:
         lat: 52.5089727
         long: 13.3745685
     review:
-    rating:
   - name: Sympower
     website: https://sympower.net/
     jobs: https://sympower.net/join-the-team/
@@ -2127,7 +1971,6 @@ jobs:
         lat: 38.0350951
         long: 23.7949702
     review: https://www.glassdoor.com/Reviews/Sympower-Reviews-E1986968.htm
-    rating: '2.8'
   - name: Sense
     website: https://sense.com/
     jobs: https://sense.com/careers
@@ -2146,7 +1989,6 @@ jobs:
         lat: 51.4378254
         long: -1.0800971
     review: https://www.glassdoor.com/Reviews/Sense-Reviews-E1367372.htm
-    rating: '4.0'
   - name: Xos
     website: https://xostrucks.com/
     jobs: https://www.xostrucks.com/careers
@@ -2159,7 +2001,6 @@ jobs:
         lat: 34.1193874
         long: -118.2532345
     review: https://www.glassdoor.com/Reviews/Xos-Trucks-Reviews-E4643521.htm
-    rating: '2.7'
   - name: Einhundert Energie
     website: https://einhundert.de/
     jobs: https://einhundert.de/karriere/
@@ -2172,7 +2013,6 @@ jobs:
         lat: 50.9487949
         long: 6.9100396
     review: https://www.kununu.com/de/einhundert-energie
-    rating: 4.2
   - name: Mast Reforestation
     website: https://mastreforest.com/
     jobs: https://jobs.lever.co/droneseed
@@ -2185,7 +2025,6 @@ jobs:
         lat: 47.6641589
         long: -122.3716434
     review: https://www.glassdoor.com/Reviews/DroneSeed-Reviews-E2860929.htm
-    rating: '4.5'
   - name: Palmetto
     website: https://palmetto.com/
     jobs: https://www.linkedin.com/careersite/palmetto
@@ -2204,7 +2043,6 @@ jobs:
         lat: 47.6124005
         long: -122.3376306
     review: https://www.glassdoor.com/Reviews/Palmetto-Reviews-E1554901.htm
-    rating: '3.4'
   - name: Nexamp
     website: https://www.nexamp.com/
     jobs: https://www.nexamp.com/careers/
@@ -2217,7 +2055,6 @@ jobs:
         lat: 42.3536122
         long: -71.0588075
     review: https://www.glassdoor.com/Reviews/Nexamp-Reviews-E808217_P3.htm
-    rating: '4.1'
   - name: Full Harvest
     website: https://www.fullharvest.com/
     jobs: https://www.fullharvest.com/careers
@@ -2230,7 +2067,6 @@ jobs:
         lat: 37.7923103
         long: -122.4014556
     review: https://www.glassdoor.com/Reviews/Full-Harvest-Reviews-E1556155.htm
-    rating: '4.7'
   - name: Emitwise
     website: https://emitwise.com/home
     jobs: https://jobs.lever.co/emitwise
@@ -2243,7 +2079,6 @@ jobs:
         lat: 51.5045826
         long: -0.0896596
     review: https://www.glassdoor.com/Reviews/Emitwise-Reviews-E3915102.htm
-    rating: '4.6'
   - name: Vow
     website: https://www.vowfood.com/
     jobs: https://www.vowfood.com/careers
@@ -2256,7 +2091,6 @@ jobs:
         lat: -33.915223
         long: 151.1974428
     review:
-    rating:
   - name: Everlight Solar
     website: https://www.everlightsolar.com/
     jobs: https://www.everlightsolar.com/jobs/
@@ -2269,7 +2103,6 @@ jobs:
         lat: 40.7545709
         long: -111.8826126
     review: https://www.glassdoor.com/Reviews/Everlight-Solar-Reviews-E3183804.htm
-    rating: '4.6'
   - name: Voltaiq
     website: https://www.voltaiq.com/
     jobs: https://www.voltaiq.com/careers/
@@ -2282,7 +2115,6 @@ jobs:
         lat: 37.8711946
         long: -122.2758116
     review: https://www.glassdoor.com/Reviews/Voltaiq-Reviews-E2476462.htm
-    rating: '4.0'
   - name: Opus One Solutions
     website: https://www.opusonesolutions.com/
     jobs: https://www.opusonesolutions.com/careers/
@@ -2295,7 +2127,6 @@ jobs:
         lat: 43.6529484
         long: -79.3743849
     review: https://www.glassdoor.com/Reviews/Opus-One-Solutions-Reviews-E1516067.htm
-    rating: '3.0'
   - name: be4energy
     website: https://www.be4energy.com/
     jobs: https://www.be4energy.com/index.php?option=com_content&view=category&layout=blog&id=20&Itemid=167
@@ -2308,7 +2139,6 @@ jobs:
         lat: 52.4685701
         long: 13.5629703
     review:
-    rating:
   - name: Afresh
     website: https://www.afresh.com/
     jobs: https://boards.greenhouse.io/afresh
@@ -2321,7 +2151,6 @@ jobs:
         lat: 37.7482931
         long: -122.4946988
     review: https://www.glassdoor.com/Reviews/Afresh-Technologies-Reviews-E2506321.htm
-    rating: '4.1'
   - name: Terraformation
     website: https://www.terraformation.com/
     jobs: https://www.terraformation.com/about/careers
@@ -2334,7 +2163,6 @@ jobs:
         lat: 30.3171
         long: -43.374
     review:
-    rating:
   - name: nullify
     website: https://www.nullify.app/
     jobs: https://www.nullify.app/team
@@ -2347,7 +2175,6 @@ jobs:
         lat: 50.1321521
         long: 8.7334481
     review:
-    rating:
   - name: cozero
     website: https://cozero.io
     jobs: https://cozero.io/careers#join-widget
@@ -2360,7 +2187,6 @@ jobs:
         lat: 52.5326094
         long: 13.4081657
     review:
-    rating:
   - name: QuantumScape
     website: https://www.quantumscape.com/
     jobs: https://jobs.lever.co/quantumscape
@@ -2373,7 +2199,6 @@ jobs:
         lat: 37.3663407
         long: -121.9189347
     review: https://www.glassdoor.com/Reviews/Quantumscape-Reviews-E1349613.htm
-    rating: '4.0'
   - name: greenventory
     website: https://greenventory.de/
     jobs: https://greenventory.de/#joinourteam
@@ -2386,7 +2211,6 @@ jobs:
         lat: 48.0306024
         long: 7.8538307
     review:
-    rating:
   - name: Nautilus Labs
     website: https://nautiluslabs.com/
     jobs: https://nautiluslabs.com/careers/
@@ -2399,7 +2223,6 @@ jobs:
         lat: 40.739905
         long: -73.9926739
     review: https://www.glassdoor.com/Reviews/Nautilus-Labs-Reviews-E1937449.htm
-    rating: '4.6'
   - name: Culdesac
     website: https://culdesac.com/
     jobs: https://culdesac.com/careers
@@ -2415,7 +2238,6 @@ jobs:
         lat: 37.7655176
         long: -122.4114733
     review: https://www.glassdoor.com/Reviews/Culdesac-Reviews-E4410206.htm
-    rating: '5.0'
   - name: Valentin Software
     website: https://valentin-software.com/
     jobs: https://valentin-software.com/unternehmen/stellenangebote/
@@ -2428,7 +2250,6 @@ jobs:
         lat: 52.5089333
         long: 13.4318292
     review: https://www.kununu.com/de/valentin-software
-    rating: 4.8
   - name: bettervest
     website: https://www.bettervest.com/
     jobs: https://www.bettervest.com/de/jobs/
@@ -2441,7 +2262,6 @@ jobs:
         lat: 50.1217614
         long: 8.6498882
     review: https://www.kununu.com/de/bettervest
-    rating: 3.3
   - name: gogoro
     website: https://www.gogoro.com/
     jobs: https://www.gogoro.com/tw/career/
@@ -2454,7 +2274,6 @@ jobs:
         lat: 25.0466998
         long: 121.5400699
     review: https://www.glassdoor.com/Reviews/Gogoro-Reviews-E1384356.htm
-    rating: '3.6'
   - name: ÖKOTEC
     website: https://www.oekotec.de/de/uebersicht/home/
     jobs: https://www.oekotec.de/karriere/stellenangebote/
@@ -2467,7 +2286,6 @@ jobs:
         lat: 52.4827494
         long: 13.3553999
     review: https://www.kununu.com/de/oekotec-energiemanagement
-    rating: 4.2
   - name: Leasing for Good
     website: https://www.leasingforgood.com
     jobs: https://www.leasingforgood.com/jobs#anchor-jobs
@@ -2480,7 +2298,6 @@ jobs:
         lat: 53.5695916
         long: 9.8985829
     review:
-    rating:
   - name: EverBright
     website: https://www.goeverbright.com/
     jobs: https://www.goeverbright.com/careers
@@ -2496,7 +2313,6 @@ jobs:
         lat: 30.2563722
         long: -97.7980937
     review:
-    rating:
   - name: Imperfect Foods
     website: https://www.imperfectfoods.com/
     jobs: https://jobs.lever.co/imperfectfoods
@@ -2509,7 +2325,6 @@ jobs:
         lat: 37.7222807
         long: -122.398081
     review: https://www.glassdoor.com/Reviews/Imperfect-Foods-Reviews-E1644405.htm
-    rating: '3.1'
   - name: The Climate Choice
     website: https://theclimatechoice.com/de/
     jobs: https://careers.smartrecruiters.com/THECLIMATECHOICEUGhaftungsbeschrnkt
@@ -2522,7 +2337,6 @@ jobs:
         lat: 52.4934596
         long: 13.436166
     review: https://www.kununu.com/de/the-climate-choice-ug
-    rating: 4.8
   - name: OhmConnect
     website: https://www.ohmconnect.com/
     jobs: https://www.ohmconnect.com/about-us/jobs
@@ -2535,7 +2349,6 @@ jobs:
         lat: 37.7957676
         long: -122.2747309
     review: https://www.glassdoor.com/Reviews/OhmConnect-Reviews-E1899586.htm
-    rating: '4.4'
   - name: Motiv
     website: https://www.motivps.com/
     jobs: https://www.motivps.com/careers/
@@ -2548,7 +2361,6 @@ jobs:
         lat: 37.5669774
         long: -122.276191
     review: https://www.glassdoor.com/Reviews/Motiv-Power-Systems-Reviews-E814313.htm
-    rating: '3.3'
   - name: WeaveGrid
     website: https://www.weavegrid.com/
     jobs: https://www.weavegrid.com/careers
@@ -2561,7 +2373,6 @@ jobs:
         lat: 37.7773673
         long: -122.4102192
     review:
-    rating:
   - name: Power Factors
     website: https://pfdrive.com/
     jobs: https://pfdrive.com/careers/
@@ -2574,7 +2385,6 @@ jobs:
         lat: 45.4665666
         long: -73.4660893
     review: https://www.glassdoor.com/Reviews/Power-Factors-Reviews-E1927187.htm
-    rating: '4.3'
   - name: Ampersand
     website: https://www.ampersand.solar/
     jobs: https://ampersandelectricmobility.teamtailor.com/#section-jobs
@@ -2587,7 +2397,6 @@ jobs:
         lat: -1.9683264
         long: 30.0838504
     review:
-    rating:
   - name: CarbonCloud
     website: https://carboncloud.com/
     jobs: https://careers.carboncloud.com/jobs
@@ -2600,7 +2409,6 @@ jobs:
         lat: 57.6997688
         long: 11.9686378
     review:
-    rating:
   - name: EnergySage
     website: https://www.energysage.com/
     jobs: https://www.energysage.com/about-us/careers/
@@ -2613,7 +2421,6 @@ jobs:
         lat: 42.3569903
         long: -71.0579925
     review: https://www.glassdoor.com/Reviews/EnergySage-Reviews-E1018842.htm
-    rating: '4.9'
   - name: 3S Solar Plus
     website: https://3s-solarplus.ch/
     jobs: https://3s-solarplus.ch/offene_stellen/
@@ -2626,7 +2433,6 @@ jobs:
         lat: 46.7333002
         long: 7.6195529
     review:
-    rating:
   - name: Designwerk
     website: https://www.designwerk.com/
     jobs: https://www.designwerk.com/unternehmen/#jobs
@@ -2639,7 +2445,6 @@ jobs:
         lat: 47.5082325
         long: 8.7035866
     review:
-    rating:
   - name: Fenntec
     website: https://www.fenntec.de/
     jobs: https://www.fenntec.de/karriere/
@@ -2652,7 +2457,6 @@ jobs:
         lat: 52.397933
         long: 9.8011421
     review:
-    rating:
   - name: Acker e.V.
     website: https://www.acker.co/
     jobs: https://www.acker.co/Jobs
@@ -2665,7 +2469,6 @@ jobs:
         lat: 52.46623
         long: 13.36684
     review: https://www.kununu.com/de/acker-e-v
-    rating: 4.5
   - name: HappyCow
     website: https://www.happycow.net/
     jobs: https://veganjobs.com/company/happycow/
@@ -2678,7 +2481,6 @@ jobs:
         lat: 30.3081
         long: -43.474
     review:
-    rating:
   - name: Vestas
     website: https://www.vestas.com/
     jobs: https://careers.vestas.com/search/?q=Software&locationsearch=
@@ -2694,7 +2496,6 @@ jobs:
         lat: 56.1965641
         long: 10.1794959
     review: https://www.glassdoor.com/Reviews/Vestas-Wind-Systems-Reviews-E26454.htm
-    rating: '3.8'
   - name: Myst AI
     website: https://www.myst.ai/
     jobs: https://jobs.lever.co/myst.ai
@@ -2707,7 +2508,6 @@ jobs:
         lat: 37.7948284
         long: -122.3994776
     review:
-    rating:
   - name: VIOTAS
     website: https://viotas.com/
     jobs: https://viotas.bamboohr.com/jobs/
@@ -2720,7 +2520,6 @@ jobs:
         lat: 52.6715514
         long: -8.5509728
     review:
-    rating:
   - name: Nano Energies
     website: https://nanoenergies.group/
     jobs: https://www.cocuma.cz/company/nano-energies/jobs/
@@ -2733,7 +2532,6 @@ jobs:
         lat: 50.0815688
         long: 14.4156845
     review:
-    rating:
   - name: Vanmoof
     website: https://www.vanmoof.com
     jobs: https://www.vanmoof.com/careers
@@ -2746,7 +2544,6 @@ jobs:
         lat: 52.3615949
         long: 4.916882
     review: https://www.glassdoor.com/Reviews/VANMOOF-Reviews-E1032387.htm
-    rating: '3.6'
   - name: Carbonfuture
     website: https://www.carbonfuture.earth/
     jobs: https://www.carbonfuture.earth/jobs
@@ -2759,7 +2556,6 @@ jobs:
         lat: 48.0145161
         long: 7.8449299
     review:
-    rating:
   - name: ClimateView
     website: https://www.climateview.global/
     jobs: https://career.climateview.global/
@@ -2772,7 +2568,6 @@ jobs:
         lat: 63.823627
         long: 20.2702224
     review:
-    rating:
   - name: Crusoe
     website: https://www.crusoeenergy.com
     jobs: https://www.crusoeenergy.com/careers
@@ -2791,7 +2586,6 @@ jobs:
         lat: 37.7493
         long: -122.4767
     review: https://www.glassdoor.com/Reviews/Crusoe-Energy-Systems-Reviews-E5310664.htm
-    rating: '3.8'
   - name: Opernikus
     website: https://opernikus.de/
     jobs: https://opernikus.de/jobs/
@@ -2804,7 +2598,6 @@ jobs:
         lat: 48.1290762
         long: 11.5671628
     review:
-    rating:
   - name: Sunvigo
     website: https://www.sunvigo.de/
     jobs: https://sunvigo.jobs.personio.de/
@@ -2817,7 +2610,6 @@ jobs:
         lat: 50.872733
         long: 6.9989388
     review: https://www.kununu.com/de/sunvigo2
-    rating: 4.1
   - name: Sono Motors
     website: https://sonomotors.com/
     jobs: https://sonomotors.jobs.personio.de
@@ -2830,7 +2622,6 @@ jobs:
         lat: 48.2015339
         long: 11.5457388
     review: https://www.kununu.com/de/sono-motors1
-    rating: 4.3
   - name: Triodos Bank
     website: https://www.triodos.com/
     jobs: https://www.triodos.com/careers
@@ -2843,7 +2634,6 @@ jobs:
         lat: 52.0633204
         long: 5.2577462
     review: https://www.glassdoor.com/Reviews/Triodos-Bank-Reviews-E27126.htm
-    rating: '4.0'
   - name: Nel
     website: https://nelhydrogen.com/
     jobs: https://careers.nelhydrogen.com/jobs
@@ -2856,7 +2646,6 @@ jobs:
         lat: 37.7152477
         long: -122.1622186
     review: https://www.glassdoor.com/Reviews/Nel-Hydrogen-Reviews-E3033082.htm
-    rating: '3.9'
   - name: Propagate
     website: https://propagateag.com/
     jobs: https://jobs.ashbyhq.com/propagate
@@ -2869,7 +2658,6 @@ jobs:
         lat: 30.3071
         long: -43.474
     review:
-    rating:
   - name: Form Energy
     website: https://formenergy.com/
     jobs: https://jobs.lever.co/formenergy
@@ -2882,7 +2670,6 @@ jobs:
         lat: 42.3810954
         long: -71.105156
     review: https://www.glassdoor.com/Reviews/Form-Energy-Reviews-E3201025.htm
-    rating: '3.8'
   - name: Glacier
     website: https://endwaste.io/
     jobs: hhttps://wellfound.com/company/glacier-2/jobs
@@ -2895,7 +2682,6 @@ jobs:
         lat: 37.7760013
         long: -122.4143884
     review:
-    rating:
   - name: Green Coding Berlin
     website: https://www.green-coding.berlin
     jobs: https://www.green-coding.berlin/jobs/
@@ -2908,7 +2694,6 @@ jobs:
         lat: 52.520008
         long: 13.404954
     review:
-    rating:
   - name: envite consulting
     website: https://envite.de/
     jobs: https://envite.de/karriere
@@ -2921,7 +2706,6 @@ jobs:
         lat: 48.708295
         long: 9.170565
     review:
-    rating:
   - name: Solytic
     website: https://www.solytic.com/
     jobs: https://solytic.jobs.personio.de/
@@ -2934,7 +2718,6 @@ jobs:
         lat: 52.4896223
         long: 13.423728
     review: https://www.kununu.com/de/solytic1
-    rating: 4.8
   - name: Munich Electrification
     website: https://www.munichelectrification.com
     jobs: https://www.munichelectrification.com/career
@@ -2947,7 +2730,6 @@ jobs:
         lat: 48.129586
         long: 11.532228
     review: https://www.kununu.com/de/munich-electrification
-    rating: 4.0
   - name: CarbonRe
     website: https://carbonre.com/
     jobs: https://carbonre.com/careers/
@@ -2960,7 +2742,6 @@ jobs:
         lat: 51.5045783
         long: -0.099639
     review: https://www.glassdoor.co.uk/Reviews/Carbon-Re-Reviews-E8088483.htm
-    rating: '5.0'
   - name: ITO World
     website: https://www.itoworld.com/
     jobs: https://itoworld.bamboohr.com/careers
@@ -2976,7 +2757,6 @@ jobs:
         lat: 51.5562266
         long: -0.1798483
     review: https://www.glassdoor.com/Reviews/Ito-World-Reviews-E3350756.htm
-    rating: '4.6'
   - name: Advanced Infrastructure
     website: https://www.advanced-infrastructure.co.uk/
     jobs: https://www.advanced-infrastructure.co.uk/career
@@ -2995,7 +2775,6 @@ jobs:
         lat:
         long:
     review:
-    rating:
   - name: Minds and Co.
     website: https://mindsandco.com/
     jobs: https://mindsandco.com/about-us/#career
@@ -3011,7 +2790,6 @@ jobs:
         lat: 53.60386496108478
         long: 10.02646883530093
     review:
-    rating:
 jobportals:
   - name: eejobs.de
     website: https://www.eejobs.de/

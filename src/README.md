@@ -5,7 +5,6 @@ just            # list available recipes
 just test       # run tests
 just lint       # lint and format Python code
 just generate   # regenerate README.md and map/map-data.js from data.yaml
-just reviews    # scrape ratings into data.yaml (opens Chrome)
 ```
 
 ## Maintainers

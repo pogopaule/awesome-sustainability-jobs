@@ -80,8 +80,8 @@
              <div>Description: ${l.description}</div>`
 
       var icon = undefined
-      if(l.rating) {
-        popup = popup + `<div>Rating: <a target="_blank" href="${l.review}">${l.rating} out of 5</a></div>`
+      if(l.review) {
+        popup = popup + `<div><a target="_blank" href="${l.review}">Employee reviews</a></div>`
       }
       if(l.speculative) {
         popup = popup + `<div>They accept speculative job applications</div>`

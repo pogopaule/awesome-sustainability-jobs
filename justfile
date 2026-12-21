@@ -20,7 +20,3 @@ readme:
 # Regenerate map/map-data.js from src/data.yaml
 map:
     uv run src/create_map_data.py
-
-# Scrape company ratings into src/data.yaml (opens Chrome)
-reviews:
-    uv run src/update_reviews.py
