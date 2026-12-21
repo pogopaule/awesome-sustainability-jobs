@@ -28,10 +28,6 @@ def dump_data(data):
 
 chrome_options = Options()
 # chrome_options.add_argument("--headless")
-binary_location = (
-    "/etc/profiles/per-user/pogopaule/bin/chromium"
-)
-chrome_options.binary_location = binary_location
 driver = webdriver.Chrome(options=chrome_options)
 
 headers = {

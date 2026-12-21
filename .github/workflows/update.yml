@@ -15,34 +15,21 @@ jobs:
   update_readme_and_map:
     runs-on: ubuntu-latest
 
-
-
     steps:
       - name: Checkout
-        uses: actions/checkout@v4.1.1
+        uses: actions/checkout@v7
 
-      - name: Install Nix
-        uses: cachix/install-nix-action@v26
+      - name: Install uv
+        uses: astral-sh/setup-uv@v10
 
-      - name: Use Cachix
-        uses: cachix/cachix-action@v12
-        with:
-          name: devenv
-
-      - name: Install devenv.sh
-        run: nix profile install --accept-flake-config tarball+https://install.devenv.sh/latest
-
-      - name: Build the devenv shell and run any pre-commit hooks
-        run: devenv ci
+      - name: Install just
+        uses: extractions/setup-just@v4
 
       - name: Run tests
-        run: devenv shell run_tests
+        run: just test
 
-      - name: Run create_readme
-        run: devenv shell create_readme
-
-      - name: Run create_map_data
-        run: devenv shell create_map_data
+      - name: Regenerate README and map
+        run: just generate
 
       - name: Add & Commit
         uses: EndBug/add-and-commit@v9.1.4
