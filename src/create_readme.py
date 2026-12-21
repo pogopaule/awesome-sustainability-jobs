@@ -1,11 +1,10 @@
 import re
 from itertools import groupby
-from pathlib import Path
 
 import yaml
 from jinja2 import Template
 
-from utils import denormalize, map_reduce
+from utils import DATA_FILE, ROOT_DIR, SRC_DIR, denormalize, map_reduce
 
 
 def nest(seq, keys):
@@ -42,7 +41,7 @@ def remove_duplicate_country_entry(job):
     return job
 
 
-with open("data.yaml", "r") as stream:
+with open(DATA_FILE) as stream:
     try:
         DATA = yaml.safe_load(stream)
 
@@ -54,13 +53,13 @@ with open("data.yaml", "r") as stream:
         FIELDS = NESTED_JOBS.keys()
         NESTED_JOBPORTALS = nest(DATA["jobportals"], ["country"])
 
-        TEMPLATE = Template(Path("template.md").read_text())
+        TEMPLATE = Template((SRC_DIR / "template.md").read_text())
 
         README = TEMPLATE.render(
             jobs=NESTED_JOBS, jobportals=NESTED_JOBPORTALS, toc_link=toc_link
         )
 
-        with open("../README.md", "w") as readme_file:
+        with open(ROOT_DIR / "README.md", "w") as readme_file:
             readme_file.write(README)
 
     except yaml.YAMLError as error:

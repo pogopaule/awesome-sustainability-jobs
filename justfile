@@ -14,16 +14,13 @@ lint:
 generate: readme map
 
 # Regenerate README.md from src/data.yaml
-[working-directory('src')]
 readme:
-    uv run create_readme.py
+    uv run src/create_readme.py
 
 # Regenerate map/map-data.js from src/data.yaml
-[working-directory('src')]
 map:
-    uv run create_map_data.py
+    uv run src/create_map_data.py
 
 # Scrape company ratings into src/data.yaml (opens Chrome)
-[working-directory('src')]
 reviews:
-    uv run update_reviews.py
+    uv run src/update_reviews.py

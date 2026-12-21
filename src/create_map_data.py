@@ -2,15 +2,15 @@ import json
 
 import yaml
 
-from utils import denormalize, map_reduce
+from utils import DATA_FILE, ROOT_DIR, denormalize, map_reduce
 
-with open("data.yaml", "r") as stream:
+with open(DATA_FILE) as stream:
     try:
         data = yaml.safe_load(stream)
 
         companies = map_reduce(denormalize, data["jobs"])
 
-        with open("../map/map-data.js", "w") as map_data:
+        with open(ROOT_DIR / "map" / "map-data.js", "w") as map_data:
             map_data.write("locations = [\n")
 
             for company in companies:

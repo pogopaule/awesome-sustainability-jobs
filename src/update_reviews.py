@@ -8,6 +8,8 @@ from selenium.common.exceptions import NoSuchElementException, TimeoutException
 from selenium.webdriver.chrome.options import Options
 from selenium.webdriver.common.by import By
 
+from utils import DATA_FILE
+
 # https://github.com/yaml/pyyaml/issues/234#issuecomment-765894586
 
 
@@ -22,7 +24,7 @@ def represent_none(self, _):
 
 
 def dump_data(data):
-    with open("data.yaml", "w") as file:
+    with open(DATA_FILE, "w") as file:
         yaml.dump(data, file, allow_unicode=True, width=10000, Dumper=Dumper)
 
 
@@ -35,7 +37,7 @@ headers = {
 }
 yaml.add_representer(type(None), represent_none)
 
-with open("data.yaml", "r") as stream:
+with open(DATA_FILE) as stream:
     try:
         data = yaml.safe_load(stream)
 
