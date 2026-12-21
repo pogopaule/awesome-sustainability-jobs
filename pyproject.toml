@@ -16,4 +16,3 @@ dev = [
 [tool.pytest.ini_options]
 pythonpath = ["src"]
 testpaths = ["src"]
-python_files = ["test_*.py"]

@@ -1,5 +1,4 @@
-from create_readme import one_location_per_country, toc_link
-from utils import denormalize
+from generate import denormalize, one_location_per_country, toc_link
 
 JOB = {
     "name": "Elli",

@@ -11,12 +11,5 @@ lint:
     uv run ruff format
 
 # Regenerate README.md and map/map-data.js from src/data.yaml
-generate: readme map
-
-# Regenerate README.md from src/data.yaml
-readme:
-    uv run src/create_readme.py
-
-# Regenerate map/map-data.js from src/data.yaml
-map:
-    uv run src/create_map_data.py
+generate:
+    uv run src/generate.py
