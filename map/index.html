@@ -57,8 +57,10 @@
     };
     legend.addTo(map);
 
+    // marker-icon-2x-violet.png is from https://github.com/pointhi/leaflet-color-markers (BSD-2-Clause):
+    // Copyright (c) 2010-2019, Vladimir Agafonkin; (c) 2010-2011, CloudMade; (c) 2013-2020, Thomas Pointhuber
     var remoteIcon = new L.Icon({
-      iconUrl: 'https://raw.githubusercontent.com/pointhi/leaflet-color-markers/master/img/marker-icon-2x-violet.png',
+      iconUrl: './marker-icon-2x-violet.png',
       shadowUrl: 'https://unpkg.com/leaflet@1.9.4/dist/images/marker-shadow.png',
       iconSize: [25, 41],
       iconAnchor: [12, 41],
