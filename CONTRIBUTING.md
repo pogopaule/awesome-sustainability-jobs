@@ -18,12 +18,14 @@
 ## Development
 
 To develop locally you need [uv](https://docs.astral.sh/uv/) and [just](https://just.systems/).
+Checking links also needs [lychee](https://lychee.cli.rs/).
 
 ```sh
-just            # list available recipes
-just test       # run tests
-just lint       # lint and format Python code
-just generate   # regenerate README.md and map/map-data.js from src/data.yaml
+just              # list available recipes
+just test         # run tests
+just lint         # lint and format Python code
+just generate     # regenerate README.md and map/map-data.js from src/data.yaml
+just check-links  # report broken links in README.md
 ```
 
 ## Maintainers
