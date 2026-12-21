@@ -1,8 +1,8 @@
 import random
 import time
 
-import oyaml as yaml
 import requests
+import yaml
 from selenium import webdriver
 from selenium.common.exceptions import NoSuchElementException, TimeoutException
 from selenium.webdriver.common.by import By
@@ -20,7 +20,7 @@ GLASSDOOR_RATING_CLASS = (
 
 
 # https://github.com/yaml/pyyaml/issues/234#issuecomment-765894586
-class Dumper(yaml.Dumper):
+class Dumper(yaml.SafeDumper):
     def increase_indent(self, flow=False, *args, **kwargs):
         return super().increase_indent(flow=flow, indentless=False)
 
@@ -41,6 +41,7 @@ def dump_data(data):
             allow_unicode=True,
             width=10000,
             Dumper=Dumper,
+            sort_keys=False,
         )
 
 

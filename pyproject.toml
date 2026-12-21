@@ -4,7 +4,6 @@ version = "0.1.0"
 requires-python = ">=3.15"
 dependencies = [
     "jinja2>=3.1.6",
-    "oyaml>=1.0",
     "pyyaml>=6.0.5",
     "requests>=2.34.2",
     "selenium>=4.55.0",
