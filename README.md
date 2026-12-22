@@ -196,7 +196,7 @@ Not able to work on sustainability in a full-time job? Check out this list of [o
 | [Climcycle](https://climcycle.com/) |  | Climate risk, ESG and CO2 reporting software for banks and companies |  | ✅ |
 | [ClimatePartner](https://www.climatepartner.com) | [reviews](https://www.kununu.com/de/climatepartner) | Climate action solutions for companies | ✅ |  |
 | [Tomorrow](https://www.tomorrow.one/) | [reviews](https://www.kununu.com/de/tomorrow2) | Sustainable bank account with CO2 offsetting | ✅ | ✅ |
-| [Tanso](https://www.tanso.de/) |  | Sustainability accounting for industrial manufacturing |  | ✅ |
+| [Tanso](https://www.tanso.de/) | [reviews](https://www.kununu.com/de/tanso-technologies) | Sustainability accounting for industrial manufacturing |  |  |
 | [ecosia](https://www.ecosia.org/) | [reviews](https://www.kununu.com/de/ecosia) | A search engine that plants trees |  | ✅ |
 | [Klima](https://klima.com/) |  | Carbon offset app |  |  |
 | [myclimate](https://www.myclimate.org) |  | Consulting, education and projects for climate protection |  |  |

@@ -837,14 +837,14 @@ jobs:
   - name: Tanso
     website: https://www.tanso.de/
     description: Sustainability accounting for industrial manufacturing
-    remote: true
+    remote: false
     speculative: false
     field: Carbon Analysis, Capture and Offsetting
     geo:
       - country: Germany
         lat: 48.1575568
         long: 11.5516202
-    review:
+    review: https://www.kununu.com/de/tanso-technologies
   - name: ecosia
     website: https://www.ecosia.org/
     description: A search engine that plants trees
