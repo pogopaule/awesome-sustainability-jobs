@@ -815,7 +815,7 @@ Not able to work on sustainability in a full-time job? Check out this list of [o
 * [Escape The City](https://www.escapethecity.org/search/jobs)
 * [Taylor Hopkinson](https://www.taylorhopkinson.com/)
 * [Terra.do](https://terra.do/climate-jobs/job-board/)
-* [Maritime and Renewable Energy Jobs](https://www.executive-integrity.com/)
+* [Executive Integrity](https://www.executive-integrity.com/)
 * [Green Jobs HQ](https://greenjobshq.com/)
 
 
