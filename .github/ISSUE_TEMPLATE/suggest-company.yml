@@ -1,0 +1,26 @@
+name: Suggest a company or job board
+description: Know a sustainability company that hires developers? Tell us.
+title: "Add: "
+labels: [suggestion]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Website
+      placeholder: https://example.com/
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is it?
+      options:
+        - Company
+        - Job board
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: How does it work on sustainability?
+      description: One or two sentences are enough.

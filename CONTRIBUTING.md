@@ -9,6 +9,10 @@
 
 ## How can I contribute?
 
+The easiest way: [suggest a company or job board](https://github.com/pogopaule/awesome-sustainability-jobs/issues/new?template=suggest-company.yml) and a maintainer adds it.
+
+To add it yourself:
+
 1. Change or add content.
     - Only add companies that genuinely work on sustainability, not ones that greenwash.
     - [data.yaml](https://github.com/pogopaule/awesome-sustainability-jobs/blob/main/src/data.yaml) is the place where you change **content**.

@@ -7,9 +7,9 @@ A curated list of companies in the sustainability sector with jobs for devs.
 
 **This project needs your help** and [contributions](https://github.com/pogopaule/awesome-sustainability-jobs/blob/main/CONTRIBUTING.md):
 - Share this project with others
-- Add a link to [the backlog](https://pad.disroot.org/p/awesome-sustainability-jobs)
+- [Suggest a company or job board](https://github.com/pogopaule/awesome-sustainability-jobs/issues/new?template=suggest-company.yml)
 - Fix broken links
-- Review links in the [backlog](https://pad.disroot.org/p/awesome-sustainability-jobs) and [add them](https://github.com/pogopaule/awesome-sustainability-jobs/blob/main/src/data.yaml) to this project
+- [Add companies](https://github.com/pogopaule/awesome-sustainability-jobs/blob/main/src/data.yaml) to this project yourself
 - Suggest structural improvements by opening a pull request with changes to [template.md](https://github.com/pogopaule/awesome-sustainability-jobs/blob/main/src/template.md)
 
 Not able to work on sustainability in a full-time job? Check out this list of [open source projects](https://github.com/protontypes/open-sustainable-technology).
