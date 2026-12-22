@@ -792,14 +792,14 @@ Not able to work on sustainability in a full-time job? Check out this list of [o
 
 ### UK
 
-* [SR2 - Socially Responsible Recruitment - B Corp](https://sr2rec.com/jobs/)
-* [Carbon13 - The Venture Builder for the Climate Emergency](https://carbonthirteen.com/careers/)
+* [SR2](https://sr2rec.com/jobs/)
+* [Carbon13](https://carbonthirteen.com/careers/)
 
 
 ### USA
 
 * [Tech Jobs for Good](https://techjobsforgood.com/)
-* [SR2 - Socially Responsible Recruitment - B Corp](https://sr2rec.com/us/)
+* [SR2](https://sr2rec.com/us/)
 * [NextGen Energy Jobs](https://www.nextgenenergyjobs.com/)
 
 
@@ -811,10 +811,10 @@ Not able to work on sustainability in a full-time job? Check out this list of [o
 * [Climate Change Jobs](https://climatechangejobs.com/)
 * [LinkedIn Green Jobs](https://www.linkedin.com/jobs/collections/green-jobs/)
 * [Hyperion Search](https://hyperionsearch.com/jobs/)
-* [80000 hours jobs board - Jobs with Impact](https://jobs.80000hours.org/)
-* [Escape The City - Jobs with Impact](https://www.escapethecity.org/search/jobs)
-* [Taylor Hopkinson - Renewable Energy Jobs](https://www.taylorhopkinson.com/)
-* [Terra.do - Climate Company Jobs](https://terra.do/climate-jobs/job-board/)
+* [80,000 Hours Job Board](https://jobs.80000hours.org/)
+* [Escape The City](https://www.escapethecity.org/search/jobs)
+* [Taylor Hopkinson](https://www.taylorhopkinson.com/)
+* [Terra.do](https://terra.do/climate-jobs/job-board/)
 * [Maritime and Renewable Energy Jobs](https://www.executive-integrity.com/)
 * [Green Jobs HQ](https://greenjobshq.com/)
 
