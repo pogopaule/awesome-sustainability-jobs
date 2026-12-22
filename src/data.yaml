@@ -27,7 +27,7 @@ companies:
     description: Carbon emissions reduction platform
     remote: false
     speculative: false
-    field: Misc.
+    field: Carbon Analysis, Capture and Offsetting
     geo:
       - country: Norway
         lat: 63.431965
@@ -116,7 +116,7 @@ companies:
     description: Water- and energy-saving showers
     remote: false
     speculative: true
-    field: Misc.
+    field: Energy Efficiency
     geo:
       - country: Sweden
         lat: 55.6072982
@@ -138,7 +138,7 @@ companies:
     description: Vegan meals delivered
     remote: true
     speculative: false
-    field: Misc.
+    field: Food and Agriculture
     geo:
       - country: UK
         lat: 51.5922021
@@ -199,7 +199,7 @@ companies:
     description: Food saving
     remote: true
     speculative: false
-    field: Misc.
+    field: Food and Agriculture
     geo:
       - country: Sweden
         lat: 59.3320526
@@ -755,7 +755,7 @@ companies:
     description: Free knowledge
     remote: false
     speculative: false
-    field: Misc.
+    field: Social Impact
     geo:
       - country: Germany
         lat: 52.498439
@@ -766,7 +766,7 @@ companies:
     description: Donation app of the UN World Food Programme against hunger
     remote: false
     speculative: false
-    field: Misc.
+    field: Social Impact
     geo:
       - country: Germany
         lat:
@@ -817,7 +817,7 @@ companies:
     description: Donation platform
     remote: false
     speculative: false
-    field: Misc.
+    field: Social Impact
     geo:
       - country: Germany
         lat: 52.498999
@@ -861,7 +861,7 @@ companies:
     description: Indoor farming
     remote: false
     speculative: false
-    field: Misc.
+    field: Food and Agriculture
     geo:
       - country: Germany
         lat: 52.4569444
@@ -883,7 +883,7 @@ companies:
     description: Crowdfunding
     remote: false
     speculative: true
-    field: Misc.
+    field: Social Impact
     geo:
       - country: Germany
         lat: 51.0543338
@@ -969,7 +969,7 @@ companies:
     description: Electricity Maps' mission is to enable a data-driven decarbonisation of electricity
     remote: false
     speculative: false
-    field: Misc.
+    field: Renewable Energies
     geo:
       - country: Denmark
         lat: 55.6614065
@@ -1071,7 +1071,7 @@ companies:
     description: Reduction of food waste in commercial kitchens
     remote: false
     speculative: false
-    field: Misc.
+    field: Food and Agriculture
     geo:
       - country: Romania
         lat: 46.7776259
@@ -1093,7 +1093,7 @@ companies:
     description: Anti food waste app
     remote: false
     speculative: false
-    field: Misc.
+    field: Food and Agriculture
     geo:
       - country: Denmark
         lat: 55.7129716
@@ -1193,7 +1193,7 @@ companies:
     description: CO2 reduction in concrete production
     remote: false
     speculative: false
-    field: Misc.
+    field: Carbon Analysis, Capture and Offsetting
     geo:
       - country: Germany
         lat: 52.5311885
@@ -1306,7 +1306,7 @@ companies:
     description: Innovation platform
     remote: true
     speculative: false
-    field: Misc.
+    field: Social Impact
     geo:
       - country: Germany
         lat: 52.5266065
@@ -1460,7 +1460,7 @@ companies:
     description: Plant-based protection for food
     remote: true
     speculative: false
-    field: Misc.
+    field: Food and Agriculture
     geo:
       - country: USA
         lat: 34.4341951
@@ -1504,7 +1504,7 @@ companies:
     description: Hydrogen supply chains
     remote: false
     speculative: false
-    field: Misc.
+    field: Renewable Energies
     geo:
       - country: USA
         lat: 42.3570184
@@ -1580,7 +1580,7 @@ companies:
     description: Scalable reforestation via drones
     remote: true
     speculative: false
-    field: Misc.
+    field: Carbon Analysis, Capture and Offsetting
     geo:
       - country: USA
         lat: 47.6641589
@@ -1619,7 +1619,7 @@ companies:
     description: Source surplus and imperfect produce online
     remote: false
     speculative: false
-    field: Misc.
+    field: Food and Agriculture
     geo:
       - country: USA
         lat: 37.7923103
@@ -1641,7 +1641,7 @@ companies:
     description: Lab meat
     remote: true
     speculative: true
-    field: Misc.
+    field: Food and Agriculture
     geo:
       - country: Australia
         lat: -33.915223
@@ -1685,7 +1685,7 @@ companies:
     description: AI-powered food waste reduction
     remote: true
     speculative: false
-    field: Misc.
+    field: Food and Agriculture
     geo:
       - country: USA
         lat: 37.7482931
@@ -1696,7 +1696,7 @@ companies:
     description: Solving climate change with forest restoration
     remote: true
     speculative: false
-    field: Misc.
+    field: Carbon Analysis, Capture and Offsetting
     geo:
       - country: Remote
         lat: 30.3171
@@ -1751,7 +1751,7 @@ companies:
     description: Car-free neighborhoods
     remote: true
     speculative: false
-    field: Misc.
+    field: Sustainable Mobility
     geo:
       - country: USA
         lat: 33.414584
@@ -1776,7 +1776,7 @@ companies:
     description: Sustainable investments
     remote: false
     speculative: false
-    field: Misc.
+    field: Sustainable Finance
     geo:
       - country: Germany
         lat: 50.1217614
@@ -1919,7 +1919,7 @@ companies:
     description: Education programs that build appreciation for nature and food
     remote: true
     speculative: true
-    field: Misc.
+    field: Food and Agriculture
     geo:
       - country: Germany
         lat: 52.46623
@@ -1930,7 +1930,7 @@ companies:
     description: Find vegan and vegetarian restaurants
     remote: true
     speculative: false
-    field: Misc.
+    field: Food and Agriculture
     geo:
       - country: Remote
         lat: 30.3081
@@ -2032,7 +2032,7 @@ companies:
     description: Sustainable banking
     remote: false
     speculative: true
-    field: Misc.
+    field: Sustainable Finance
     geo:
       - country: Netherlands
         lat: 52.0633204
@@ -2043,7 +2043,7 @@ companies:
     description: Regenerative agriculture
     remote: true
     speculative: false
-    field: Misc.
+    field: Food and Agriculture
     geo:
       - country: Remote
         lat: 30.3071
@@ -2076,7 +2076,7 @@ companies:
     description: Measuring the energy consumption of software, with open source tools
     remote: false
     speculative: true
-    field: Misc.
+    field: Energy Efficiency
     geo:
       - country: Germany
         lat: 52.520008
@@ -2087,7 +2087,7 @@ companies:
     description: Software development focused on energy and resource efficiency
     remote: false
     speculative: true
-    field: Misc.
+    field: Energy Efficiency
     geo:
       - country: Germany
         lat: 48.708295
@@ -2145,7 +2145,7 @@ companies:
     description: Data and tools for the transition to a net zero energy system
     remote: true
     speculative: true
-    field: Misc.
+    field: Renewable Energies
     geo:
       - country: UK
         lat: 52.2024091

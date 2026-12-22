@@ -55,7 +55,7 @@ Not able to work on sustainability in a full-time job? Check out this list of [o
 
 ### Australia
 
-#### Misc.
+#### Food and Agriculture
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
@@ -131,11 +131,10 @@ Not able to work on sustainability in a full-time job? Check out this list of [o
 
 ### Denmark
 
-#### Misc.
+#### Food and Agriculture
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
-| [Electricity Maps](https://www.electricitymaps.com) |  | Electricity Maps' mission is to enable a data-driven decarbonisation of electricity |  |  |
 | [Too Good To Go](https://www.toogoodtogo.com/en) | [reviews](https://www.glassdoor.com/Reviews/Too-Good-To-Go-Reviews-E2402025.htm) | Anti food waste app |  |  |
 
 
@@ -144,6 +143,7 @@ Not able to work on sustainability in a full-time job? Check out this list of [o
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
 | [Ørsted](https://orsted.com/) | [reviews](https://www.glassdoor.com/Reviews/%C3%98rsted-Reviews-E1858272.htm) | Offshore wind and renewable energy |  |  |
+| [Electricity Maps](https://www.electricitymaps.com) |  | Electricity Maps' mission is to enable a data-driven decarbonisation of electricity |  |  |
 | [Vestas](https://www.vestas.com/) | [reviews](https://www.glassdoor.com/Reviews/Vestas-Wind-Systems-Reviews-E26454.htm) | Wind turbines |  |  |
 | [Antire](https://antire.com/industries/energy) |  | AI and software for wind energy operations | ✅ |  |
 
@@ -201,6 +201,7 @@ Not able to work on sustainability in a full-time job? Check out this list of [o
 | [Klima](https://klima.com/) |  | Carbon offset app |  |  |
 | [myclimate](https://www.myclimate.org) |  | Consulting, education and projects for climate protection |  |  |
 | [Spenoki](https://www.spenoki.de/) |  | Software to analyze, improve and communicate sustainability | ✅ |  |
+| [alcemy](https://www.alcemy.tech/) |  | CO2 reduction in concrete production |  |  |
 | [climatiq](https://climatiq.io/) |  | API for emission factors and carbon calculations |  | ✅ |
 | [GreenDelta](https://www.greendelta.com) | [reviews](https://www.kununu.com/de/greendelta) | Sustainability consulting | ✅ |  |
 | [eevie](https://www.eevie.io/) |  | Employee climate engagement platform | ✅ |  |
@@ -246,6 +247,16 @@ Not able to work on sustainability in a full-time job? Check out this list of [o
 | [vilisto](https://www.vilisto.de/) | [reviews](https://www.kununu.com/de/vilisto1) | Digital heating management | ✅ |  |
 | [Enit Energy IT Systems GmbH](https://enit.io) | [reviews](https://www.kununu.com/de/enit-energy-it-systems2) | Energy management for mid-sized companies | ✅ | ✅ |
 | [ÖKOTEC](https://www.oekotec.de/de/uebersicht/home/) | [reviews](https://www.kununu.com/de/oekotec-energiemanagement) | Reducing energy and resource use in industry |  |  |
+| [Green Coding Berlin](https://www.green-coding.io/) |  | Measuring the energy consumption of software, with open source tools | ✅ |  |
+| [envite consulting](https://envite.de/) |  | Software development focused on energy and resource efficiency | ✅ |  |
+
+
+#### Food and Agriculture
+
+| company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
+| - | - | - | - | - |
+| [Infarm](https://www.infarm.com) | [reviews](https://www.kununu.com/de/infarm) | Indoor farming |  |  |
+| [Acker e.V.](https://www.acker.co/) | [reviews](https://www.kununu.com/de/acker-e-v) | Education programs that build appreciation for nature and food | ✅ | ✅ |
 
 
 #### Misc.
@@ -253,19 +264,7 @@ Not able to work on sustainability in a full-time job? Check out this list of [o
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
 | [Assent](https://www.assent.com/) |  | Supply chain sustainability and compliance software | ✅ |  |
-| [Wikimedia](https://www.wikimedia.de/) | [reviews](https://www.kununu.com/de/wikimedia-deutschland-gesellschaft-zur-foerderung-freien-wissens-e-v) | Free knowledge |  |  |
-| [ShareTheMeal](https://sharethemeal.org/de) |  | Donation app of the UN World Food Programme against hunger |  |  |
-| [betterplace](https://www.betterplace.org/de) | [reviews](https://www.kununu.com/de/ipoint-systems1) | Donation platform |  |  |
-| [Infarm](https://www.infarm.com) | [reviews](https://www.kununu.com/de/infarm) | Indoor farming |  |  |
-| [Startnext](https://www.startnext.com) | [reviews](https://www.kununu.com/de/startnext-crowdfunding) | Crowdfunding | ✅ |  |
-| [alcemy](https://www.alcemy.tech/) |  | CO2 reduction in concrete production |  |  |
 | [retraced](https://www.retraced.com/) |  | Sustainable supply chain management |  | ✅ |
-| [ProjectTogether](https://projecttogether.org/) |  | Innovation platform |  | ✅ |
-| [LIFTE H2](https://lifteh2.de/) |  | Hydrogen supply chains |  |  |
-| [bettervest](https://www.bettervest.com/) | [reviews](https://www.kununu.com/de/bettervest) | Sustainable investments |  |  |
-| [Acker e.V.](https://www.acker.co/) | [reviews](https://www.kununu.com/de/acker-e-v) | Education programs that build appreciation for nature and food | ✅ | ✅ |
-| [Green Coding Berlin](https://www.green-coding.io/) |  | Measuring the energy consumption of software, with open source tools | ✅ |  |
-| [envite consulting](https://envite.de/) |  | Software development focused on energy and resource efficiency | ✅ |  |
 
 
 #### Renewable Energies
@@ -305,6 +304,7 @@ Not able to work on sustainability in a full-time job? Check out this list of [o
 | [envelio](https://envelio.com/de/) |  | Digital platform for power grids | ✅ |  |
 | [ENERTRAG](https://enertrag.com) | [reviews](https://www.kununu.com/de/enertrag1) | Wind energy producer | ✅ |  |
 | [Memodo](https://www.memodo.de) | [reviews](https://www.kununu.com/de/memodo-kg) | PV wholesaler | ✅ |  |
+| [LIFTE H2](https://lifteh2.de/) |  | Hydrogen supply chains |  |  |
 | [einhundert Energie](https://einhundert.de/) | [reviews](https://www.kununu.com/de/einhundert-energie) | Solar power for tenants in apartment buildings | ✅ |  |
 | [be4energy](https://www.be4energy.com/) |  | Hardware and software for the energy transition | ✅ |  |
 | [greenventory](https://greenventory.de/) |  | Mapping and analysis of distributed energy systems | ✅ |  |
@@ -326,6 +326,17 @@ Not able to work on sustainability in a full-time job? Check out this list of [o
 | [MOQO](https://moqo.de/) | [reviews](https://www.kununu.com/de/digital-mobility-solutions2) | Software for shared mobility projects | ✅ |  |
 
 
+#### Social Impact
+
+| company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
+| - | - | - | - | - |
+| [Wikimedia](https://www.wikimedia.de/) | [reviews](https://www.kununu.com/de/wikimedia-deutschland-gesellschaft-zur-foerderung-freien-wissens-e-v) | Free knowledge |  |  |
+| [ShareTheMeal](https://sharethemeal.org/de) |  | Donation app of the UN World Food Programme against hunger |  |  |
+| [betterplace](https://www.betterplace.org/de) | [reviews](https://www.kununu.com/de/ipoint-systems1) | Donation platform |  |  |
+| [Startnext](https://www.startnext.com) | [reviews](https://www.kununu.com/de/startnext-crowdfunding) | Crowdfunding | ✅ |  |
+| [ProjectTogether](https://projecttogether.org/) |  | Innovation platform |  | ✅ |
+
+
 #### Sustainable Consumption
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
@@ -335,6 +346,13 @@ Not able to work on sustainability in a full-time job? Check out this list of [o
 | [fairmondo](https://www.fairmondo.de) |  | Fair alternative to the big online marketplaces |  | ✅ |
 | [Waschbär](https://www.waschbaer.de) | [reviews](https://www.kununu.com/de/waschbaer-umweltversand-triaz) | Online shop for eco-friendly and fair products | ✅ |  |
 | [etepetete](https://etepetete-bio.de/) | [reviews](https://www.kununu.com/de/etepetete) | Delivery of imperfect produce | ✅ |  |
+
+
+#### Sustainable Finance
+
+| company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
+| - | - | - | - | - |
+| [bettervest](https://www.bettervest.com/) | [reviews](https://www.kununu.com/de/bettervest) | Sustainable investments |  |  |
 
 
 #### Sustainable Mobility
@@ -358,7 +376,7 @@ Not able to work on sustainability in a full-time job? Check out this list of [o
 | [Sympower](https://sympower.net/) | [reviews](https://www.glassdoor.com/Reviews/Sympower-Reviews-E1986968.htm) | Adding flexibility to the grid |  | ✅ |
 
 
-#### Misc.
+#### Renewable Energies
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
@@ -376,7 +394,7 @@ Not able to work on sustainability in a full-time job? Check out this list of [o
 | [ChargePoint](https://www.chargepoint.com/) | [reviews](https://www.glassdoor.com/Reviews/ChargePoint-Reviews-E722356.htm) | EV charging network and software |  | ✅ |
 
 
-#### Misc.
+#### Renewable Energies
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
@@ -457,7 +475,6 @@ Not able to work on sustainability in a full-time job? Check out this list of [o
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
 | [Metabolic](https://www.metabolic.nl) | [reviews](https://www.glassdoor.com/Reviews/Metabolic-Reviews-E1257662.htm) | Sustainability consulting |  | ✅ |
-| [Triodos Bank](https://www.triodos.com/) | [reviews](https://www.glassdoor.com/Reviews/Triodos-Bank-Reviews-E27126.htm) | Sustainable banking | ✅ |  |
 
 
 #### Renewable Energies
@@ -465,6 +482,13 @@ Not able to work on sustainability in a full-time job? Check out this list of [o
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
 | [Solar Monkey](https://solarmonkey.io/) |  | Solar panel software | ✅ | ✅ |
+
+
+#### Sustainable Finance
+
+| company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
+| - | - | - | - | - |
+| [Triodos Bank](https://www.triodos.com/) | [reviews](https://www.glassdoor.com/Reviews/Triodos-Bank-Reviews-E27126.htm) | Sustainable banking | ✅ |  |
 
 
 #### Sustainable Mobility
@@ -478,7 +502,7 @@ Not able to work on sustainability in a full-time job? Check out this list of [o
 
 ### Norway
 
-#### Misc.
+#### Carbon Analysis, Capture and Offsetting
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
@@ -500,11 +524,17 @@ Not able to work on sustainability in a full-time job? Check out this list of [o
 
 ### Remote
 
-#### Misc.
+#### Carbon Analysis, Capture and Offsetting
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
 | [Terraformation](https://www.terraformation.com/) |  | Solving climate change with forest restoration |  | ✅ |
+
+
+#### Food and Agriculture
+
+| company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
+| - | - | - | - | - |
 | [HappyCow](https://www.happycow.net/) |  | Find vegan and vegetarian restaurants |  | ✅ |
 | [Propagate](https://propagateag.com/) |  | Regenerative agriculture |  | ✅ |
 
@@ -520,7 +550,7 @@ Not able to work on sustainability in a full-time job? Check out this list of [o
 
 ### Romania
 
-#### Misc.
+#### Food and Agriculture
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
@@ -566,14 +596,14 @@ Not able to work on sustainability in a full-time job? Check out this list of [o
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
+| [Orbital](https://orbital-systems.com/) |  | Water- and energy-saving showers | ✅ |  |
 | [Sympower](https://sympower.net/) | [reviews](https://www.glassdoor.com/Reviews/Sympower-Reviews-E1986968.htm) | Adding flexibility to the grid |  | ✅ |
 
 
-#### Misc.
+#### Food and Agriculture
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
-| [Orbital](https://orbital-systems.com/) |  | Water- and energy-saving showers | ✅ |  |
 | [Karma](https://www.karma.life/) |  | Food saving |  | ✅ |
 
 
@@ -654,13 +684,12 @@ Not able to work on sustainability in a full-time job? Check out this list of [o
 | [Sense](https://sense.com/) | [reviews](https://www.glassdoor.com/Reviews/Sense-Reviews-E1367372.htm) | Home energy monitoring | ✅ | ✅ |
 
 
-#### Misc.
+#### Food and Agriculture
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
 | [allplants](https://allplants.com/) | [reviews](https://www.glassdoor.co.uk/Reviews/Allplants-Reviews-E2958180.htm) | Vegan meals delivered |  | ✅ |
 | [Karma](https://www.karma.life/) |  | Food saving |  | ✅ |
-| [Advanced Infrastructure](https://www.advanced-infrastructure.co.uk/) |  | Data and tools for the transition to a net zero energy system | ✅ | ✅ |
 
 
 #### Renewable Energies
@@ -670,6 +699,7 @@ Not able to work on sustainability in a full-time job? Check out this list of [o
 | [Octopus Energy](https://octopus.energy) | [reviews](https://www.glassdoor.com/Reviews/Octopus-Energy-Reviews-E1482748.htm) | Green electricity and gas supplier |  |  |
 | [OVO Energy](https://www.ovoenergy.com/) | [reviews](https://www.glassdoor.com/Reviews/OVO-Reviews-E767881.htm) | UK-based green electricity supplier |  |  |
 | [Arenko](https://arenko.group/) | [reviews](https://www.glassdoor.co.uk/Reviews/Arenko-Group-Reviews-E4554199.htm) | Automation & optimisation for the energy transition | ✅ |  |
+| [Advanced Infrastructure](https://www.advanced-infrastructure.co.uk/) |  | Data and tools for the transition to a net zero energy system | ✅ | ✅ |
 
 
 #### Sustainable Mobility
@@ -695,6 +725,7 @@ Not able to work on sustainability in a full-time job? Check out this list of [o
 | [Patch](https://www.patch.io/) |  | API-first carbon removal |  | ✅ |
 | [Applied Carbon](https://www.appliedcarbon.com/) |  | Mobile machines that turn crop residues into biochar | ✅ |  |
 | [Relae](https://relae.co/) |  | Carbon management: science-based advice and AI forest monitoring |  | ✅ |
+| [Mast Reforestation](https://mastreforest.com/) | [reviews](https://www.glassdoor.com/Reviews/DroneSeed-Reviews-E2860929.htm) | Scalable reforestation via drones |  | ✅ |
 
 
 #### Circular Economy
@@ -724,16 +755,13 @@ Not able to work on sustainability in a full-time job? Check out this list of [o
 | [OhmConnect](https://www.ohmconnect.com/) | [reviews](https://www.glassdoor.com/Reviews/OhmConnect-Reviews-E1899586.htm) | Save energy and get paid | ✅ | ✅ |
 
 
-#### Misc.
+#### Food and Agriculture
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
 | [Apeel](https://www.apeel.com/) | [reviews](https://www.glassdoor.com/Reviews/Apeel-Sciences-Reviews-E1366431.htm) | Plant-based protection for food |  | ✅ |
-| [LIFTE H2](https://lifteh2.de/) |  | Hydrogen supply chains |  |  |
-| [Mast Reforestation](https://mastreforest.com/) | [reviews](https://www.glassdoor.com/Reviews/DroneSeed-Reviews-E2860929.htm) | Scalable reforestation via drones |  | ✅ |
 | [Full Harvest](https://fullharvest.ai/) | [reviews](https://www.glassdoor.com/Reviews/Full-Harvest-Reviews-E1556155.htm) | Source surplus and imperfect produce online |  |  |
 | [Afresh](https://www.afresh.com/) | [reviews](https://www.glassdoor.com/Reviews/Afresh-Technologies-Reviews-E2506321.htm) | AI-powered food waste reduction |  | ✅ |
-| [Culdesac](https://culdesac.com/) | [reviews](https://www.glassdoor.com/Reviews/Culdesac-Reviews-E4410206.htm) | Car-free neighborhoods |  | ✅ |
 
 
 #### Renewable Energies
@@ -746,6 +774,7 @@ Not able to work on sustainability in a full-time job? Check out this list of [o
 | [Arcadia](https://www.arcadia.com/) |  | Tech platform that makes clean energy accessible in the USA |  | ✅ |
 | [Clean Power Research](https://www.cleanpower.com/) | [reviews](https://www.glassdoor.com/Reviews/Clean-Power-Research-Reviews-E835005.htm) | Software for renewable energies |  |  |
 | [Omnidian](https://www.omnidian.com/) | [reviews](https://www.glassdoor.com/Reviews/Omnidian-Reviews-E2191560.htm) | Clean energy investments |  | ✅ |
+| [LIFTE H2](https://lifteh2.de/) |  | Hydrogen supply chains |  |  |
 | [Palmetto](https://palmetto.com/) | [reviews](https://www.glassdoor.com/Reviews/Palmetto-Reviews-E1554901.htm) | Helping homeowners with solar |  | ✅ |
 | [Nexamp](https://www.nexamp.com/) | [reviews](https://www.glassdoor.com/Reviews/Nexamp-Reviews-E808217_P3.htm) | Solar for communities and homeowners |  |  |
 | [Everlight Solar](https://www.everlightsolar.com/) | [reviews](https://www.glassdoor.com/Reviews/Everlight-Solar-Reviews-E3183804.htm) | Everlight Solar enables households to own their power |  | ✅ |
@@ -761,6 +790,13 @@ Not able to work on sustainability in a full-time job? Check out this list of [o
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
 | [Imperfect Foods](https://www.imperfectfoods.com/) | [reviews](https://www.glassdoor.com/Reviews/Imperfect-Foods-Reviews-E1644405.htm) | Imperfect food delivery |  | ✅ |
+
+
+#### Sustainable Mobility
+
+| company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
+| - | - | - | - | - |
+| [Culdesac](https://culdesac.com/) | [reviews](https://www.glassdoor.com/Reviews/Culdesac-Reviews-E4410206.htm) | Car-free neighborhoods |  | ✅ |
 
 
 

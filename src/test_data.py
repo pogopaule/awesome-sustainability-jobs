@@ -17,10 +17,13 @@ FIELDS = {
     "Circular Economy",
     "Electric Mobility",
     "Energy Efficiency",
+    "Food and Agriculture",
     "Misc.",
     "Renewable Energies",
     "Sharing Economy",
+    "Social Impact",
     "Sustainable Consumption",
+    "Sustainable Finance",
     "Sustainable Mobility",
 }
 REVIEW_HOSTS = {"www.kununu.com", "www.glassdoor.com", "www.glassdoor.co.uk"}
