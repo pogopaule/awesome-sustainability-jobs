@@ -20,7 +20,7 @@ Not able to work on sustainability in a full-time job? Check out this list of [o
 
 ![preview image of map](map.jpg)
 
-[Show companies on a map](https://awesome-sustainability-jobs.netlify.app/) 🗺️
+[Show companies on a map](https://pogopaule.github.io/awesome-sustainability-jobs/map/) 🗺️
 
 ## All companies in a list
 
