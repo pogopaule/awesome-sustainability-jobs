@@ -1,6 +1,6 @@
 # Awesome Sustainability Jobs
 
-A curated list of companies in the sustainability sector with jobs for devs.
+A curated list of sustainability companies that hire developers. It also lists [job portals](#job-portals) specialised in sustainability jobs.
 
 > The best minds of our generation are thinking about ~~how to make people click on ads~~ climate change\
 > [Electricity Maps](https://www.electricitymaps.com/)
