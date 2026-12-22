@@ -194,6 +194,7 @@ Not able to work on sustainability in a full-time job? Check out this list of [o
 | - | - | - | - | - |
 | [right. based on science](https://www.right-basedonscience.de/) |  | Climate metrics for the economy | ✅ | ✅ |
 | [Climcycle](https://climcycle.com/) |  | Climate risk, ESG and CO2 reporting software for banks and companies |  | ✅ |
+| [Assent](https://www.assent.com/) |  | Supply chain sustainability and compliance software | ✅ |  |
 | [ClimatePartner](https://www.climatepartner.com) | [reviews](https://www.kununu.com/de/climatepartner) | Climate action solutions for companies | ✅ |  |
 | [Tomorrow](https://www.tomorrow.one/) | [reviews](https://www.kununu.com/de/tomorrow2) | Sustainable bank account with CO2 offsetting | ✅ | ✅ |
 | [Tanso](https://www.tanso.de/) | [reviews](https://www.kununu.com/de/tanso-technologies) | Sustainability accounting for industrial manufacturing |  |  |
@@ -257,14 +258,6 @@ Not able to work on sustainability in a full-time job? Check out this list of [o
 | - | - | - | - | - |
 | [Infarm](https://www.infarm.com) | [reviews](https://www.kununu.com/de/infarm) | Indoor farming |  |  |
 | [Acker e.V.](https://www.acker.co/) | [reviews](https://www.kununu.com/de/acker-e-v) | Education programs that build appreciation for nature and food | ✅ | ✅ |
-
-
-#### Misc.
-
-| company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
-| - | - | - | - | - |
-| [Assent](https://www.assent.com/) |  | Supply chain sustainability and compliance software | ✅ |  |
-| [retraced](https://www.retraced.com/) |  | Sustainable supply chain management |  | ✅ |
 
 
 #### Renewable Energies
@@ -345,6 +338,7 @@ Not able to work on sustainability in a full-time job? Check out this list of [o
 | [momox](https://www.momox.de/) | [reviews](https://www.kununu.com/de/momox) | Resale of used books, CDs, DVDs and games | ✅ |  |
 | [fairmondo](https://www.fairmondo.de) |  | Fair alternative to the big online marketplaces |  | ✅ |
 | [Waschbär](https://www.waschbaer.de) | [reviews](https://www.kununu.com/de/waschbaer-umweltversand-triaz) | Online shop for eco-friendly and fair products | ✅ |  |
+| [retraced](https://www.retraced.com/) |  | Sustainable supply chain management |  | ✅ |
 | [etepetete](https://etepetete-bio.de/) | [reviews](https://www.kununu.com/de/etepetete) | Delivery of imperfect produce | ✅ |  |
 
 
@@ -460,6 +454,7 @@ Not able to work on sustainability in a full-time job? Check out this list of [o
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
+| [Metabolic](https://www.metabolic.nl) | [reviews](https://www.glassdoor.com/Reviews/Metabolic-Reviews-E1257662.htm) | Sustainability consulting |  | ✅ |
 | [Circularise](https://www.circularise.com/) |  | Supply chain transparency for a circular economy |  |  |
 
 
@@ -468,13 +463,6 @@ Not able to work on sustainability in a full-time job? Check out this list of [o
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
 | [Sympower](https://sympower.net/) | [reviews](https://www.glassdoor.com/Reviews/Sympower-Reviews-E1986968.htm) | Adding flexibility to the grid |  | ✅ |
-
-
-#### Misc.
-
-| company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
-| - | - | - | - | - |
-| [Metabolic](https://www.metabolic.nl) | [reviews](https://www.glassdoor.com/Reviews/Metabolic-Reviews-E1257662.htm) | Sustainability consulting |  | ✅ |
 
 
 #### Renewable Energies

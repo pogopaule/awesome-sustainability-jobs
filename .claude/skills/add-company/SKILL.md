@@ -22,7 +22,7 @@ Fill every field of the template comment at the top of `src/data.yaml`. Sources:
 
 - `website`: the home page root, https, trailing slash.
 - `description`: what the company does in one short, plain English phrase. Read a few existing entries and match their tone.
-- `field`: one of `FIELDS` in `src/test_data.py`. Pick the closest; `Misc.` is the last resort.
+- `field`: one of `FIELDS` in `src/test_data.py`. Pick the closest; when none fits, ask the user whether to add a new field.
 - `remote`: `true` when any open role or the careers page offers remote work.
 - `speculative`: `true` when the careers page invites open or speculative applications.
 - `geo`: one location per office with open roles, at city level. `country` spelled like the keys of `COUNTRY_BOXES` in `src/test_data.py`; a new country also gets a box there. A fully remote company uses `country: Remote` near the other Remote entries' coordinates, shifted slightly so the map markers don't overlap.

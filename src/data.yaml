@@ -72,7 +72,7 @@ companies:
     description: Sustainability consulting
     remote: true
     speculative: false
-    field: Misc.
+    field: Circular Economy
     geo:
       - country: Netherlands
         lat: 52.399131
@@ -741,7 +741,7 @@ companies:
     description: Supply chain sustainability and compliance software
     remote: false
     speculative: true
-    field: Misc.
+    field: Carbon Analysis, Capture and Offsetting
     geo:
       - country: Germany
         lat: 53.5511084
@@ -1204,7 +1204,7 @@ companies:
     description: Sustainable supply chain management
     remote: true
     speculative: false
-    field: Misc.
+    field: Sustainable Consumption
     geo:
       - country: Germany
         lat: 51.2102466

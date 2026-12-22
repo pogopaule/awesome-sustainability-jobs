@@ -18,7 +18,6 @@ FIELDS = {
     "Electric Mobility",
     "Energy Efficiency",
     "Food and Agriculture",
-    "Misc.",
     "Renewable Energies",
     "Sharing Economy",
     "Social Impact",
