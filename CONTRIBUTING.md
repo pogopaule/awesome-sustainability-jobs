@@ -43,3 +43,6 @@ just generate
 git commit -am "Regenerate README and map"
 git push
 ```
+
+GitHub Pages serves the repository root of `main`, so the push also updates the
+[map](https://pogopaule.github.io/awesome-sustainability-jobs/map/).
