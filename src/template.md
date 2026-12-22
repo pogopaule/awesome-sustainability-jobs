@@ -18,7 +18,7 @@ Not able to work on sustainability in a full-time job? Check out this list of [o
 
 ## All companies on a map
 
-![preview image of map](map.jpg)
+[![preview image of map](map.jpg)](https://pogopaule.github.io/awesome-sustainability-jobs/map/)
 
 [Show companies on a map](https://pogopaule.github.io/awesome-sustainability-jobs/map/) 🗺️
 
