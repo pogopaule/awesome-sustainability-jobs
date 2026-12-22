@@ -24,21 +24,21 @@ Not able to work on sustainability in a full-time job? Check out this list of [o
 
 ## All companies in a list
 
-{% for country, _ in jobs|groupby("country", case_sensitive=True) -%}
+{% for country, _ in companies|groupby("country", case_sensitive=True) -%}
 - [{{country}}]({{toc_link(country)}})
 {% endfor -%}
 - [Job portals](#job-portals)
 
-{% for country, jobsByCountry in jobs|groupby("country", case_sensitive=True) -%}
+{% for country, companiesByCountry in companies|groupby("country", case_sensitive=True) -%}
 ### {{country}}
 
-{% for field, jobsByField in jobsByCountry|groupby("field", case_sensitive=True) -%}
+{% for field, companiesByField in companiesByCountry|groupby("field", case_sensitive=True) -%}
 #### {{field}}
 
 | company | reviews | description | sp[*](#Legend)| re[*](#Legend) |
 | - | - | - | - | - |
-{% for job in jobsByField -%}
-| [{{job.name}}]({{job.website}}) | {% if job.review %}[reviews]({{job.review}}){% endif %} | {{job.description}} | {% if job.speculative %}✅{% endif %} | {% if job.remote %}✅{% endif %} |
+{% for company in companiesByField -%}
+| [{{company.name}}]({{company.website}}) | {% if company.review %}[reviews]({{company.review}}){% endif %} | {{company.description}} | {% if company.speculative %}✅{% endif %} | {% if company.remote %}✅{% endif %} |
 {% endfor %}
 
 {% endfor %}

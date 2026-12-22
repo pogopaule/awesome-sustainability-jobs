@@ -9,7 +9,7 @@ import yaml
 from generate import SRC_DIR
 
 DATA = yaml.safe_load((SRC_DIR / "data.yaml").read_text())
-COMPANIES = DATA["jobs"]
+COMPANIES = DATA["companies"]
 PORTALS = DATA["jobportals"]
 
 FIELDS = {

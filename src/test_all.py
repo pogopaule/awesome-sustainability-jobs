@@ -1,6 +1,6 @@
 from generate import denormalize, one_location_per_country, toc_link
 
-JOB = {
+COMPANY = {
     "name": "Elli",
     "field": "Electric Mobility",
     "geo": [
@@ -11,7 +11,7 @@ JOB = {
 
 
 def test_denormalize():
-    assert denormalize(JOB) == [
+    assert denormalize(COMPANY) == [
         {
             "name": "Elli",
             "field": "Electric Mobility",
@@ -28,8 +28,8 @@ def test_denormalize():
 
 
 def test_one_location_per_country():
-    assert len(denormalize(one_location_per_country(JOB))) == 1
-    assert len(JOB["geo"]) == 2
+    assert len(denormalize(one_location_per_country(COMPANY))) == 1
+    assert len(COMPANY["geo"]) == 2
 
 
 def test_toc_link():

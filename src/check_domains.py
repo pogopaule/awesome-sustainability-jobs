@@ -87,7 +87,7 @@ def check(entry):
 
 def main():
     data = yaml.safe_load(DATA_FILE.read_text())
-    entries = [e for section in ("jobs", "jobportals") for e in data[section]]
+    entries = [e for section in ("companies", "jobportals") for e in data[section]]
     with ThreadPoolExecutor(max_workers=24) as pool:
         results = list(pool.map(check, entries))
     flagged = [r for r in results if r[-1]]
