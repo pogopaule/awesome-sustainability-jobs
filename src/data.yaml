@@ -2172,6 +2172,9 @@ jobs:
         long: 10.02646883530093
     review:
 jobportals:
+  - name: Flyway
+    website: https://theflyway.work/
+    country: Worldwide
   - name: eejobs.de
     website: https://www.eejobs.de/
     country: Germany
