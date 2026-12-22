@@ -69,7 +69,7 @@ def by_name(entries):
 
 @by_name(COMPANIES)
 def test_company(entry):
-    assert set(entry) == {
+    assert list(entry) == [
         "name",
         "website",
         "description",
@@ -78,7 +78,7 @@ def test_company(entry):
         "field",
         "geo",
         "review",
-    }
+    ], "keys in this order, like the template at the top of data.yaml"
     assert entry["website"].startswith("https://")
     assert isinstance(entry["remote"], bool)
     assert isinstance(entry["speculative"], bool)
@@ -99,6 +99,7 @@ def test_description(entry):
 @by_name(COMPANIES)
 def test_locations(entry):
     for location in entry["geo"]:
+        assert list(location) == ["country", "lat", "long"]
         country = location["country"]
         if country == REMOTE:
             continue
@@ -119,7 +120,7 @@ def test_locations(entry):
 
 @by_name(PORTALS)
 def test_portal(entry):
-    assert set(entry) == {"name", "website", "country"}
+    assert list(entry) == ["name", "website", "country"]
     assert entry["website"].startswith("https://")
     assert entry["country"] in PORTAL_COUNTRIES
 

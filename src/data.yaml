@@ -231,6 +231,7 @@ jobs:
         long: 12.5166
     review: https://www.glassdoor.com/Reviews/%C3%98rsted-Reviews-E1858272.htm
   - name: Green Planet Energy
+    website: https://green-planet-energy.de/
     description: Green electricity and gas supplier
     remote: false
     speculative: false
@@ -240,7 +241,6 @@ jobs:
         lat: 53.541784
         long: 9.9992905
     review: https://www.kununu.com/de/greenpeace-energy-eg2
-    website: https://green-planet-energy.de/
   - name: BELECTRIC
     website: https://belectric.com/de/
     description: Develops and builds solar parks and battery storage systems
