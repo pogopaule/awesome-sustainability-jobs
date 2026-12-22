@@ -2187,7 +2187,7 @@ jobportals:
   - name: greenjobs
     website: https://www.greenjobs.de/index.html
     country: Germany
-  - name: ClimateTechList - live job tracker of 16,000+ jobs updated daily, in-depth profiles on software-heavy climate tech companies
+  - name: ClimateTechList
     website: https://www.climatetechlist.com/
     country: Worldwide
   - name: Green Recruitment
@@ -2241,9 +2241,9 @@ jobportals:
   - name: Carbon13 - The Venture Builder for the Climate Emergency
     website: https://carbonthirteen.com/careers/
     country: UK
-  - name: NextGen Energy Jobs - power-sector jobs in grid, nuclear, renewables, storage and data centers
+  - name: NextGen Energy Jobs
     website: https://www.nextgenenergyjobs.com/
     country: USA
-  - name: Green Jobs HQ - 10,800+ daily-verified climate, clean-energy, and environmental jobs across 88 countries
+  - name: Green Jobs HQ
     website: https://greenjobshq.com/
     country: Worldwide

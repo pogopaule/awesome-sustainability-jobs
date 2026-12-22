@@ -800,12 +800,12 @@ Not able to work on sustainability in a full-time job? Check out this list of [o
 
 * [Tech Jobs for Good](https://techjobsforgood.com/)
 * [SR2 - Socially Responsible Recruitment - B Corp](https://sr2rec.com/us/)
-* [NextGen Energy Jobs - power-sector jobs in grid, nuclear, renewables, storage and data centers](https://www.nextgenenergyjobs.com/)
+* [NextGen Energy Jobs](https://www.nextgenenergyjobs.com/)
 
 
 ### Worldwide
 
-* [ClimateTechList - live job tracker of 16,000+ jobs updated daily, in-depth profiles on software-heavy climate tech companies](https://www.climatetechlist.com/)
+* [ClimateTechList](https://www.climatetechlist.com/)
 * [Green Recruitment](https://www.greenrecruitmentcompany.com/)
 * [Climatebase](https://climatebase.org/)
 * [Climate Change Jobs](https://climatechangejobs.com/)
@@ -816,5 +816,6 @@ Not able to work on sustainability in a full-time job? Check out this list of [o
 * [Taylor Hopkinson - Renewable Energy Jobs](https://www.taylorhopkinson.com/)
 * [Terra.do - Climate Company Jobs](https://terra.do/climate-jobs/job-board/)
 * [Maritime and Renewable Energy Jobs](https://www.executive-integrity.com/)
+* [Green Jobs HQ](https://greenjobshq.com/)
 
 
